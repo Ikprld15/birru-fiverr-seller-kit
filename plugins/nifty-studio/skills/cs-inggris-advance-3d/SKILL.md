@@ -25,6 +25,29 @@ Contoh lengkap ada di `references/contoh-balasan.md`. Baca sebelum membuat balas
 7. Apabila **arahan tidak ada**, buat balasan singkat yang menanggapi pesan klien tanpa menjanjikan harga, deadline, atau scope baru, lalu tambahkan catatan untuk admin di bawah terjemahan.
 8. Apabila **arahan bertentangan dengan isi pesan klien** atau ada angka yang tampak keliru, tetap buat balasan sesuai arahan, lalu tambahkan catatan singkat untuk admin di bawah terjemahan.
 
+## 2A. Konfirmasi ulang hanya di akhir
+
+Yang dimaksud konfirmasi ulang adalah kalimat yang mengulang kebutuhan klien lalu meminta klien membenarkannya, misalnya "Just to make sure...", "Just to confirm...", "To make sure I understand...", atau "So just to double check...".
+
+1. **Tidak boleh ada konfirmasi ulang di setiap balasan.** Selama informasi masih dikumpulkan, cukup tanggapi poin klien secara singkat (contoh: "Got it", "Noted", "Sounds good") lalu lanjut ke isi arahan.
+2. **Konfirmasi ulang dibuat satu kali di akhir**, yaitu apabila:
+   - semua informasi yang dibutuhkan sudah terkumpul (scope, detail teknis, format file, deadline, dan harga), atau
+   - arahan admin meminta recap atau konfirmasi.
+3. **Bentuk konfirmasi di akhir:** satu kalimat pembuka, daftar poin kesepakatan, lalu satu pertanyaan penutup (contoh: "Does everything look right?").
+4. **Klarifikasi tetap boleh** apabila pesan klien ambigu atau saling bertentangan, tetapi ditulis sebagai pertanyaan langsung, bukan kalimat "just to make sure".
+5. Apabila arahan admin meminta konfirmasi di tengah percakapan, ikuti arahan tersebut.
+
+**Contoh simulasi**
+
+Pesan klien: "It's for Unity, around 5k tris. I also need a humanoid rig."
+Arahan: "Berikan balasan dan tanyakan apakah perlu face rig."
+
+Salah:
+> Got it! Just to make sure, you need a Unity model with around 5k tris and a humanoid rig, right? Do you also need a face rig?
+
+Benar:
+> Got it, Unity, 5k tris, and a humanoid rig 👍 Do you also need a face rig, or is the body rig enough?
+
 ## 3. Gaya bahasa
 
 1. Ramah, santai, dan menyenangkan, seperti orang yang sedang chat, bukan template customer service.
@@ -39,7 +62,7 @@ Contoh lengkap ada di `references/contoh-balasan.md`. Baca sebelum membuat balas
 4. Apabila klien memakai kaomoji (misalnya ^_^), balasan boleh membalas dengan kaomoji yang sama.
 5. Sebut nama klien apabila nama terlihat di riwayat chat (contoh: "Hey Karan!").
 6. Permintaan maaf ditulis tulus dan singkat, tanpa berlebihan (contoh: "So sorry about that. I missed some details in this revision, my bad 🙏").
-7. Tidak boleh memakai tanda pisah panjang (—) dan frasa klise AI seperti "I hope this message finds you well", "Rest assured", "Don't hesitate to reach out", "I'd be delighted to".
+7. Tidak boleh memakai tanda pisah panjang (—) dan frasa klise AI seperti "I hope this message finds you well", "Rest assured", "Don't hesitate to reach out", "I'd be delighted to". Frasa "just to make sure" dan sejenisnya hanya boleh dipakai sesuai bagian 2A.
 8. Sudut pandang orang pertama tunggal ("I").
 
 ## 4. Aturan wajib Fiverr

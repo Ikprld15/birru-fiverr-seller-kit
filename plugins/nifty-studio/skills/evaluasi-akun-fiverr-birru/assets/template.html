@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<meta name="claude:search" content="Halaman evaluasi akun Fiverr ekosistem Birru Creative. Admin mengunggah screenshot Level overview, Analytics, Active gigs 7 dan 14 hari, Gig performance, Orders breakdown, Fiverr Ads, order aktif, dan posisi gig; Claude membaca angkanya lalu halaman mendiagnosa per area dan per gig memakai Modul Diagnosa Performa Gig dan Modul Fiverr Nifty. Ada riwayat mingguan, log perubahan gig, tab SEO gig (rnd-gig), dan tab CSing (CS advance dan Mira).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root,:root[data-theme=dark]{color-scheme:dark;--bg:#0E1420;--side:#0B101A;--card:#161D2B;--card2:#1B2333;--ink:#E6ECF5;--mute:#8D9BB2;--mute2:#64748B;--line:#232C3D;--tint:rgba(91,110,245,.14);--acc:#5B6EF5;--accInk:#A9B4FF;--hero:#5B6EF5;--teal:#12B39C;--ok:#4ADE80;--okBg:rgba(74,222,128,.12);--bad:#F87171;--badBg:rgba(248,113,113,.12);--warn:#FBBF24;--warnBg:rgba(251,191,36,.14);--surf:rgba(148,163,184,.10)}
+:root[data-theme=light]{color-scheme:light;--bg:#EEF4F2;--side:#0B101A;--card:#FFFFFF;--card2:#F6F8FB;--ink:#0F172A;--mute:#5B6B82;--mute2:#64748B;--line:#E2E8F0;--tint:rgba(91,110,245,.10);--acc:#4A5CE8;--accInk:#3343C4;--hero:#5B6EF5;--teal:#0E9F8A;--ok:#15803D;--okBg:#DCFCE7;--bad:#B91C1C;--badBg:#FEE2E2;--warn:#92400E;--warnBg:#FEF3C7;--surf:#F1F5F9}
+@media print{:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#EEF4F2;--side:#0B101A;--card:#FFFFFF;--card2:#F6F8FB;--ink:#0F172A;--mute:#5B6B82;--mute2:#64748B;--line:#E2E8F0;--tint:rgba(91,110,245,.10);--acc:#4A5CE8;--accInk:#3343C4;--hero:#5B6EF5;--teal:#0E9F8A;--ok:#15803D;--okBg:#DCFCE7;--bad:#B91C1C;--badBg:#FEE2E2;--warn:#92400E;--warnBg:#FEF3C7;--surf:#F1F5F9}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:var(--acc)}h1,h2,h3{margin:0;line-height:1.15}p{margin:0}
+button,input,select{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.area{padding:22px;display:flex;flex-direction:column;gap:14px}
+.areagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;align-items:start}
+.ev{display:flex;flex-direction:column;gap:14px;background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:14px}
+.evh{font-size:12px;font-weight:600;color:var(--accInk);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.chart{margin:0}.chart figcaption{font-size:12px;font-weight:600;color:var(--accInk);margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
+.chart .axis{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--mute);margin-top:2px}
+.hb{display:grid;grid-template-columns:minmax(90px,34%) 1fr auto;gap:8px;align-items:center;font-size:12px;margin-bottom:6px}
+.hb>div{height:10px;background:var(--card);border-radius:99px;overflow:hidden;border:1px solid var(--line)}.hb i{display:block;height:100%;border-radius:99px}
+.hb b{font-weight:600;white-space:nowrap}
+.kvt th{font-weight:500;color:var(--mute);width:55%}.kvt td{font-weight:600}
+.shots{display:flex;flex-wrap:wrap;gap:10px}
+.shot{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:6px;width:132px;cursor:zoom-in;display:flex;flex-direction:column;gap:4px;text-align:left;font:inherit;font-size:11px;color:var(--mute)}
+.shot img{width:100%;height:84px;object-fit:cover;object-position:top;border-radius:8px}
+#zoom{border:0;border-radius:16px;padding:12px;max-width:min(96vw,1200px);max-height:92vh;background:var(--card)}#zoom::backdrop{background:rgba(5,8,14,.72)}
+@media print{
+@page{size:A4;margin:12mm}
+html,body{background:#fff!important}
+body{font-size:12px}
+nav,.tabs,.btn,.acts,button:not(.shot),#zoom,#p-upload,#p-seo,#p-cs,#p-think{display:none!important}
+.wrap,main{padding:0!important;max-width:none!important}
+.card{box-shadow:none!important}
+.hero{break-inside:avoid}
+.area{break-inside:avoid;padding:14px!important}
+#lap>details{display:none!important}
+#lap>section.card{break-inside:avoid}
+.area>div:first-child,h2,h3,.evh,figcaption{break-after:avoid}
+.resu,.chart,.kvt,.shots,.hb,tr,.shot,.princ,.step,.res,.head{break-inside:avoid}
+.ev>div,.ev>figure{break-inside:avoid}
+.ev{background:#fff!important}
+.areagrid{grid-template-columns:1fr 1fr!important;gap:14px!important}
+.shot{width:110px;display:flex!important}
+details>summary{list-style:none}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+[hidden]{display:none!important}
+#lap .areagrid{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"resu side" "ev side";column-gap:18px;align-items:start}#lap .toprow{display:contents}#lap .resu{grid-area:resu}#lap .shotside{grid-area:side;align-self:start}#lap .ev{grid-area:ev}
+.shotside{width:196px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.shotside .shots{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.shotside .shot{width:100%;padding:4px;gap:3px;font-size:10.5px;font-weight:600;color:var(--mute);background:var(--card)}.shotside .shot:hover{border-color:var(--acc);color:var(--ink)}
+.shotside .shot span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shotside .shot img{width:100%;height:50px;object-fit:cover;object-position:top;background:#fff;border-radius:6px}
+.shotside .shot:only-child{grid-column:1/-1}.shotside .shot:only-child img{height:90px}
+.shotside .evh{margin-bottom:6px}
+@media (max-width:700px){#lap .areagrid{grid-template-columns:1fr;grid-template-areas:"resu" "side" "ev"}.shotside{width:auto}.shotside .shots{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
+.topbar .tacts{display:flex;align-items:center;gap:10px}
+#pdfMsg{font-size:12px;color:var(--mute);max-width:260px;text-align:right}
+
+#lap .areagrid{row-gap:16px}
+#lap .resu ul{max-width:900px;gap:7px!important;font-size:14px!important;color:var(--ink)!important;line-height:1.5}
+#lap .ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;align-items:start;background:none;border:0;padding:0}
+#lap .ev>*{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0}
+#lap .shotfull{border-top:1px solid var(--line);padding-top:12px}
+
+.ichw{position:relative}.ich svg .gl{stroke:var(--line);stroke-width:1}.ich svg .yl,.ich svg .xl{fill:var(--mute);font-size:11px;font-family:inherit}
+.ich svg .ar0{fill:var(--tint)}.ich svg .ln{fill:none;stroke:var(--hero);stroke-width:2.5;stroke-linejoin:round}.ich svg .avg{stroke:var(--teal);stroke-width:1.5;stroke-dasharray:5 4}
+.ich svg .dp{fill:var(--card);stroke:var(--hero);stroke-width:1.5}.ich svg .dmax{fill:var(--ok)}.ich svg .dmin{fill:var(--bad)}
+.ich svg .guide{stroke:var(--mute);stroke-dasharray:3 3}.ich svg .hd{fill:var(--hero);stroke:var(--card);stroke-width:2.5}
+.tip{position:absolute;top:0;transform:translateX(-50%);background:var(--ink);color:var(--card);font-size:12px;font-weight:600;padding:6px 9px;border-radius:8px;white-space:nowrap;pointer-events:none;box-shadow:0 4px 12px rgba(0,0,0,.18)}.tip b{display:block;font-size:14px}
+.ichs{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--mute)}.ichs b{color:var(--ink)}
+.k{display:inline-block;width:10px;height:10px;border-radius:99px;margin-right:5px;vertical-align:-1px}.avgk{background:var(--teal);border-radius:2px;height:3px;width:14px;vertical-align:3px}.maxk{background:var(--ok)}.mink{background:var(--bad)}
+.ichh{font-size:11.5px;color:var(--mute);margin-top:4px}
+.hb{padding:3px 4px;border-radius:6px}.hb:hover{background:var(--surf)}
+.pdfmode .ichh,.pdfmode .tip{display:none!important}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}.stat.wide{grid-column:1/-1}
+.stat span{font-size:11.5px;font-weight:600;color:var(--mute)}.stat b{font-size:17px;font-weight:800;line-height:1.25}.stat.wide b{font-size:14px;font-weight:700}
+.stat b.up{color:var(--ok)}.stat b.down{color:var(--bad)}
+.shotfull .shots{display:flex;flex-wrap:wrap;gap:10px}
+.shotfull .shot{width:150px;padding:6px;gap:5px;font-size:12px;font-weight:600;color:var(--ink)}.shotfull .shot:hover{border-color:var(--acc)}
+.shotfull .shot img{height:92px;object-fit:cover;object-position:top;background:#fff}
+.pdfmode [data-seofix],.pdfmode .filt,.pdfmode .arsbar,.pdfmode .lnk,.pdfmode .legend,.pdfmode [data-pdf],.pdfmode .chev{display:none!important}
+.pdfnote{font-size:13px;font-weight:600}
+
+#lap .rhero{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:18px 24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+#lap .rhero h1{font-size:clamp(26px,3.6vw,34px);font-weight:800;letter-spacing:-.3px;margin:2px 0 6px}#lap .rhero p{color:var(--mute);font-size:14px;max-width:560px}
+#lap .r-bahaya h1{color:var(--bad)}#lap .r-waspada h1{color:var(--warn)}#lap .r-baik h1{color:var(--ok)}
+.rcount{display:flex;gap:8px}.rc{min-width:86px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card2);text-align:left;color:var(--ink)}.rc b{display:block;font-size:26px;font-weight:800;line-height:1.1}.rc span{font-size:12px;font-weight:600;color:var(--mute)}
+.rc.c-bahaya b{color:var(--bad)}.rc.c-waspada b{color:var(--warn)}.rc.c-baik b{color:var(--ok)}.rc:hover{border-color:var(--acc)}
+.rsec{display:flex;flex-direction:column;gap:12px}.rsec h2,.rbox h2{font-size:20px;font-weight:800}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:104px}
+.tile:hover{border-color:var(--acc)}.tile .tn{font-weight:800;font-size:14.5px}.tile .tv{font-size:12.5px;color:var(--mute);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile.t-bahaya{background:var(--badBg);border-color:transparent}.tile.t-waspada{background:var(--warnBg);border-color:transparent}
+.legend summary{font-size:13px;color:var(--mute)}.legend ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13px}
+.todos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.todo{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tno{flex:none;width:30px;height:30px;border-radius:99px;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--acc)}.todo.t-bahaya .tno{background:var(--bad)}.todo.t-waspada .tno{background:#D97706}
+.tth{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tth b{font-size:15px}.tval{font-weight:700;margin:6px 0 4px;font-size:14px}.tnote{font-size:13px;color:var(--mute);line-height:1.45}
+.lnk{border:0;background:none;padding:6px 0 0;color:var(--acc);font-weight:700;font-size:13px}
+.rsec .head{align-items:center}.filt{display:flex;flex-wrap:wrap;gap:6px}.filt button{height:34px;padding:0 12px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-weight:600;font-size:13px}.filt button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.ars{display:flex;flex-direction:column;gap:10px}.arsbar{display:flex;gap:16px}
+.ar{background:var(--card);border:1px solid var(--line);border-radius:14px;scroll-margin-top:16px}
+.ar>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(120px,190px) auto minmax(0,1fr) 20px;gap:12px;align-items:center;padding:14px 18px}.ar>summary::-webkit-details-marker{display:none}
+.arn{font-weight:800;font-size:15px}.arv{font-size:13.5px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chev{width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);justify-self:end;transition:transform .2s}.ar[open] .chev{transform:rotate(-135deg)}
+.ar[open]>summary{border-bottom:1px solid var(--line)}.arb{padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.ar[data-st=bahaya]>summary .arn{color:var(--bad)}
+.rbox{padding:22px 24px;display:flex;flex-direction:column;gap:12px}.rule{background:var(--badBg);color:var(--bad);border-radius:12px;padding:12px 14px;font-size:13.5px}
+.cals{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.cal{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;cursor:pointer}.cal input{width:18px;height:18px;margin-top:2px;accent-color:var(--acc)}.cal input:checked+span{color:var(--mute);text-decoration:line-through}
+@media (max-width:760px){#lap .rhero{grid-template-columns:1fr}.ar>summary{grid-template-columns:minmax(0,1fr) auto 20px}.arv{grid-column:1/-1;grid-row:2;white-space:normal}}
+@media print{.filt,.arsbar,.lnk,.legend,.tiles{display:none!important}.ar>summary .chev{display:none}}
+
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 64px;display:flex;flex-direction:column;gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.04)}
+.pill{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--tint);color:var(--accInk);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+nav{position:fixed;inset:0 auto 0 0;width:254px;background:var(--side);color:#EAF1F8;display:flex;flex-direction:column;gap:6px;padding:20px 14px;z-index:20;overflow-y:auto}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 8px 22px}
+.brand b{display:block;font-size:15px;font-weight:800;letter-spacing:-.2px;color:#fff}.brand small{display:block;font-size:11px;font-weight:600;color:#94A3B8;letter-spacing:.2px}
+.menuh{font-size:10.5px;font-weight:700;letter-spacing:1px;color:#64748B;padding:0 10px 6px;text-transform:uppercase}
+.tabs{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px}.tabs a{color:#CBD5E1;text-decoration:none;padding:10px 12px;border-radius:11px;display:block}.tabs a:hover{background:rgba(148,163,184,.08);color:#fff}.tabs a.on{background:rgba(91,110,245,.18);color:#E2E8F0}.tabs a[aria-disabled=true]{opacity:.45}
+.sidefoot{margin-top:auto;border:1px solid #1E2738;background:#111827;border-radius:12px;padding:12px;font-size:12px;color:#94A3B8;line-height:1.45}.sidefoot b{color:#E2E8F0;display:block;font-size:13px}
+body{padding-left:254px}
+.wrap{max-width:1240px;padding:18px 28px 64px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px;flex-wrap:wrap}
+.topbar h1{font-size:19px;font-weight:800;letter-spacing:-.2px}.topbar p{font-size:12.5px;color:var(--mute);margin-top:2px}
+.iconbtn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center}
+.hero{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:18px 28px;align-items:start}
+.hero h1{font-size:22px;font-weight:800;margin:0 0 6px;letter-spacing:-.2px}
+.hero p{max-width:620px;color:var(--mute);font-size:14px}
+.eyebrow{font-size:12px;font-weight:700;color:var(--accInk);margin-bottom:4px}
+.prog{display:flex;flex-direction:column;gap:8px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.prog .row{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--mute)}
+#lap .hero{display:block}
+@media (max-width:900px){body{padding-left:0}nav{position:sticky;inset:auto;top:0;width:auto;flex-direction:row;align-items:center;padding:10px 14px;gap:12px;overflow-x:auto}.brand{padding:0;flex:none}.brand>div,.menuh,.sidefoot{display:none}.tabs{flex-direction:row;flex:none;gap:4px}.tabs a{flex:none;white-space:nowrap;padding:8px 10px;font-size:13px}nav{margin:-16px -14px 0;border-radius:0}.wrap{padding:16px 14px 56px}.hero{grid-template-columns:1fr}}
+@media print{body{padding-left:0}.topbar{display:none!important}}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--hero),var(--teal));border-radius:99px;transition:width .3s}
+
+
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.grid{display:flex;flex-direction:column;gap:12px}
+.slot{padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px) minmax(0,260px);grid-template-areas:"info ex act";gap:16px 22px;align-items:stretch}
+.slot.man{grid-template-areas:"info ex ex" "act act act"}
+.slot .info{grid-area:info;display:flex;gap:14px;align-items:flex-start}.slot figure{grid-area:ex}.slot .act{grid-area:act;display:flex;flex-direction:column;gap:10px}.slot .act>.drop:only-child,.slot .act>.drop:last-child{flex:1;justify-content:center}
+.slot.done{border-color:var(--ok)}
+.num{flex:none;width:34px;height:34px;border-radius:99px;display:grid;place-items:center;font-weight:800;font-size:13px;background:var(--surf);color:var(--mute)}.done .num{background:var(--ok);color:#fff}
+.slot h3{font-size:17px;font-weight:800;margin:4px 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.loc{font-size:13.5px;line-height:1.5;color:var(--ink)}.loc b{color:var(--mute);font-weight:600}
+.slot .pill{font-size:11.5px;padding:2px 8px}
+.exbtn{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card2);cursor:zoom-in;overflow:hidden}
+.exbtn{background:#fff}.exbtn img{display:block;width:100%;height:auto;max-height:180px;object-fit:contain;object-position:left top}
+.hero.up{display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.htop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}.htop p{margin-top:2px}
+.pnum{text-align:right}.pnum b{display:block;font-size:24px;font-weight:800;line-height:1.1}.pnum span{font-size:12.5px;color:var(--mute)}
+.how{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.how li{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;color:var(--mute);line-height:1.4}
+.how li span{flex:none;width:24px;height:24px;border-radius:99px;background:var(--acc);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center}.how b{display:block;color:var(--ink);font-size:14px}
+.wchk{display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px;line-height:1.3}.wchk a{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:8px;text-decoration:none;background:var(--surf);color:var(--mute);border:1px solid var(--line)}.wchk a.ok{background:var(--okBg);color:var(--ok);border-color:transparent}
+@media (max-width:760px){.how{grid-template-columns:1fr}}
+@media (max-width:1100px){.slot{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;grid-template-areas:"info info" "ex act"}.slot.man{grid-template-areas:"info info" "ex ex" "act act"}}
+@media (max-width:640px){.slot,.slot.man,.slot.has{grid-template-columns:1fr;grid-template-areas:"info" "ex" "act"}}
+.no{font-size:12px;font-weight:600;color:var(--mute)}
+.where{font-size:13px;color:var(--mute);line-height:1.45}
+figure{margin:0;display:flex;flex-direction:column;gap:6px}
+figcaption{font-size:12px;font-weight:600;color:var(--mute)}
+figure img{width:100%;height:150px;object-fit:contain;object-position:top;background:var(--card2);border:1px solid var(--line);border-radius:12px}
+.drop{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 12px;background:var(--surf);border:1.5px dashed var(--line);border-radius:12px;color:var(--ink);font-weight:600;font-size:14px;width:100%;min-height:44px}
+.drop.over{border-color:var(--acc);background:var(--tint)}
+.res{display:flex;flex-direction:column;gap:8px;border-radius:14px;padding:12px;font-size:13px}
+.res.ok{background:var(--card2);border:1px solid var(--line);color:var(--ink);padding:14px 16px;gap:12px}
+.rhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.rhead>div:first-child{flex:1;min-width:180px}.rhead b{display:block;color:var(--ok);font-size:14px}.rhead span{font-size:12.5px;color:var(--mute)}
+.rhead .thumbs img{width:72px;height:48px}.rnote{background:var(--warnBg);color:var(--warn);border-radius:8px;padding:8px 10px;font-size:13px;font-weight:600}
+.flds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:10px 12px}
+.fld{display:flex;flex-direction:column;gap:4px}.fld label{font-size:12px;font-weight:600;color:var(--mute)}.fld label::first-letter{text-transform:uppercase}
+.fld input{height:38px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:15px;font-weight:600;width:100%}
+.slot.has{grid-template-columns:minmax(0,1fr) minmax(0,300px);grid-template-areas:"info ex" "act act"}
+.slot.has .act>.drop{flex:none;flex-direction:row;justify-content:center;padding:10px 12px;font-size:13px}.slot.has .act>.drop svg{width:16px;height:16px}.res.wait{background:var(--tint);color:var(--accInk)}.res.err{background:var(--badBg);color:var(--bad)}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}.thumbs img{width:56px;height:40px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:6px 10px;align-items:center;color:var(--ink)}
+.kv input{height:36px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:14px;width:100%}
+.mini{width:100%;border-collapse:collapse;font-size:12px;color:var(--ink)}.mini th,.mini td{text-align:start;padding:4px 6px;border-bottom:1px solid var(--line)}.mini th{color:var(--mute);font-weight:600}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{height:38px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--acc);font-weight:600;font-size:13px}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff;height:44px;padding:0 22px;font-size:14px;font-weight:700}
+details summary{cursor:pointer;font-weight:600;font-size:12px;color:var(--ink)}
+.scroll{overflow-x:auto}
+
+
+.form{padding:24px;display:flex;flex-direction:column;gap:16px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+label.f input,label.f select{height:44px;padding:0 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-size:16px;font-weight:400}
+.foot{padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+#out{padding:20px 24px;display:none;flex-direction:column;gap:10px}
+#out pre{margin:0;max-height:420px;overflow:auto;font-size:12px;background:var(--tint);padding:12px;border-radius:12px;white-space:pre-wrap}
+
+
+.think{padding:24px;display:flex;flex-direction:column;gap:16px}
+.think summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer}
+.think summary::-webkit-details-marker{display:none}
+.think summary .tg{font-size:13px;font-weight:600;color:var(--acc)}
+.think[open] summary .tg::after{content:" ▲"}.think:not([open]) summary .tg::after{content:" ▼"}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.step{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:18px;padding:14px}
+.step .n{flex:none;width:30px;height:30px;border-radius:99px;background:var(--hero);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+.princ{background:var(--tint);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--accInk)}
+
+
+.tool{display:flex;flex-direction:column;gap:20px}
+.tl{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:20px;align-items:start}
+.tin{position:sticky;top:16px;padding:22px!important;gap:12px!important}.tin h2{font-size:22px;font-weight:800}
+.stp{display:flex;gap:10px;align-items:flex-start;margin-top:4px}.sn{flex:none;width:24px;height:24px;border-radius:99px;background:var(--acc);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center}.stp b{font-size:14px}.stp p{font-size:12.5px;color:var(--mute);line-height:1.4}
+.tin .chk{gap:8px}.tin .chk label{border:1px solid var(--line);border-radius:9px;padding:7px 11px;font-size:13.5px;font-weight:600;cursor:pointer;background:var(--card2)}
+.warnbox{background:var(--warnBg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:12.5px}
+.tout{display:flex;flex-direction:column;gap:14px;min-width:0}
+.empty{border:1.5px dashed var(--line);border-radius:16px;padding:28px;color:var(--mute);font-size:14px}.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.live{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.lvh{display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px}.lvb{border:0;padding:8px 0 0;opacity:.75;max-height:320px;overflow:auto}
+.spin{width:16px;height:16px;border-radius:99px;border:2.5px solid var(--line);border-top-color:var(--acc);animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.req{align-self:flex-end;max-width:85%;background:var(--tint);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:14px;white-space:pre-wrap}.req span{display:block;font-size:11.5px;font-weight:700;color:var(--accInk)}
+.old{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}.old summary{font-size:13px;font-weight:700;color:var(--mute)}
+.ans{display:flex;flex-direction:column;gap:12px}
+.sumbox{background:var(--tint);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.6}.sumbox p{margin:0}
+.stabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}.stabs button{height:38px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-weight:700;font-size:14px}.stabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.spanel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:14px;line-height:1.6}
+.sec h3,.sec h4{font-size:14px;font-weight:800;margin:14px 0 6px}.sec h3:first-child,.sec h4:first-child{margin-top:0}.sec p{margin:6px 0}.sec ul,.sec ol{margin:6px 0;padding-left:20px}
+.sec table{border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto}.sec th,.sec td{border:1px solid var(--line);padding:5px 8px;text-align:start;vertical-align:top}
+.cb{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0}
+.cb pre{margin:0;flex:1 1 100%;white-space:pre-wrap;overflow-wrap:anywhere;font:600 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink)}.cb code{font:inherit;background:none;padding:0}
+.cbb{height:30px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--acc);font-weight:700;font-size:12.5px}
+.meta{font-size:12px;font-weight:600;color:var(--ok)}.meta.over{color:var(--bad)}
+.tagcb pre{display:none}.chips{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:600}.chip.over{border-color:var(--bad);color:var(--bad)}
+.cs .cbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:14px;line-height:1.55}.cbox>h3{font-size:15px;font-weight:800;margin:0 0 8px}
+.cbox.rec{background:var(--okBg);border-color:transparent}.cbox.rec>h3{color:var(--ok)}
+.strats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;align-items:start}
+.bub{background:var(--acc);border:0;border-radius:16px 16px 4px 16px;margin:6px 0 6px 18px;padding:10px 12px;flex-wrap:nowrap;align-items:flex-start}.bub pre{color:#fff;font-weight:500;flex:1 1 auto}.bub .cbb{background:rgba(255,255,255,.16);border-color:transparent;color:#fff;margin-left:auto}
+@media (max-width:980px){.tl{grid-template-columns:1fr}.tin{position:static}}
+.tl{grid-template-columns:minmax(300px,400px) minmax(0,1fr)}
+.tin{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.tout{min-width:0}
+.tin textarea[data-in=seo_prod]{min-height:230px}.tin textarea[data-in=cs_chat]{min-height:230px}
+.sec table{display:table;width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px}
+.sec th{background:var(--surf);font-weight:700;color:var(--mute);text-align:start;padding:9px 12px;border:0;border-bottom:1px solid var(--line)}
+.sec td{border:0;border-bottom:1px solid var(--line);padding:9px 12px}.sec tr:last-child td{border-bottom:0}
+.sec td .chips{gap:4px}.sec td .chip{font-size:12px;padding:3px 9px;background:var(--card2)}
+.sec td:first-child{font-weight:700;white-space:nowrap}
+.lcb{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.lcb code{font:600 14px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;background:none;padding:0;flex:1 1 320px}
+mark.ph{background:#FDE047;color:#713F12;border-radius:5px;padding:1px 5px;font-weight:700;box-shadow:0 0 0 2px #F59E0B}
+.phwarn{background:var(--warnBg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:700}
+.bub .phb{display:block;font-size:11px;font-weight:800;color:#FDE047;margin-bottom:2px}
+.cs .top2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.cs .cbox{padding:12px 14px!important;font-size:13.5px!important}.cs .cbox ul{margin:4px 0;padding-left:18px}.cs .cbox p{margin:4px 0}
+.cs .spanel{padding:12px 14px}.fit{font-size:13px;color:var(--mute);margin-bottom:6px}
+.bgrp>h5{font-size:12px;font-weight:800;color:var(--accInk);text-transform:uppercase;letter-spacing:.03em;margin:4px 0}
+details.br{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-top:8px;background:var(--card2)}details.br>summary{font-size:13px;font-weight:700;cursor:pointer}
+.bub{margin:5px 0 5px 24px;padding:8px 10px 8px 12px;gap:8px}.bub pre{font-size:13.5px}.bub .cbb{height:26px;padding:0 9px;font-size:11.5px}
+.rtag{font-size:11px;font-weight:800;background:var(--okBg);color:var(--ok);border-radius:6px;padding:2px 6px;margin-left:6px}
+.stabs button .rtag{background:rgba(255,255,255,.2);color:inherit}
+@media (max-width:980px){.tin{position:static;max-height:none;overflow:visible}}
+
+
+.tool .card{padding:24px;display:flex;flex-direction:column;gap:16px}
+.tool textarea{width:100%;min-height:96px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;resize:vertical}
+.tool label.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+.chk{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}.chk label{display:flex;gap:6px;align-items:center}
+.chk input{width:18px;height:18px;accent-color:var(--acc)}
+.log{display:flex;flex-direction:column;gap:14px}
+.msg{border-radius:18px;padding:16px 18px;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.msg.u{background:var(--tint);color:var(--accInk);align-self:flex-end;max-width:85%;white-space:pre-wrap}
+.msg.a{background:var(--card);border:1px solid var(--line)}
+.msg.a h1,.msg.a h2,.msg.a h3,.msg.a h4{font-size:16px;margin:14px 0 6px}.msg.a h1:first-child,.msg.a h2:first-child,.msg.a h3:first-child{margin-top:0}
+.msg.a p{margin:6px 0}.msg.a ul,.msg.a ol{margin:6px 0;padding-left:22px}
+.msg.a code{background:var(--tint);padding:1px 5px;border-radius:6px;font-size:13px}
+.msg.a pre{background:var(--tint);padding:10px;border-radius:10px;overflow:auto;white-space:pre-wrap}.msg.a pre code{background:none;padding:0}
+.msg.a table{border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto}.msg.a th,.msg.a td{border:1px solid var(--line);padding:5px 8px;text-align:start;vertical-align:top}
+.msg.a blockquote{margin:6px 0;padding:8px 12px;background:var(--surf);border-radius:10px;color:var(--mute)}
+.msg .acts{margin-top:10px}
+.follow{display:flex;gap:10px;align-items:flex-end}.follow textarea{min-height:52px}
+.thinking{color:var(--mute);font-style:italic}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Menu utama">
+<div class="brand"><svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex:none"><defs><linearGradient id="bce-g" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#5b6ef5"/><stop offset="1" stop-color="#12b39c"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#bce-g)"/><g stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 32 L19 24 L26 28 L34 16" opacity=".95"/></g><g fill="#fff"><circle cx="12" cy="32" r="2.7"/><circle cx="19" cy="24" r="2.7"/><circle cx="26" cy="28" r="2.7"/><circle cx="34" cy="16" r="3.4"/></g></svg><div><b>Birru Creative</b><small id="brandSub">Evaluasi akun Fiverr</small></div></div><p class="menuh">Menu</p>
+<div class="tabs" role="tablist"><a href="#" class="on" aria-current="page" data-tab="p-upload">Review akun</a><a href="#" data-tab="p-lap">Laporan</a><a href="#" data-tab="p-hist">Riwayat</a><a href="#" data-tab="p-log">Log perubahan gig</a><a href="#" data-tab="p-seo">SEO gig</a><a href="#" data-tab="p-cs">CSing</a><a href="#" data-tab="p-think">Metode</a></div>
+<div class="sidefoot"><b id="footAkun">Birru Creative Ecosystem</b><span id="footStore">Halaman ini privat. Riwayat mingguan dan log gig tersimpan di halaman; screenshot tersimpan di browser ini.</span></div>
+</nav>
+<header class="topbar"><div><h1 id="topTitle">Review akun</h1><p id="topSub">Unggah screenshot Fiverr, cek angkanya, lalu mulai evaluasi.</p></div><div class="tacts"><span id="pdfMsg" aria-live="polite"></span><button class="btn main" type="button" id="pdfBtn" hidden>Unduh laporan PDF</button><button class="iconbtn" id="themeBtn" type="button" aria-label="Ganti tema terang atau gelap" title="Ganti tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></header>
+
+<div id="p-upload" style="display:flex;flex-direction:column;gap:24px">
+<section class="hero up">
+<div class="htop"><div><p class="eyebrow" id="akunLine"></p><h1>Evaluasi akun Fiverr</h1><p>Lakukan setiap Jumat. Lengkapi data di bawah, lalu klik Mulai evaluasi di bagian paling bawah.</p></div><div class="pnum"><b id="progTxt">0 dari 5</b><span>data wajib terisi</span></div></div>
+<div class="bar"><i id="progBar"></i></div>
+<ol class="how"><li><span>1</span><div><b>Ambil screenshot</b>Di hari yang sama, rentang tanggal sesuai kotaknya</div></li><li><span>2</span><div><b>Unggah ke kotaknya</b>Claude membaca angkanya</div></li><li><span>3</span><div><b>Cek angka dan isi aktivitas</b>Perbaiki kalau ada yang salah baca</div></li></ol>
+<div class="wchk" id="chk"></div>
+</section>
+<section style="display:flex;flex-direction:column;gap:14px">
+<div class="head"><h2 style="font-size:20px">Identitas akun</h2><p class="where">Diisi sekali. Dipakai di laporan, riwayat, dan tab CSing.</p></div>
+<div class="card form" id="akunForm"></div>
+</section>
+<section aria-labelledby="h-ss" style="display:flex;flex-direction:column;gap:14px">
+<div class="head"><h2 id="h-ss" style="font-size:20px">Screenshot Fiverr</h2><p class="where">Klik kotak unggah atau seret gambar ke dalamnya. Nama buyer tidak dibaca.</p></div>
+<div class="grid" id="slots"></div>
+</section>
+<section style="display:flex;flex-direction:column;gap:14px">
+<div class="head"><h2 style="font-size:20px">Aktivitas minggu ini</h2><p class="where">Isi manual dari laporan harian admin (New Chat, New Order, Complete Order) dan to do list.</p></div>
+<div class="card form" id="manForm"></div>
+</section>
+<div class="card foot">
+<div style="display:flex;flex-direction:column;gap:4px"><b id="missTitle" style="font-size:15px">Belum ada screenshot</b><span id="missText" class="where">Mulai dari screenshot wajib.</span></div>
+<button class="btn main" id="go" type="button">Mulai evaluasi</button>
+</div>
+</div>
+
+<section id="p-lap" hidden aria-label="Laporan"><div id="lap" style="display:flex;flex-direction:column;gap:24px"></div></section>
+
+<section id="p-hist" hidden aria-label="Riwayat" style="display:flex;flex-direction:column;gap:20px">
+<div class="card rbox"><div class="head"><h2>Riwayat mingguan</h2><div class="acts"><select id="histMonth" aria-label="Pilih bulan" class="sel"></select><button class="btn" type="button" id="csvBtn">Unduh CSV</button></div></div>
+<p class="where" id="histNote">Setiap kali Mulai evaluasi diklik, ringkasan minggu itu tersimpan di sini. Evaluasi ulang di minggu yang sama menimpa baris minggu itu.</p>
+<div id="histBody"></div></div>
+<div class="card rbox" id="rekapBox"></div>
+</section>
+
+<section id="p-log" hidden aria-label="Log perubahan gig" style="display:flex;flex-direction:column;gap:20px">
+<div class="card rbox">
+<h2>Log perubahan gig</h2>
+<p class="where">Satu perubahan, satu siklus: ubah satu hal, catat angka awal, tunggu, lalu bandingkan. Log ini dipakai laporan untuk menandai gig yang sedang dalam masa uji sehingga tidak diedit lagi.</p>
+<div class="fgrid" id="logForm"></div>
+<div class="acts"><button class="btn main" type="button" id="logAdd">Simpan perubahan</button><span class="where" id="logMsg" aria-live="polite"></span></div>
+</div>
+<div class="card rbox"><h2>Perubahan tercatat</h2><div id="logList"></div></div>
+</section>
+
+<section id="p-think" class="card think" hidden aria-labelledby="h-think">
+<div style="display:flex;flex-direction:column;gap:4px"><h2 id="h-think" style="font-size:26px;color:var(--ink)">Metode evaluasi</h2><span class="where">Kenapa setiap data diminta, urutan pengecekannya, dan dari mana aturannya. <span class="src">[MD]</span> Modul Diagnosa Performa Gig · <span class="src">[MF]</span> Modul Fiverr Nifty · <span class="src">[FV]</span> Help Center Fiverr.</span></div>
+<p class="princ"><b>Prinsipnya: yang dicari bukan angkanya, tetapi penyebabnya.</b> Fiverr menilai tiga langkah buyer: view hanya kesempatan, klik berarti thumbnail dan judul menarik, order atau chat serius berarti gig relevan dan dipercaya. Fiverr paling peduli langkah ketiga. <span class="src">[MD][MF]</span></p>
+<ol class="steps">
+<li class="step"><span class="n">1</span><div style="display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15px">Lihat gejala</h3><p class="where" style="color:var(--ink)">Impression, klik, atau order yang turun? Jangan langsung panik.</p></div></li>
+<li class="step"><span class="n">2</span><div style="display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15px">Cari penyebab</h3><p class="where" style="color:var(--ink)">Masalah data Fiverr, performa gig tertentu, akun sempat vakum, atau pasar di sekitar akun bergerak.</p></div></li>
+<li class="step"><span class="n">3</span><div style="display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15px">Pilih tindakan</h3><p class="where" style="color:var(--ink)">Diam dulu, optimasi gig, sesuaikan posisi di market, atau hubungi Support. Kadang solusinya tidak melakukan apa-apa.</p></div></li>
+<li class="step"><span class="n">4</span><div style="display:flex;flex-direction:column;gap:6px"><h3 style="font-size:15px">Evaluasi</h3><p class="where" style="color:var(--ink)">Ukur dampak satu perubahan sebelum mengubah hal lain. Catat di Log perubahan gig.</p></div></li>
+</ol>
+<div class="sec2"><h3 style="font-size:17px">Empat penyebab, empat tindakan <span class="src">[MD]</span></h3>
+<table><tr><th>Penyebab</th><th>Cirinya</th><th>Yang dilakukan</th></tr>
+<tr><td>Data bermasalah</td><td>Angka 0 mendadak di semua gig, banyak seller lain mengalami hal sama</td><td>Tunggu, jangan ubah apa pun. Cek besok. Hubungi Support bila bertahan beberapa hari.</td></tr>
+<tr><td>Performa gig turun</td><td>Turun bertahap, hanya di gig tertentu</td><td>Diagnosa dulu sebelum mengubah gig.</td></tr>
+<tr><td>Sempat vakum</td><td>Setelah lama tidak aktif atau respons melambat</td><td>Bangun lagi konsistensi.</td></tr>
+<tr><td>Pasar bergerak</td><td>CTR, conversion, rating, response stabil, impression tetap turun</td><td>Sesuaikan posisi di market: cek posisi, bandingkan kompetitor.</td></tr></table></div>
+<div class="sec2"><h3 style="font-size:17px">Diagnosa per gig</h3>
+<table><tr><th>Kondisi</th><th>Yang dicek</th></tr>
+<tr><td>Impression turun</td><td>Keyword, relevansi, kondisi market, volume pencarian. Cek posisi dengan cek-gig-incognito. <span class="src">[MD]</span></td></tr>
+<tr><td>Impression aman, klik turun</td><td>Thumbnail, judul, positioning. <span class="src">[MD]</span></td></tr>
+<tr><td>Klik aman, order turun</td><td>Harga, paket, portfolio, review, cara closing di chat. <span class="src">[MD]</span></td></tr>
+<tr><td>Klik banyak, order 0 (gig jebakan)</td><td>Paling berbahaya. Urutan aman: deskripsi baris paling atas, harga dan paket (naikkan value), lalu cara CS-ing. Jangan tambah keyword, jangan kejar view, jangan edit tiap hari, jangan ganti semua sekaligus. <span class="src">[MF]</span></td></tr>
+<tr><td>Ada order</td><td>Jangan edit. <span class="src">[MF]</span></td></tr>
+<tr><td>View sedikit, belum ada order</td><td>Masih aman, pantau. <span class="src">[MF]</span></td></tr></table></div>
+<div class="sec2"><h3 style="font-size:17px">Satu perubahan, satu siklus <span class="src">[MD][MF]</span></h3>
+<ul style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.55"><li>Setelah edit, Fiverr menguji gig sekitar 7–14 hari. Hari 1–7 jangan apa-apa; hari 7–14 lihat satu hal: ada order atau tidak.</li><li>Ubah satu hal saja, catat angka awal (impression, CTR, klik, conversion; organic dan ads dipisah), tunggu 15–30 hari, lalu bandingkan.</li><li>Perubahan besar (harga, paket, positioning, Ads): tunggu 2–3 bulan sebelum perubahan besar berikutnya.</li><li>Setiap perubahan wajib bisa dibatalkan: simpan thumbnail lama, catat keyword lama, screenshot deskripsi lama.</li><li>Mengganti tag: riset kompetitor, pakai search suggestion Fiverr, ganti 1–2 tag saja, jangan hapus tag yang masih mendatangkan traffic.</li></ul></div>
+<div class="sec2"><h3 style="font-size:17px">Fiverr Ads <span class="src">[MD]</span></h3>
+<table><tr><th>Kondisi</th><th>Yang dicek</th></tr><tr><td>Impression Ads rendah</td><td>Kompetisi dan budget</td></tr><tr><td>Klik rendah</td><td>Thumbnail dan title</td></tr><tr><td>Klik tinggi, order rendah</td><td>Paket, harga, portfolio</td></tr><tr><td>Conversion turun</td><td>Halaman gig dan cara closing</td></tr></table>
+<p class="where" style="color:var(--ink)">Evaluasi Ads setelah sekitar 30 hari dan bandingkan dengan periode sebelumnya. Jangan menaikkan budget setiap kali order turun. Prasyarat: thumbnail profesional, portfolio kuat, deskripsi jelas, FAQ membantu, rating dan review sehat.</p></div>
+<div class="sec2"><h3 style="font-size:17px">Level Fiverr <span class="src">[FV]</span></h3>
+<table><tr><th>Level</th><th>Success</th><th>Rating</th><th>Response</th><th>Orders</th><th>Unique clients</th><th>Earnings</th></tr><tr><td>Level 1</td><td>5+</td><td>4.4+</td><td>80%</td><td>5</td><td>3</td><td>$400</td></tr><tr><td>Level 2</td><td>7+</td><td>4.6+</td><td>90%</td><td>20</td><td>10</td><td>$2.000</td></tr><tr><td>Top Rated</td><td>9+</td><td>4.7+</td><td>90%</td><td>40</td><td>20</td><td>$10.000 + evaluasi manual</td></tr></table>
+<p class="where" style="color:var(--ink)">Turun di bawah kriteria: grace period 30 hari. Success score sangat rendah: label low performance dan visibilitas turun.</p></div>
+<div class="sec2"><h3 style="font-size:17px">KPI admin marketing <span class="src">[MF]</span></h3>
+<p class="where" style="color:var(--ink)">Impresi minimal 300 dan klik minimal 15 per 7 hari; minimal 3 projek per minggu; rating minimal 4.8; success score minimal 8; response rate 100%; 10 gig aktif; kontak 5 klien lama per minggu; minimal 1 portfolio per minggu.</p></div>
+<div class="sec2"><h3 style="font-size:17px">Patokan sementara</h3>
+<p class="where" style="color:var(--ink)">Belum ada di modul, dipakai sampai Koordinator menetapkan angka resmi: CTR minimal 1%; impression 7 hari turun 30% (waspada) atau 50% (bahaya) dibanding 7 hari sebelumnya; gig jebakan bila minimal 10 klik tanpa order dalam 14 hari; ROAS Ads minimal 2.</p></div>
+<div class="sec2"><h3 style="font-size:17px">Skill yang tersambung</h3>
+<table><tr><th>Kebutuhan</th><th>Skill</th><th>Di mana</th></tr>
+<tr><td>Posisi gig per keyword dan loves</td><td>cek-gig-incognito</td><td>Chat Claude (butuh browser). Laporan memberi perintah siap salin saat gig mengalami impression turun atau tidak tampil.</td></tr>
+<tr><td>Kompetitor halaman 1</td><td>riset-kompetitor-page1</td><td>Chat Claude</td></tr>
+<tr><td>Riset benchmark dan draft gig</td><td>rnd-gig</td><td>Chat Claude (riset lengkap) dan tab SEO gig (draft dari data yang ditempel)</td></tr>
+<tr><td>Balas buyer</td><td>cs-inggris-advance-3d, cs-inggris-advance-gfs</td><td>Tab CSing</td></tr>
+<tr><td>Balas Mira</td><td>cs-mira-headhunter-3d, cs-mira-headhunter-gfs</td><td>Tab CSing</td></tr></table></div>
+</section>
+
+<section id="p-seo" class="tool" hidden aria-label="SEO gig">
+<div class="tl">
+<div class="card tin">
+<div class="stp"><span class="sn">1</span><div><b>Gig yang diperbaiki</b><p>Tempel judul, tag, deskripsi, dan paket gig saat ini. Untuk gig baru, cukup jelaskan produknya.</p></div></div>
+<textarea data-in="seo_gig" aria-label="Gig saat ini" placeholder="Judul: I will create low poly character for unity&#10;Tag: low poly, ...&#10;Deskripsi: ...&#10;Paket: Basic $30 ..."></textarea>
+<div class="stp"><span class="sn">2</span><div><b>Keyword dan benchmark</b><p>Keyword target, lalu tempel hasil riset kompetitor atau tag benchmark kalau ada.</p></div></div>
+<textarea data-in="seo_bench" aria-label="Keyword dan benchmark" style="min-height:110px" placeholder="Keyword: low poly character&#10;Tag benchmark: low poly, game asset, 3d character, ..."></textarea>
+<div class="stp"><span class="sn">3</span><div><b>Masalah dari evaluasi</b><p>Terisi otomatis dari tombol di Laporan. Boleh diubah.</p></div></div>
+<textarea data-in="seo_issue" aria-label="Masalah dari evaluasi" style="min-height:72px" placeholder="Contoh: gig jebakan, 300 impression, 15 klik, 0 order dalam 14 hari"></textarea>
+<div class="stp"><span class="sn">4</span><div><b>Pilih yang dibuat</b></div></div>
+<div class="chk" role="group" aria-label="Yang dibuat"><label><input type="checkbox" data-sk="judul" checked>Judul</label><label><input type="checkbox" data-sk="tag" checked>5 tag</label><label><input type="checkbox" data-sk="desk" checked>Deskripsi</label><label><input type="checkbox" data-sk="paket">Paket</label><label><input type="checkbox" data-sk="faq">FAQ</label></div>
+<p class="warnbox"><b>Ingat:</b> satu perubahan, satu siklus. Pakai satu bagian saja dari hasil ini, catat di Log perubahan gig, lalu tunggu 15 sampai 30 hari. Riset benchmark lengkap dengan browser dikerjakan di chat dengan skill rnd-gig.</p>
+<div class="acts"><button class="btn main" type="button" data-run="seo">Buat draft gig</button><button class="btn" type="button" data-reset="seo">Mulai ulang</button></div>
+</div>
+<div class="tout"><div class="log" id="log-seo" aria-live="polite"></div>
+<div class="follow" id="fol-seo" hidden><textarea data-fol="seo" aria-label="Minta revisi" placeholder="Minta revisi, misalnya: judul pakai keyword game asset"></textarea><button class="btn main" type="button" data-send="seo">Kirim</button></div></div>
+</div>
+</section>
+
+<section id="p-cs" class="tool" hidden aria-label="CSing">
+<div class="tl">
+<div class="card tin">
+<div class="stp"><span class="sn">1</span><div><b>Jenis pesan dan niche</b></div></div>
+<div class="fgrid" style="grid-template-columns:1fr 1fr"><label class="f">Jenis<select data-in="cs_mode" class="sel"><option value="buyer">Pesan buyer</option><option value="mira">Pesan dari Mira (AI headhunter)</option></select></label><label class="f">Niche<select data-in="cs_niche" class="sel"><option value="3d">3D</option><option value="gfs">Anime &amp; GFS</option></select></label></div>
+<div class="stp"><span class="sn">2</span><div><b>Tempel pesan</b><p>Boleh beberapa pesan beserta balasan sebelumnya (baris "Me").</p></div></div>
+<textarea data-in="cs_chat" aria-label="Pesan" style="min-height:170px" placeholder="Looks good, nice work, how much to add another head?"></textarea>
+<div class="stp"><span class="sn">3</span><div><b>Arahan admin</b><p>Bahasa Indonesia. Harga, durasi, dan link karya ditulis di sini.</p></div></div>
+<textarea data-in="cs_info" aria-label="Arahan" style="min-height:80px" placeholder="Berikan balasan dan jelaskan tambahan kepala $15 diskon 10% karena klien repeat"></textarea>
+<div class="acts"><button class="btn main" type="button" data-run="cs">Buat balasan</button><button class="btn" type="button" data-reset="cs">Mulai ulang</button></div>
+</div>
+<div class="tout"><div class="log" id="log-cs" aria-live="polite"></div>
+<div class="follow" id="fol-cs" hidden><textarea data-fol="cs" aria-label="Pesan lanjutan" placeholder="Buyer membalas lagi? Tempel di sini, atau beri arahan baru"></textarea><button class="btn main" type="button" data-send="cs">Kirim</button></div></div>
+</div>
+</section>
+
+<style>
+.sel{height:40px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
+.form{padding:18px 20px!important}
+.fgrid label.f input,.fgrid label.f select,.fgrid label.f textarea{height:40px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:500}
+.fgrid label.f textarea{height:auto;min-height:64px;padding:8px 10px;resize:vertical}
+.fgrid label.f span.h{font-size:11.5px;font-weight:500;color:var(--mute)}
+.guide{list-style:decimal;margin:0;padding-left:18px;font-size:13px;line-height:1.5;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 30px}
+.guide li+li{margin-top:3px}
+.gtab td,.gtab th{vertical-align:top}
+.gtab td.act{min-width:220px}
+.gk{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;margin:0 4px 4px 0}
+.cmd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:6px}.cmd code{font:600 12.5px/1.4 "Plus Jakarta Sans",system-ui,sans-serif;flex:1 1 220px;overflow-wrap:anywhere}
+.htab{width:100%;border-collapse:collapse;font-size:13px}.htab th,.htab td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}.htab th{color:var(--mute);font-weight:700;background:var(--surf)}
+.dl{font-size:11px;font-weight:700;margin-left:4px}.dl.up{color:var(--ok)}.dl.down{color:var(--bad)}
+.logi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13.5px}.logi:last-child{border-bottom:0}
+.logi .lm{color:var(--mute);font-size:12.5px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.kpi>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}.kpi b{font-size:16px}.kpi span{font-size:12px;color:var(--mute)}
+.think .sec2{display:flex;flex-direction:column;gap:10px}.think table{border-collapse:collapse;font-size:13px;width:100%}.think th,.think td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:start;vertical-align:top}.think th{color:var(--mute);background:var(--surf)}
+.src{font-size:11px;font-weight:700;color:var(--accInk)}
+.viz{margin:0;display:flex;flex-direction:column;gap:7px}.viz figcaption{font-size:12px;font-weight:700;color:var(--accInk);margin-bottom:2px}
+.hb3{display:grid;grid-template-columns:minmax(90px,34%) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:12.5px}.hb3 .hl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}.hb3 b{font-weight:700;white-space:nowrap;font-size:12.5px}
+.ht{position:relative;height:14px;background:var(--surf);border-radius:99px}.ht i{position:absolute;left:0;top:0;height:100%;border-radius:99px}.ht i.h2{background:transparent;border:2px dashed var(--mute2);height:100%;box-sizing:border-box}.ht em,.pt em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);border-radius:2px}
+.lgd{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mute);margin:2px 0 0}.lgd i{display:inline-block;width:12px;height:8px;border-radius:3px;margin-right:5px;vertical-align:0}.lgd i.h2l{border:2px dashed var(--mute2);background:none}
+.fun{display:flex;flex-direction:column;gap:4px}.fst{display:grid;grid-template-columns:80px minmax(0,1fr) 70px 110px;gap:10px;align-items:center;font-size:13px}.fst>div{height:26px;display:flex;justify-content:center}.fst>div i{display:block;height:100%;border-radius:8px}.fst b{font-size:15px;font-weight:800;text-align:right}.fst small{font-size:11.5px;font-weight:700}.fcv{font-size:11.5px;font-weight:700;color:var(--mute);text-align:center;padding-left:90px}
+.up{color:var(--ok)}.down{color:var(--bad)}
+.pr{display:grid;grid-template-columns:minmax(90px,30%) minmax(0,1fr) 120px;gap:10px;align-items:center;font-size:12.5px}.pt{position:relative;height:12px;background:var(--surf);border-radius:99px}.pt i{position:absolute;left:0;top:0;height:100%;border-radius:99px}.pr b{font-weight:800;text-align:right}.pr b small{font-weight:500;color:var(--mute)}.pr b.mute{color:var(--mute);font-weight:500}
+.kfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}.kf{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}.kf span{font-size:12px;color:var(--mute);font-weight:600}.kf b{font-size:24px;font-weight:800;line-height:1.15}.kf b.down{color:var(--bad)}.kf small{font-size:11.5px;color:var(--mute);font-weight:600}.kf small span{font-size:11.5px}
+.seg{display:flex;height:16px;border-radius:99px;overflow:hidden;background:var(--surf)}.seg i{display:block;height:100%}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}.vgrid.hs{grid-template-columns:minmax(0,1fr) 196px}.vmain{display:flex;flex-direction:column;gap:16px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px}.vmain:empty{display:none}
+@media (max-width:760px){.vgrid.hs{grid-template-columns:1fr}.fst{grid-template-columns:64px minmax(0,1fr) 56px}.fst small{grid-column:2/-1}.fcv{padding-left:0}.pr{grid-template-columns:1fr 100px}.pr .pt{grid-column:1/-1;grid-row:2}}
+.lead{font-size:14px;font-weight:600;margin:0}.why summary,.ar details>summary{font-size:12.5px;color:var(--acc)}.nl{margin:8px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--mute)}
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}.gc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--mute2);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}.gc.g-bahaya{border-top-color:var(--bad)}.gc.g-waspada{border-top-color:#D97706}.gc.g-baik{border-top-color:var(--ok)}.gc.g-tunggu{border-top-color:var(--hero)}
+.gc header{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.gc header b{font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.gk2{font-size:12px;font-weight:800;color:var(--mute);margin:0}
+.mb{display:grid;grid-template-columns:58px minmax(0,1fr) 48px;gap:8px;align-items:center;font-size:12px;color:var(--mute)}.mb>div{height:8px;background:var(--surf);border-radius:99px}.mb i{display:block;height:100%;border-radius:99px;background:var(--hero)}.mb b{color:var(--ink);text-align:right}
+.chips2{display:flex;flex-wrap:wrap;gap:5px}.chips2 span{font-size:11.5px;font-weight:700;background:var(--surf);border-radius:99px;padding:2px 8px}.gperf{font-size:11.5px;color:var(--mute);margin:0}
+.gact{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:6px;font-size:13px}.gact details p{font-size:12.5px;color:var(--mute);margin:6px 0 0}
+.queue{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}.qi{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px}.qi b{font-size:14px}.qi p{margin:4px 0 0;font-size:12.5px;color:var(--mute)}
+.ctag{display:inline-block;color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:1px 7px;margin-right:4px}.cd{display:inline-block;min-width:92px;font-weight:800}
+.thumbs img,.shot{cursor:zoom-in}
+#lap .vgrid .shotside{grid-area:auto;width:auto}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;margin-top:2px}.vgrid.hs{grid-template-columns:minmax(0,1fr) 180px}.vcol{display:flex;flex-direction:column;gap:12px;min-width:0}.vmain{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:14px}
+.shotrow{display:flex;justify-content:flex-start}.shotrow .shotside{width:auto;max-width:100%}.shotrow .shots{display:flex!important;flex-wrap:wrap;gap:8px}.shotrow .shot{width:130px!important}
+.notes{background:var(--tint);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px}.notes .nh{font-size:12.5px;font-weight:800;color:var(--accInk);margin:0 0 4px}.notes ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink);line-height:1.5}
+.hb3{grid-template-columns:minmax(120px,40%) minmax(60px,1fr) auto!important}.hb3 .hl{white-space:normal!important;overflow:visible!important;line-height:1.3}
+.flow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}.fs{flex:1 1 130px;background:var(--card2);border:1px solid var(--line);border-top:4px solid var(--hero);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}.fs span{font-size:12px;font-weight:700;color:var(--mute)}.fs b{font-size:24px;font-weight:800;line-height:1.15}.fs small{font-size:11.5px;font-weight:700}
+.fl{flex:0 1 110px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1px;padding:4px}.fl .fa{font-size:18px;color:var(--mute)}.fl b{font-size:15px;font-weight:800;color:var(--accInk)}.fl small{font-size:11px;color:var(--mute);line-height:1.3}
+.leak{background:var(--warnBg);color:var(--ink);border-radius:10px;padding:10px 14px;font-size:13.5px;margin:4px 0 0}
+@media (max-width:760px){.flow{flex-direction:column}.fl{flex-direction:row;gap:8px;justify-content:flex-start}.vgrid.hs{grid-template-columns:1fr}}
+.gcards{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media (max-width:1100px){.gcards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media (max-width:640px){.gcards{grid-template-columns:1fr!important}}
+.gc header b{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;overflow-wrap:anywhere}.gc header .pill{flex:none}.gc header{min-width:0}
+.mb{grid-template-columns:62px minmax(0,1fr) auto!important}.chips2 span{white-space:nowrap}.cmd2{display:flex;flex-direction:column;gap:6px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}.cmd2 span{font-size:11px;font-weight:700;color:var(--mute)}.cmd2 code{font:600 12.5px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;overflow-wrap:anywhere;white-space:normal}.cmd2 .cbb{align-self:flex-start}.gact .lnk{text-align:left;align-self:flex-start;padding:0}
+
+.pg{display:flex;flex-direction:column;gap:10px}.pgi{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.pgh{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}.pgh .thumbs img{width:96px;height:64px}.pgsel{flex:1 1 260px;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700}.pgsel input{height:40px;padding:0 10px;border:1px solid var(--acc);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600}.pgsel .h{font-weight:500;color:var(--mute)}
+</style>
+
+<script type="application/json" id="akun">__AKUN_JSON__</script>
+<script>
+const AKUN0=JSON.parse(document.getElementById('akun').textContent||'{}');
+const PATOKAN={ctr_min:1,imp_turun_waspada:30,imp_turun_bahaya:50,klik_jebakan:10,roas_min:2,kpi_imp7:300,kpi_klik7:15,kpi_order7:3,kpi_rating:4.8,kpi_success:8,kpi_response:100,kpi_gig:10,kpi_klienlama:5,kpi_portfolio:1};
+const LEVELS={1:{n:'Level 1',ss:5,r:4.4,rr:80,o:5,u:3,e:400},2:{n:'Level 2',ss:7,r:4.6,rr:90,o:20,u:10,e:2000},3:{n:'Top Rated',ss:9,r:4.7,rr:90,o:40,u:20,e:10000}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{if(v===null||v===undefined||v==='')return null;if(typeof v==='number')return isNaN(v)?null:v;const s=String(v).replace(/,/g,'').trim();const m=s.match(/-?\d+(\.\d+)?/);if(!m)return null;let n=Number(m[0]);if(/\d\s*k\b/i.test(s))n*=1000;return n};
+const fmt=n=>n===null||n===undefined?'–':Math.round(n).toLocaleString('id-ID');
+const dec=(n,d=1)=>n===null||n===undefined||isNaN(n)?'–':Number(n).toFixed(d).replace('.',',');
+const pctf=(n,d=0)=>n===null||n===undefined?'–':`${n>0?'+':''}${dec(n,d)}%`;
+const DAY=864e5;
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const toDate=s=>{if(!s)return null;const d=new Date(String(s).slice(0,10)+'T00:00:00');return isNaN(d)?null:d};
+const tgl=d=>d?d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'–';
+const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const dn=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-dn);const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));return `${t.getUTCFullYear()}-W${String(Math.ceil(((t-y0)/DAY+1)/7)).padStart(2,'0')}`};
+const ST={baik:['Baik','var(--okBg)','var(--ok)'],waspada:['Waspada','var(--warnBg)','var(--warn)'],bahaya:['Bahaya','var(--badBg)','var(--bad)'],info:['Info','var(--surf)','var(--mute)'],kosong:['Data belum ada','var(--surf)','var(--mute)'],tunggu:['Tunggu','var(--tint)','var(--accInk)']};
+const RANK={kosong:0,info:0,tunggu:0,baik:1,waspada:2,bahaya:3};
+const worst=a=>a.reduce((w,s)=>RANK[s]>RANK[w]?s:w,'baik');
+const pill=st=>{const [l,b,f]=ST[st]||ST.info;return `<span class="pill" style="background:${b};color:${f}">${l}</span>`};
+
+// ===== Penyimpanan: db (bersama) dengan cadangan localStorage =====
+const LK='fiverr-eval-v1';
+let S={data:{},manual:{},akun:{},report:null};try{S=Object.assign(S,JSON.parse(localStorage.getItem(LK)||'{}'))}catch(e){}
+S.akun=Object.assign({},AKUN0,S.akun||{});
+const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}};
+const STORE={db:null,ready:false,hist:{},log:{},posisi:null,
+ async init(){try{const db=window.claude?.use?await Promise.race([window.claude.use('db'),new Promise(r=>setTimeout(()=>r(null),15000))]):null;this.db=db}catch(e){this.db=null}
+  if(this.db){try{const [h,l,p]=await Promise.all([this.db.collection('minggu').get(),this.db.collection('log').get(),this.db.doc('posisi/terbaru').get()]);h.docs.forEach(d=>this.hist[d.id]=d.data());l.docs.forEach(d=>this.log[d.id]=d.data());this.posisi=p.exists?p.data():null}catch(e){this.db=null}}
+  if(!this.db){try{const x=JSON.parse(localStorage.getItem(LK+'-db')||'{}');this.hist=x.hist||{};this.log=x.log||{};this.posisi=x.posisi||null}catch(e){}}
+  this.ready=true;document.getElementById('footStore').textContent=this.db?'Halaman ini privat. Riwayat mingguan dan log gig tersimpan di halaman dan dapat dibaca Claude untuk rekap bulanan.':'Halaman ini privat. Penyimpanan halaman belum tersedia, jadi riwayat dan log tersimpan di browser ini saja.'},
+ local(){try{localStorage.setItem(LK+'-db',JSON.stringify({hist:this.hist,log:this.log,posisi:this.posisi}))}catch(e){}},
+ async put(col,id,obj){this[col==='minggu'?'hist':'log'][id]=obj;if(this.db){try{await this.db.doc(`${col}/${id}`).set(obj);return}catch(e){}}this.local()},
+ async del(col,id){delete this[col==='minggu'?'hist':'log'][id];if(this.db){try{await this.db.doc(`${col}/${id}`).delete();return}catch(e){}}this.local()},
+ async setPosisi(obj){this.posisi=obj;if(this.db){try{await this.db.doc('posisi/terbaru').set(obj);return}catch(e){}}this.local()}};
+
+// ===== Kotak screenshot =====
+const T={req:['Wajib','var(--tint)','var(--accInk)'],ads:['Wajib kalau beriklan','var(--tint)','var(--accInk)'],opt:['Opsional','var(--surf)','var(--mute)']};
+const GIGROW='rows: array {title (judul gig, boleh terpotong), impressions, clicks, orders, cancellations (angka; persen ditulis angka persennya)}';
+const SLOTS=[
+ {id:'f01',no:'01',t:'Level overview',tag:'req',w:['Buka Fiverr sebagai seller, klik foto profil > Level overview (atau Dashboard > Level).','Pastikan terlihat: Success score, Rating, Response rate, Orders, Unique clients, Earnings, dan level sekarang.'],
+  ask:'Ini halaman Level overview seller Fiverr. Ambil: current_level (teks, misalnya "New seller","Level 1","Level 2","Top Rated"), next_level (teks atau null), success_score, rating, response_rate_pct, orders_completed, unique_clients, earnings_usd, grace_period (teks bila ada peringatan grace period atau turun level, jika tidak null), low_performance (true bila ada label low performance, jika tidak false).'},
+ {id:'f02',no:'02',t:'Analytics Overview',tag:'req',w:['Analytics > tab Overview.','Rentang Last 30 days. Grafik dan baris angka di atasnya ikut masuk.'],
+  ask:'Ini tab Overview di Analytics Fiverr. Ambil: period (teks), earnings_to_date, avg_selling_price, on_time_delivery_pct, orders_completed, earned_in_period, sales_period (angka Sales di legenda grafik bila ada), cancelled_period, completed_period, new_orders_period, daily: array per tanggal {date (YYYY-MM-DD bila bisa, jika tidak teks), sales, new_orders, completed, cancelled} yang diperkirakan dari grafik.'},
+ {id:'f03',no:'03',t:'Active gigs, 7 hari',tag:'req',multi:true,w:['Menu Gigs > tab Active.','Ubah rentang kanan atas ke Last 7 days.','Unggah semua bagian tabel bila perlu digulir.'],
+  ask:`Ini tabel Active gigs di Fiverr (rentang 7 hari). Ambil: period (teks rentang di kanan atas), ${GIGROW}.`},
+ {id:'f04',no:'04',t:'Active gigs, 14 hari',tag:'req',multi:true,w:['Tabel yang sama dengan 03.','Ubah rentang ke Last 14 days. Dipakai untuk membandingkan 7 hari terakhir dengan 7 hari sebelumnya.'],
+  ask:`Ini tabel Active gigs di Fiverr (rentang 14 hari). Ambil: period (teks rentang di kanan atas), ${GIGROW}.`},
+ {id:'f05',no:'05',t:'Gig performance per gig',tag:'opt',multi:true,perGig:true,w:['Analytics > tab Gig performance, pilih satu gig.','Cukup 2–3 gig yang dijadikan fokus minggu ini, misalnya gig andalan atau gig yang sedang bermasalah.','Satu screenshot untuk satu gig.','Setelah terbaca, pilih atau ketik nama gig di kolom Gig ini pada setiap gambar.'],
+  ask:'Ini tab Gig performance di Analytics Fiverr untuk satu gig. Ambil: gigs: array berisi satu objek {gig (judul gig yang dipilih), period, ctr_pct, ctr_beat_pct (angka X dari teks "outperforming X% of sellers" untuk CTR, jika tidak null), conversion_pct, conv_beat_pct, impressions, clicks, orders}.'},
+ {id:'f06',no:'06',t:'Orders breakdown',tag:'opt',multi:true,perGig:true,w:['Analytics > tab Orders breakdown, pilih gig.','Memisahkan order Organic dan Fiverr Ads.','Cukup 2–3 gig yang dijadikan fokus minggu ini, sama dengan gig di kotak 05.','Satu screenshot untuk satu gig.','Setelah terbaca, pilih atau ketik nama gig di kolom Gig ini pada setiap gambar.'],
+  ask:'Ini tab Orders breakdown di Analytics Fiverr untuk satu gig. Ambil: gigs: array berisi satu objek {gig, period, organic, fiverr_ads, coupons, buyer_briefs, fiverrs_choice, fiverr_pro}.'},
+ {id:'f07',no:'07',t:'Fiverr Ads',tag:'ads',multi:true,w:['Growth & Marketing > Fiverr Ads (Promoted Gigs).','Bagian Ad overview dan tabel per gig. Rentang This month atau Last 30 days.'],
+  ask:'Ini halaman Fiverr Ads. Ambil: period (teks), services_promoted, daily_budget (angka dari Manage daily budget bila ada), impressions, clicks, orders, spend, sales, rows: array per gig {title, cpc_cap, impressions, clicks, orders, cpc, spend, sales}.'},
+ {id:'f08',no:'08',t:'Order aktif',tag:'req',multi:true,w:['Dashboard seller > kartu Orders.','Pastikan baris filter (Active, Late, Rejected, Dispute, In progress, Incomplete, Delivered) beserta angkanya ikut terlihat.','Kolom Status, Due date, dan Price harus terlihat. Gulir daftar dan unggah screenshot berikutnya tanpa baris yang terulang.','Nama client tidak dibaca.'],
+  ask:'Ini kartu Orders di dashboard seller Fiverr. Ambil: counts: objek {active, late, rejected, dispute, in_progress, incomplete, delivered} dari angka dalam kurung di baris filter (null bila tidak terlihat), lalu orders: array per baris tabel, urut dari atas, {status (teks persis di label status, misalnya IN PROGRESS, REQS. NEEDED, DELIVERED, LATE, REVISION, CANCELLED), due_text (teks di kolom Due date persis seperti "1d, 1h", "11d, 12h", atau "Late 2d"; null bila kosong), price (angka dolar dari kolom Price)}. JANGAN sertakan nama atau username client dan jangan menebak judul gig dari gambar thumbnail.'},
+];
+const REQ=['f01','f02','f03','f04','f08'];
+const AKF=[['nama','Nama akun','text','Contoh: Airi Himari'],['link','Link profil publik','url','https://www.fiverr.com/username'],['unit','Unit','text','Contoh: Nifty Studio'],['niche','Niche','select',['3D','Anime & GFS']],['admin','Admin pemegang akun','text',''],['target_minggu','Target earning per minggu ($)','number','Contoh: 125']];
+const MANF=[['earning','Earning minggu ini ($)','number',''],['chat','New chat 7 hari','number','Dari laporan harian'],['order_baru','New order 7 hari','number',''],['selesai','Complete order 7 hari','number',''],['iklan_mulai','Tanggal mulai iklan (kalau beriklan)','date',''],['catatan','Catatan minggu ini','textarea','Promo, libur, gangguan produksi, dll']];
+const fieldHTML=(store,[k,l,t,ph])=>{const v=store[k]??'';if(t==='select')return `<label class="f">${l}<select data-f="${k}">${ph.map(o=>`<option${String(v)===o?' selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
+ if(t==='textarea')return `<label class="f" style="grid-column:1/-1">${l}<textarea data-f="${k}" placeholder="${esc(ph)}">${esc(v)}</textarea></label>`;
+ return `<label class="f">${l}<input data-f="${k}" type="${t}" ${t==='number'?'inputmode="decimal" step="any" min="0"':''} value="${esc(v)}" placeholder="${esc(ph)}">${t==='number'&&ph&&!/^Contoh/.test(ph)?`<span class="h">${esc(ph)}</span>`:''}</label>`};
+function renderForms(){
+ document.getElementById('akunForm').innerHTML=`<div class="fgrid">${AKF.map(f=>fieldHTML(S.akun,f)).join('')}</div>`;
+ document.getElementById('manForm').innerHTML=`<div class="fgrid">${MANF.map(f=>fieldHTML(S.manual,f)).join('')}</div>`;
+ akunLine()}
+function akunLine(){const a=S.akun;const t=[a.nama,a.unit,a.niche].filter(Boolean).join(' · ');document.getElementById('akunLine').textContent=t||'Isi identitas akun';document.getElementById('brandSub').textContent=a.nama?`Fiverr · ${a.nama}`:'Evaluasi akun Fiverr';document.getElementById('footAkun').textContent=a.nama||'Birru Creative Ecosystem';const ns=document.querySelector('[data-in="cs_niche"]');if(ns&&!TSget('cs_niche'))ns.value=/3d/i.test(a.niche||'')?'3d':'gfs'}
+function TSget(k){try{return (JSON.parse(localStorage.getItem('fiverr-tools-v1')||'{}').in||{})[k]}catch(e){return null}}
+document.getElementById('akunForm').addEventListener('input',e=>{const f=e.target.dataset.f;if(f){S.akun[f]=e.target.value;save();akunLine()}});
+document.getElementById('akunForm').addEventListener('change',e=>{const f=e.target.dataset.f;if(f){S.akun[f]=e.target.value;save();akunLine()}});
+document.getElementById('manForm').addEventListener('input',e=>{const f=e.target.dataset.f;if(f){S.manual[f]=e.target.value;save()}});
+document.getElementById('manForm').addEventListener('change',e=>{const f=e.target.dataset.f;if(f){S.manual[f]=e.target.value;save()}});
+
+const thumbs={},busy={},errs={},notes={};
+let samplerP=null;const sampler=()=>samplerP||(samplerP=(window.claude?.use?window.claude.use('sample'):Promise.resolve(null)));
+const LBL={period:'Periode',current_level:'Level sekarang',next_level:'Level berikutnya',success_score:'Success score',rating:'Rating',response_rate_pct:'Response rate (%)',orders_completed:'Orders selesai',unique_clients:'Unique clients',earnings_usd:'Earnings ($)',grace_period:'Grace period',low_performance:'Low performance',earnings_to_date:'Earnings to date ($)',avg_selling_price:'Avg selling price ($)',on_time_delivery_pct:'On-time delivery (%)',earned_in_period:'Earned in period ($)',sales_period:'Sales ($)',cancelled_period:'Cancelled',completed_period:'Completed',new_orders_period:'New orders',services_promoted:'Gig dipromosikan',daily_budget:'Budget harian ($)',impressions:'Impressions',clicks:'Clicks',orders:'Orders',spend:'Spend ($)',sales:'Sales ($)',tanggal:'Tanggal',rows:'Baris',counts:'Angka di baris filter',active:'Active',late:'Late',rejected:'Rejected',dispute:'Dispute',in_progress:'In progress',incomplete:'Incomplete (reqs. needed)',delivered:'Delivered',status:'Status',due_text:'Due date (sisa)',price:'Price ($)',gigs:'Gig',daily:'Harian'};
+const lbl=k=>LBL[k]||k.replace(/_pct$/,' (%)').replace(/_/g,' ');
+function slotHTML(s){
+ const [tag,bg,fg]=T[s.tag];const d=S.data[s.id];let body='';
+ const th=(thumbs[s.id]||[]).map(u=>`<img src="${u}" alt="Screenshot yang diunggah">`).join('');
+ if(busy[s.id])body=`<div class="res wait"><b>Claude sedang membaca screenshot…</b>${th?`<div class="thumbs">${th}</div>`:''}</div>`;
+ else if(errs[s.id])body=`<div class="res err"><b>Belum terbaca</b><span>${esc(errs[s.id])}</span></div>`;
+ if(0)body+=`<div class="res ok"><div class="rhead"><div><b>Terisi dari chat Claude</b><span>Data posisi ${esc(STORE.posisi.tanggal||'')}: ${(STORE.posisi.rows||[]).length} baris.</span></div></div></div>`;
+ if(d&&!busy[s.id])body+=resultHTML(s,d,th);
+ if(!busy[s.id])body+=`<label class="drop" data-drop="${s.id}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m6 10 6-6 6 6"/><path d="M4 20h16"/></svg>${d?(s.pdf?'Tambah PDF atau screenshot':'Tambah screenshot'):(s.pdf?'Unggah PDF atau screenshot':'Unggah screenshot (boleh lebih dari satu)')}<input type="file" accept="image/png,image/jpeg,image/webp${s.pdf?',application/pdf':''}" multiple data-file="${s.id}" style="position:absolute;width:1px;height:1px;opacity:0"></label>`;
+ const ok=!!d;const has=d&&!busy[s.id];
+ return `<article class="card slot${ok?' done':''}${has?' has':''}" id="${s.id}"><div class="info"><span class="num" aria-hidden="true">${ok?'✓':s.no}</span><div><h3>${s.t}<span class="pill" style="background:${bg};color:${fg}">${tag}</span></h3></div></div>
+ <figure><figcaption>Cara mengambil</figcaption><ol class="guide">${s.w.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></figure><div class="act">${body}</div></article>`}
+function gigOptions(){const t=[...new Set([...(S.data.f04?.rows||[]),...(S.data.f03?.rows||[])].map(r=>String(r.title||'').trim()).filter(Boolean))];return t}
+function perGigHTML(s,d){const rows=d.gigs||[];const opts=gigOptions();const L={f05:[['ctr_pct','CTR (%)'],['ctr_beat_pct','CTR lebih baik dari (% seller)'],['conversion_pct','Conversion (%)'],['conv_beat_pct','Conversion lebih baik dari (% seller)'],['impressions','Impressions'],['clicks','Clicks'],['orders','Orders']],f06:[['organic','Organic'],['fiverr_ads','Fiverr Ads'],['coupons','Coupons'],['buyer_briefs','Buyer briefs'],['fiverrs_choice',"Fiverr's choice"],['fiverr_pro','Fiverr Pro']]}[s.id];
+ const dl=`gl-${s.id}`;
+ return `<datalist id="${dl}">${opts.map(o=>`<option value="${esc(o)}"></option>`).join('')}</datalist><div class="pg">${rows.map((r,i)=>{const u=(thumbs[s.id]||[])[i];const known=opts.some(o=>sameGig(o,r.gig));return `<div class="pgi"><div class="pgh">${u?`<span class="thumbs"><img src="${u}" alt="Screenshot ${i+1}"></span>`:''}<label class="f pgsel">Gig ini${opts.length?'':' <span class="h">(unggah Active gigs dulu supaya muncul daftar judul)</span>'}<input list="${dl}" data-edit="${s.id}" data-arr="gigs" data-i="${i}" data-k="gig" value="${esc(r.gig??'')}" placeholder="Pilih atau ketik judul gig"></label><button class="cbb" type="button" data-delimg="${s.id}:${i}">Hapus gambar</button></div>${r.gig&&opts.length&&!known?'<p class="rnote" style="margin:0">Nama gig ini belum cocok dengan judul di Active gigs. Pilih dari daftar supaya masuk ke diagnosa gig yang benar.</p>':''}<div class="flds">${L.map(([k,l])=>`<div class="fld"><label for="${s.id}-${i}-${k}">${esc(l)}</label><input id="${s.id}-${i}-${k}" data-edit="${s.id}" data-arr="gigs" data-i="${i}" data-k="${k}" value="${esc(r[k]??'')}"></div>`).join('')}</div></div>`}).join('')}</div>`}
+function resultHTML(s,d,th){
+ if(s.perGig)return `<div class="res ok"><div class="rhead"><div><b>Terbaca. Tentukan gig tiap gambar</b><span>${(d.gigs||[]).length} gambar${(d.gigs||[]).length>3?'. Lebih dari 3 gig: pastikan memang semuanya gig fokus':''}. Ubah angka yang salah langsung di kolomnya.</span></div><button class="btn" type="button" data-clear="${s.id}">Hapus semua</button></div>${perGigHTML(s,d)}</div>`;
+ const sc=Object.entries(d).filter(([k,v])=>v===null||typeof v!=='object');
+ const arr=Object.entries(d).filter(([k,v])=>Array.isArray(v)&&v.length);
+ const kv=sc.map(([k,v])=>`<div class="fld"><label for="${s.id}-${k}">${esc(lbl(k))}</label><input id="${s.id}-${k}" data-edit="${s.id}" data-k="${esc(k)}" value="${esc(v??'')}"></div>`).join('');
+ const objs=Object.entries(d).filter(([k,v])=>v&&typeof v==='object'&&!Array.isArray(v));
+ const ob=objs.map(([k,v])=>`<p class="evh" style="margin:4px 0 0">${esc(lbl(k))}</p><div class="flds">${Object.entries(v).map(([c,x])=>`<div class="fld"><label for="${s.id}-${k}-${c}">${esc(lbl(c))}</label><input id="${s.id}-${k}-${c}" data-edit="${s.id}" data-obj="${esc(k)}" data-k="${esc(c)}" value="${esc(x??'')}"></div>`).join('')}</div>`).join('');
+ const tabs=arr.map(([k,v])=>{const cols=Object.keys(v[0]||{}).slice(0,7);return `<details${s.multi?' open':''}><summary>${esc(lbl(k))}: ${v.length} baris</summary><div class="scroll"><table class="mini"><thead><tr>${cols.map(c=>`<th scope="col">${esc(lbl(c))}</th>`).join('')}</tr></thead><tbody>${v.slice(0,60).map((r,i)=>`<tr>${cols.map(c=>`<td><input aria-label="${esc(lbl(c))} baris ${i+1}" data-edit="${s.id}" data-arr="${esc(k)}" data-i="${i}" data-k="${esc(c)}" value="${esc(r[c]??'')}" style="width:100%;min-width:${c==='title'||c==='gig'?'180px':'64px'};border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:3px 6px;font:inherit;font-size:12px"></td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`}).join('');
+ return `<div class="res ok"><div class="rhead"><div><b>Terbaca. Cek angkanya</b><span>Ubah angka yang salah langsung di kolomnya.${(thumbs[s.id]||[]).length>1?` ${(thumbs[s.id]||[]).length} screenshot digabung.`:''}</span></div>${th?`<div class="thumbs">${th}</div>`:''}<button class="btn" type="button" data-clear="${s.id}">Hapus</button></div>${notes[s.id]?`<p class="rnote">${esc(notes[s.id])}</p>`:''}${kv?`<div class="flds">${kv}</div>`:''}${ob}${tabs}</div>`}
+const box=document.getElementById('slots');const zone=document.getElementById('p-upload');
+function render(){box.innerHTML=SLOTS.map(slotHTML).join('');status()}
+function renderOne(id){const s=SLOTS.find(x=>x.id===id);const el=document.getElementById(id);if(el)el.outerHTML=slotHTML(s);status()}
+function status(){
+ const done=REQ.filter(id=>!!S.data[id]);
+ document.getElementById('progTxt').textContent=`${done.length} dari ${REQ.length}`;
+ document.getElementById('progBar').style.width=`${Math.round(done.length/REQ.length*100)}%`;
+ document.getElementById('chk').innerHTML=SLOTS.filter(s=>REQ.includes(s.id)).map(s=>`<a href="#${s.id}" class="${done.includes(s.id)?'ok':''}">${done.includes(s.id)?'✓ ':''}${s.t}</a>`).join('');
+ const miss=SLOTS.filter(s=>REQ.includes(s.id)&&!done.includes(s.id)).map(s=>s.t);
+ const mt=document.getElementById('missTitle'),mx=document.getElementById('missText');
+ if(!miss.length){mt.textContent='Semua data wajib sudah ada';mx.textContent='Opsional: Gig performance, Orders breakdown, dan Fiverr Ads (wajib kalau beriklan).'}
+ else{mt.textContent=`Masih kurang ${miss.length} data wajib`;mx.textContent=`${miss.join(', ')}. Evaluasi tetap bisa dimulai, area yang datanya kosong ditandai.`}}
+async function shrink(file){const url=URL.createObjectURL(file);const img=new Image();img.src=url;await img.decode();const k=Math.min(1,1800/img.naturalWidth);if(k===1&&file.size<2.5e6)return {blob:file,url};const c=document.createElement('canvas');c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.88));return {blob,url}}
+async function pdfPages(file,max){await loadJS('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js');const lib=window.pdfjsLib;lib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+ const doc=await lib.getDocument({data:await file.arrayBuffer()}).promise;const out=[];for(let i=1;i<=Math.min(doc.numPages,max);i++){const pg=await doc.getPage(i);const v0=pg.getViewport({scale:1});const v=pg.getViewport({scale:Math.min(2,1600/v0.width)});const c=document.createElement('canvas');c.width=Math.round(v.width);c.height=Math.round(v.height);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await pg.render({canvasContext:x,viewport:v}).promise;out.push(await new Promise(r=>c.toBlob(r,'image/jpeg',.88)))}return out}
+function parseJSON(txt){const m=String(txt||'').match(/\{[\s\S]*\}/);if(!m)throw new Error('Jawaban tidak berisi data.');return JSON.parse(m[0])}
+function mergeRes(list){const out={};list.forEach(r=>{if(!r||typeof r!=='object')return;for(const [k,v] of Object.entries(r)){if(Array.isArray(v))out[k]=(out[k]||[]).concat(v);else if(out[k]===undefined||out[k]===null)out[k]=v}});
+ for(const [k,v] of Object.entries(out)){if(Array.isArray(v)&&v.length&&v[0]&&typeof v[0]==='object'){const key=['title','gig','date','order_ref'].find(x=>v[0][x]!==undefined);if(key){const m=new Map();v.forEach(x=>{const kk=x[key]==null||x[key]===''?Math.random():String(x[key]).toLowerCase().slice(0,60)+(key==='order_ref'&&x.gig?x.gig:'')+(x.tanggal?'|'+x.tanggal:'')+(x.keyword?'|'+x.keyword:'');m.set(kk,x)});out[k]=[...m.values()]}}}return out}
+async function readSlot(id,files){
+ const s=SLOTS.find(x=>x.id===id);const sample=await sampler();
+ if(!sample){errs[id]='Fitur membaca screenshot tidak tersedia di tampilan ini. Buka halaman ini di Claude.';renderOne(id);return}
+ busy[id]=true;delete errs[id];const append=!!S.data[id];const prev=append?((await IDB.get(id))||[]):[];
+ const imgs=[];thumbs[id]=append?(thumbs[id]||[]):[];delete notes[id];
+ for(const f of files){if(f.type==='application/pdf'||/\.pdf$/i.test(f.name)){try{for(const b of await pdfPages(f,14)){imgs.push(b);thumbs[id].push(URL.createObjectURL(b))}}catch(e){errs[id]='PDF belum bisa dibaca di tampilan ini. Unggah screenshot tabelnya.'}continue}try{const r=await shrink(f);imgs.push(r.blob);thumbs[id].push(r.url)}catch(e){}}
+ if(!imgs.length){busy[id]=false;if(!errs[id])errs[id]='Tidak ada gambar yang bisa dibaca.';renderOne(id);return}
+ renderOne(id);
+ try{const lim=await sample.limits?.().catch(()=>null);if(lim&&lim.images===false)throw {message:'Akun ini belum bisa mengirim gambar ke Claude.'};
+  const results=[];
+  for(const b of imgs){const prompt=`Kamu membaca screenshot dari dashboard seller Fiverr untuk evaluasi akun. ${s.ask}\nAturan: jawab HANYA satu objek JSON valid tanpa teks lain. Angka ditulis sebagai number tanpa simbol mata uang, tanpa pemisah ribuan, dengan titik untuk desimal. Angka singkatan seperti 3.3K ditulis 3300. Isi null kalau tidak terlihat. Jangan menebak angka yang tidak ada di gambar, kecuali nilai harian dari grafik yang memang diperkirakan. Jangan pernah menyalin nama atau username buyer.`;
+   let v;try{v=await sample.json(prompt,{images:[b],modelTier:'default'})}catch(e){if(e&&e.code)throw e;const r=await sample(prompt,{images:[b],modelTier:'default'});v=parseJSON(r.text)}
+   if(typeof v==='string')v=parseJSON(v);results.push(v)}
+  if(id==='f08'){const prevD=append?S.data[id]:{orders:[],counts:{}};const c=Object.assign({},prevD.counts||{});results.forEach(r=>Object.entries(r?.counts||{}).forEach(([k,v])=>{if(v!==null&&v!==undefined)c[k]=v}));S.data[id]={counts:c,orders:[...(prevD.orders||[]),...results.flatMap(r=>Array.isArray(r?.orders)?r.orders:[])]}}else if(s.perGig){const old=append?(S.data[id].gigs||[]):[];S.data[id]={gigs:[...old,...results.map(r=>Object.assign({gig:null},(Array.isArray(r?.gigs)&&r.gigs[0])||r||{}))]}}else S.data[id]=mergeRes(append?[S.data[id],...results]:results);save();await IDB.put(id,[...prev,...imgs]);
+  checkPeriod(id);
+ }catch(e){errs[id]=e?.code==='not_granted'?'Izin membaca dengan Claude belum diberikan. Coba unggah lagi dan setujui permintaannya.':e?.code==='rate_limited'?'Terlalu banyak permintaan. Tunggu sebentar lalu coba lagi.':(e?.message||'Gagal membaca. Coba screenshot yang lebih jelas.')}
+ busy[id]=false;renderOne(id)}
+function checkPeriod(id){if(id!=='f03'&&id!=='f04')return;const p=String(S.data[id]?.period||'').toLowerCase();
+ if(id==='f03'&&/14|30|month/.test(p))notes.f03='Periode terbaca bukan 7 hari. Cek lagi rentang di kanan atas tabel (Last 7 days).';
+ if(id==='f04'&&/\b7\b|30|month/.test(p)&&!/14/.test(p))notes.f04='Periode terbaca bukan 14 hari. Cek lagi rentang di kanan atas tabel (Last 14 days).'}
+zone.addEventListener('change',e=>{if(e.target.dataset.arr==='gigs'&&e.target.dataset.k==='gig'){renderOne(e.target.dataset.edit);return}const f=e.target.closest('[data-file]');if(f&&f.files.length)readSlot(f.dataset.file,[...f.files])});
+zone.addEventListener('input',e=>{const t=e.target;if(!t.dataset.edit)return;const v=t.value.trim(),n=Number(v);const val=v===''?null:(isNaN(n)?v:n);const d=S.data[t.dataset.edit];if(t.dataset.arr){const r=d[t.dataset.arr][+t.dataset.i];if(r)r[t.dataset.k]=val}else if(t.dataset.obj){(d[t.dataset.obj]=d[t.dataset.obj]||{})[t.dataset.k]=val}else d[t.dataset.k]=val;save()});
+zone.addEventListener('click',async e=>{const di=e.target.closest('[data-delimg]');if(di){const [id,i]=di.dataset.delimg.split(':');const d=S.data[id];if(!d)return;d.gigs.splice(+i,1);const b=(await IDB.get(id))||[];b.splice(+i,1);(thumbs[id]||[]).splice(+i,1);if(!d.gigs.length){delete S.data[id];delete thumbs[id];IDB.del(id)}else await IDB.put(id,b);save();renderOne(id);return}
+ const c=e.target.closest('[data-clear]');if(c){const id=c.dataset.clear;delete S.data[id];delete thumbs[id];IDB.del(id);save();renderOne(id)}});
+zone.addEventListener('dragover',e=>{const d=e.target.closest('[data-drop]');if(d){e.preventDefault();d.classList.add('over')}});
+zone.addEventListener('dragleave',e=>{const d=e.target.closest('[data-drop]');if(d)d.classList.remove('over')});
+zone.addEventListener('drop',e=>{const d=e.target.closest('[data-drop]');if(!d)return;e.preventDefault();d.classList.remove('over');const fs=[...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'));if(fs.length)readSlot(d.dataset.drop,fs)});
+const IDB=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('fiverr-eval-img',1);r.onupgradeneeded=()=>r.result.createObjectStore('shots');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+ const run=async(mode,fn)=>{const db=await open();return new Promise((res,rej)=>{const t=db.transaction('shots',mode);const q=fn(t.objectStore('shots'));t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})};
+ return{put:(k,v)=>run('readwrite',s=>s.put(v,k)).catch(()=>{}),get:k=>run('readonly',s=>s.get(k)).catch(()=>null),del:k=>run('readwrite',s=>s.delete(k)).catch(()=>{})}})();
+async function loadShots(){for(const s of SLOTS){if(!S.data[s.id])continue;const b=await IDB.get(s.id);if(Array.isArray(b)&&b.length){thumbs[s.id]=b.map(x=>URL.createObjectURL(x));renderOne(s.id)}}}
+document.addEventListener('click',e=>{const zb=e.target.closest('[data-zoom]');const z=zb?{src:(thumbs[zb.dataset.zoom.split(':')[0]]||[])[+zb.dataset.zoom.split(':')[1]]}:e.target.closest('.thumbs img');if(!z||!z.src)return;let d=document.getElementById('zoom');if(!d){d=document.createElement('dialog');d.id='zoom';d.innerHTML='<button type="button" class="btn" data-close style="float:right">Tutup</button><img alt="Screenshot" style="display:block;max-width:100%;margin-top:48px">';document.body.appendChild(d);d.addEventListener('click',ev=>{if(ev.target===d||ev.target.closest('[data-close]'))d.close()})}d.querySelector('img').src=z.src;d.showModal()});
+
+// ===== Evaluasi =====
+const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const sameGig=(a,b)=>{a=norm(a);b=norm(b);if(!a||!b)return false;const k=Math.min(a.length,b.length,40);return a.slice(0,k)===b.slice(0,k)||a.includes(b.slice(0,30))||b.includes(a.slice(0,30))};
+function levelNo(t){t=String(t||'').toLowerCase();if(/top/.test(t))return 3;if(/2/.test(t))return 2;if(/1|one/.test(t))return 1;return 0}
+function lastEdit(gig){const L=Object.values(STORE.log).filter(x=>sameGig(x.gig,gig)&&x.status!=='selesai').sort((a,b)=>String(b.tanggal).localeCompare(String(a.tanggal)));return L[0]||null}
+function evaluate(){
+ const D=S.data,M=S.manual,A={},P=PATOKAN,T0=today();
+ const f01=D.f01||{},f02=D.f02||{};
+ const r7=Array.isArray(D.f03?.rows)?D.f03.rows:[],r14=Array.isArray(D.f04?.rows)?D.f04.rows:[];
+ const sum=(rows,k)=>rows.reduce((a,r)=>a+(num(r[k])||0),0);
+ const imp7=D.f03?sum(r7,'impressions'):null,clk7=D.f03?sum(r7,'clicks'):null,ord7=D.f03?sum(r7,'orders'):null;
+ const imp14=D.f04?sum(r14,'impressions'):null,clk14=D.f04?sum(r14,'clicks'):null,ord14=D.f04?sum(r14,'orders'):null;
+ const impPrev=imp14!==null&&imp7!==null?Math.max(0,imp14-imp7):null,clkPrev=clk14!==null&&clk7!==null?Math.max(0,clk14-clk7):null;
+ const ctr7=imp7?clk7/imp7*100:null,ctrPrev=impPrev?clkPrev/impPrev*100:null;
+ const lv=levelNo(f01.current_level),ordersDone=num(f01.orders_completed);
+ const newAcc=lv===0&&(ordersDone===null||ordersDone<5);
+ const bugLike=(r7.length>1&&r7.every(r=>!num(r.impressions))&&r14.some(r=>num(r.impressions)>0));
+ // 1 level & kesehatan akun
+ {const n=[];let st='kosong',val='–';
+  if(D.f01){const ss=num(f01.success_score),rt=num(f01.rating),rr=num(f01.response_rate_pct);const cur=LEVELS[lv],nxt=LEVELS[Math.min(3,lv+1)];const ss2=[];
+   val=`${esc(f01.current_level||'Level ?')} · Success ${dec(ss,0)} · Rating ${dec(rt,1)}`;
+   if(f01.low_performance===true||(ss!==null&&ss<5&&lv>0)){ss2.push('bahaya');n.push('Success score sangat rendah. Fiverr dapat memberi label low performance dan menurunkan visibilitas akun. Fokus ke kepuasan buyer, komunikasi, dan pembatalan sebelum hal lain. [FV]')}
+   if(cur){const gap=[];if(ss!==null&&ss<cur.ss)gap.push(`success score ${ss} (minimal ${cur.ss})`);if(rt!==null&&rt<cur.r)gap.push(`rating ${rt} (minimal ${cur.r})`);if(rr!==null&&rr<cur.rr)gap.push(`response rate ${rr}% (minimal ${cur.rr}%)`);
+    if(gap.length){ss2.push('bahaya');n.push(`Di bawah syarat ${cur.n}: ${gap.join(', ')}. Ada grace period 30 hari sebelum level turun. [FV]`)}else n.push(`Syarat ${cur.n} terpenuhi untuk success score, rating, dan response rate. [FV]`)}
+   if(f01.grace_period){ss2.push('bahaya');n.push(`Peringatan dari Fiverr: ${esc(f01.grace_period)}.`)}
+   if(lv<3&&nxt){const need=[];const chk=(v,min,l,u='')=>{if(v!==null&&v<min)need.push(`${l} ${fmt(v)}${u} dari ${fmt(min)}${u}`)};chk(ss,nxt.ss,'success score');chk(num(f01.orders_completed),nxt.o,'order');chk(num(f01.unique_clients),nxt.u,'unique clients');if(num(f01.earnings_usd)!==null&&num(f01.earnings_usd)<nxt.e)need.push(`earnings $${fmt(num(f01.earnings_usd))} dari $${fmt(nxt.e)}`);chk(rr,nxt.rr,'response rate','%');if(rt!==null&&rt<nxt.r)need.push(`rating ${rt} dari ${nxt.r}`);
+    n.push(need.length?`Menuju ${nxt.n} masih kurang: ${need.join(', ')}.`:`Semua angka ${nxt.n} yang terbaca sudah terpenuhi.${lv===2?' Top Rated juga butuh evaluasi manual Fiverr.':''}`)}
+   const kp=[];if(rt!==null&&rt<P.kpi_rating)kp.push(`rating ${rt} (KPI ${P.kpi_rating})`);if(ss!==null&&ss<P.kpi_success)kp.push(`success score ${ss} (KPI ${P.kpi_success})`);
+   if(kp.length){ss2.push('waspada');n.push(`Belum memenuhi KPI maintain akun: ${kp.join(', ')}. [MF]`)}
+   st=worst(ss2.length?ss2:['baik'])}
+  A.level={t:'Level dan kesehatan akun',st,val,n}}
+ // 2 order aktif
+ {const n=[],rows=[];let st='kosong',val='–';const O=Array.isArray(D.f08?.orders)?D.f08.orders:[];const C=D.f08?.counts||{};
+  const hrs=t=>{t=String(t||'').toLowerCase();if(!t.trim())return null;const d=+(t.match(/(\d+)\s*d/)||[])[1]||0,h=+(t.match(/(\d+)\s*h/)||[])[1]||0,m=+(t.match(/(\d+)\s*m(?!o)/)||[])[1]||0;if(!d&&!h&&!m)return null;return (/late|ago|overdue/.test(t)?-1:1)*(d*24+h+m/60)};
+  const dh=x=>{const d=Math.floor(x/24),h=Math.round(x%24);return [d?`${d} hari`:'',h?`${h} jam`:''].filter(Boolean).join(' ')||'0 jam'};const sisa=x=>x===null?'–':x<0?`telat ${dh(-x)}`:dh(x);
+  if(D.f08){const ss=[];let late=0,soon=0,prog=0,req=0,dlv=0,nilai=0;
+   O.forEach((o,i)=>{const s=String(o.status||'').toLowerCase();const h=hrs(o.due_text);const pr=num(o.price??o.total);let k='baik',why='',todo='';
+    if(/late|terlambat/.test(s)||(h!==null&&h<0)){k='bahaya';why='Terlambat. Satu order telat memengaruhi Success score dan kepercayaan buyer.';todo='Selesaikan atau kabari buyer hari ini.';late++;nilai+=pr||0}
+    else if(/req|incomplete|missing/.test(s)){k='info';why='Buyer belum mengisi requirements. Waktu pengerjaan belum berjalan.';todo='Ingatkan buyer mengisi requirements dengan pesan singkat dan ramah.';req++}
+    else if(/deliver/.test(s)){k='info';why='Sudah dikirim, menunggu buyer menerima.';todo='Kirim pengingat sebelum auto complete 3 hari.';dlv++}
+    else if(/cancel/.test(s)){k='waspada';why='Dibatalkan. Pembatalan masuk penilaian Success score.';todo='Catat penyebabnya.'}
+    else if(/revis/.test(s)){k='waspada';why=`Revisi, sisa ${sisa(h)}.`;todo='Prioritaskan revisi dan pastikan sesuai catatan buyer.';prog++;nilai+=pr||0}
+    else{prog++;nilai+=pr||0;if(h!==null&&h<48){k='waspada';why=`Sisa ${sisa(h)}.`;todo='Follow-up artist dan cek hasil sebelum delivery.';soon++}else{why=h!==null?`Sisa ${sisa(h)}.`:'Sisa waktu belum terbaca.';todo='Pantau progres.'}}
+    rows.push({no:i+1,status:o.status,sisa:sisa(h),price:pr,k,why,todo})});
+   const cl=num(C.late);if(cl>late)late=cl;
+   if(late)ss.push('bahaya');if(soon)ss.push('waspada');if(num(C.dispute))ss.push('bahaya');if(O.some(o=>/cancel/i.test(o.status||'')))ss.push('waspada');
+   const cp=num(C.in_progress),ci=num(C.incomplete),cd=num(C.delivered);
+   val=`${cp??prog} in progress · ${late} late · ${soon} kurang dari 2 hari · ${ci??req} menunggu requirements`;
+   n.push(late?`${late} order terlambat. Selesaikan atau kabari buyer hari ini.`:'Tidak ada order terlambat.');
+   if(soon)n.push(`${soon} order jatuh tempo kurang dari 2 hari. Follow-up artist dan cek hasil sebelum delivery. [MD]`);
+   if(num(C.dispute))n.push(`${C.dispute} order dalam dispute. Tangani dengan tenang dan cepat. [MD]`);
+   if((ci??req)>0)n.push(`${ci??req} order menunggu requirements dari buyer (REQS. NEEDED). Waktunya belum berjalan, tetapi order ini belum bisa dikerjakan; ingatkan buyer supaya tidak tertahan lama.`);
+   if((cd??dlv)>0)n.push(`${cd??dlv} order sudah dikirim dan menunggu diterima buyer.`);
+   if(nilai)n.push(`Nilai order yang sedang dikerjakan $${dec(nilai,0)}${O.length<(num(C.active)||0)+(ci??0)?' (dari baris yang terbaca)':''}.`);
+   if(cp!==null&&cp>prog+late)n.push(`Filter In progress menunjukkan ${cp} order, tetapi hanya ${prog+late} baris yang terbaca. Unggah screenshot lanjutan bila daftarnya digulir.`);
+   n.push('Manajemen order: brief, TAT, follow-up artist, cek hasil sebelum delivery, pastikan tidak terlambat. [MD]');st=worst(ss.length?ss:['baik'])}
+  A.order={t:'Order aktif',st,val,n,rows}}
+ // 3 respons dan CS
+ {const n=[],ss=[];let st='kosong',val='–';const rr=num(D.f01?.response_rate_pct),ch=num(M.chat),oc=num(M.order_baru);
+  if(rr!==null){val=`Response rate ${dec(rr,0)}%`;if(rr>=P.kpi_response)ss.push('baik');else if(rr>=90){ss.push('waspada');n.push(`Response rate ${rr}%, KPI ${P.kpi_response}%. Fast respon dan on call. [MF][MD]`)}else{ss.push('bahaya');n.push(`Response rate ${rr}% di bawah 90%, batas Level 2 dan Top Rated. [FV]`)}}
+  if(ch!==null){val+=(val==='–'?'':' · ')+`${fmt(ch)} chat → ${oc!==null?fmt(oc):'?'} order`;
+   if(ch>=5&&oc===0){ss.push('bahaya');n.push(`${ch} chat baru tanpa satu pun order baru dalam 7 hari. Fiverr dapat menyimpulkan gig menarik tetapi seller gagal closing, lalu exposure diturunkan. Cek cara CS-ing: kecepatan balas, apakah buyer lanjut diskusi, dan apakah chat berujung order. [MF]`)}
+   else if(ch>0&&oc!==null){const r=oc/ch*100;n.push(`Perbandingan order baru dengan chat baru ${dec(r,0)}%. Chat adalah sinyal niat beli yang dinilai Fiverr. [MF]`)}}
+  if(ss.length)st=worst(ss);A.cs={t:'Respons dan CS',st,val,n}}
+ // 4 traffic
+ {const n=[];let st='kosong',val='–';
+  if(imp7!==null){val=`${fmt(imp7)} impressions · ${fmt(clk7)} klik (7 hari)`;const ss=[];
+   if(bugLike){st='tunggu';n.push('Angka 0 muncul mendadak di semua gig. Kemungkinan data Fiverr yang bermasalah. Jangan ubah apa pun, cek lagi besok, dan hubungi Fiverr Support apabila bertahan beberapa hari. [MD]');A.traffic={t:'Traffic (impression dan klik)',st,val,n,bug:true}}
+   else{if(impPrev){const ch=(imp7-impPrev)/impPrev*100;n.push(`Impressions 7 hari terakhir ${fmt(imp7)}, 7 hari sebelumnya ${fmt(impPrev)} (${pctf(ch)}).`);
+     if(ch<=-P.imp_turun_bahaya)ss.push('bahaya');else if(ch<=-P.imp_turun_waspada)ss.push('waspada');
+     if(ch<=-P.imp_turun_waspada){const stable=ctr7!==null&&ctrPrev!==null&&ctr7>=ctrPrev*0.8;const down=r7.filter(r=>{const p=r14.find(x=>sameGig(x.title,r.title));const pi=p?num(p.impressions)-num(r.impressions):null;return pi&&num(r.impressions)<pi*0.7});
+      if(stable)n.push('CTR tetap normal sementara impression turun. Kemungkinan pasar di sekitar akun bergerak (kompetitor bertambah atau volume pencarian turun), bukan kualitas gig. Sesuaikan posisi di market: cek posisi dengan cek-gig-incognito dan bandingkan kompetitor. [MD]');
+      if(down.length&&down.length<r7.length)n.push(`Penurunan hanya di ${down.length} gig. Polanya performa gig tertentu: diagnosa gig itu dulu sebelum mengubah apa pun. [MD]`);
+      n.push('Apabila akun sempat tidak aktif atau respons melambat sebelum penurunan ini, penyebabnya kemungkinan vakum: bangun lagi konsistensi. [MD]')}}
+    else n.push('Data 14 hari belum ada, jadi perbandingan dengan minggu sebelumnya belum bisa dihitung.');
+    const k1=imp7>=P.kpi_imp7,k2=clk7>=P.kpi_klik7;n.push(`KPI admin: impresi minimal ${P.kpi_imp7} dan klik minimal ${P.kpi_klik7} per 7 hari: ${k1&&k2?'tercapai':'belum tercapai'}. [MF]`);if(!(k1&&k2))ss.push('waspada');
+    st=worst(ss.length?ss:['baik']);A.traffic={t:'Traffic (impression dan klik)',st,val,n}}}
+  else A.traffic={t:'Traffic (impression dan klik)',st,val,n}}
+ // 5 daya tarik (CTR)
+ {const n=[];let st='kosong',val='–';const gp=Array.isArray(D.f05?.gigs)?D.f05.gigs:[];
+  if(ctr7!==null){val=`CTR ${dec(ctr7,2)}%`;st=ctr7>=P.ctr_min?'baik':'waspada';n.push(`CTR akun 7 hari ${dec(ctr7,2)}%${ctrPrev!==null?`, 7 hari sebelumnya ${dec(ctrPrev,2)}%`:''}. Patokan sementara ${P.ctr_min}% (belum ada di modul).`);if(ctr7<P.ctr_min)n.push('Impression ada tetapi klik kurang: cek thumbnail, judul, dan positioning. [MD]')}
+  for(const g of gp){const b=num(g.ctr_beat_pct);if(b!==null)n.push(`${esc(String(g.gig||'Gig'))}: CTR ${dec(num(g.ctr_pct),2)}%, lebih baik dari ${b}% seller di subkategori. Conversion ${dec(num(g.conversion_pct),2)}%${num(g.conv_beat_pct)!==null?`, lebih baik dari ${g.conv_beat_pct}% seller`:''}.`)}
+  A.ctr={t:'Daya tarik (CTR)',st:bugLike&&st!=='kosong'?'tunggu':st,val,n}}
+ // 6 konversi dan order
+ {const n=[],ss=[];let st='kosong',val='–';
+  if(ord7!==null){const cv=clk7?ord7/clk7*100:null;val=`${fmt(ord7)} order (7 hari)${cv!==null?` · conversion ${dec(cv,1)}%`:''}`;
+   if(ord7>=P.kpi_order7)ss.push('baik');else{ss.push('waspada');n.push(`KPI minimal ${P.kpi_order7} projek per minggu belum tercapai. [MF]`)}
+   n.push('Fiverr paling peduli langkah order atau chat serius. View hanya kesempatan. [MF]');
+   const er=num(M.earning),tg=num(S.akun.target_minggu);if(er!==null&&tg){n.push(`Earning minggu ini $${dec(er,0)} dari target $${dec(tg,0)} (${dec(er/tg*100,0)}%).`);if(er<tg)ss.push('waspada')}
+   const oc=num(D.f02?.on_time_delivery_pct);if(oc!==null&&oc<100){n.push(`On-time delivery ${oc}%. Pastikan tidak ada order terlambat.`);ss.push('waspada')}
+   st=worst(ss)}
+  A.konversi={t:'Konversi dan order',st,val,n}}
+ // 7 diagnosa per gig
+ {const rows=[];let st='kosong',val='–';const n=[];
+  if(r14.length||r7.length){const base=r14.length?r14:r7;
+   for(const g of base){const g7=r7.find(x=>sameGig(x.title,g.title))||null;const i14=num(g.impressions)||0,c14=num(g.clicks)||0,o14=num(g.orders)||0,cn=num(g.cancellations)||0;
+    const i7=g7?num(g7.impressions)||0:null,c7=g7?num(g7.clicks)||0:null;const ip=i7!==null&&r14.length?Math.max(0,i14-i7):null;
+    const ctr=i14?c14/i14*100:null;const ed=lastEdit(g.title);const edD=ed?toDate(ed.tanggal):null;const age=edD?Math.round((T0-edD)/DAY):null;
+    let k='baik',kode='Sehat',why='',aksi='Jangan diubah. Gig sehat tidak perlu diutak-atik hanya karena sudah lama. [MD]',cmd=null;
+    if(o14>0){k='baik';kode='Ada order';why=`${o14} order dalam 14 hari.`;aksi='Jangan edit. Gig sedang bekerja. [MF]'}
+    else if(bugLike){k='tunggu';kode='Data diragukan';why='Angka 0 mendadak di semua gig.';aksi='Tunggu siklus update berikutnya, cek besok. [MD]'}
+    else if(age!==null&&age<14){k='tunggu';kode='Masa uji';why=`Diedit ${age} hari lalu (${esc(ed.jenis||'perubahan')}).`;aksi=`Jangan edit. Fiverr sedang menguji sekitar 7–14 hari. Evaluasi ${tgl(new Date(edD.getTime()+15*DAY))}. [MF][MD]`}
+    else if(c14>=PATOKAN.klik_jebakan){k='bahaya';kode='Gig jebakan';why=`${fmt(i14)} impression, ${fmt(c14)} klik, 0 order dalam 14 hari.`;aksi='Jangan tambah keyword dan jangan ganti semua sekaligus. Urutan aman: (1) deskripsi baris paling atas, (2) harga dan paket dengan menaikkan value, (3) cara CS-ing. Satu hal per siklus. [MF]';cmd='seo'}
+    else if(i14===0&&base.some(x=>num(x.impressions)>0)){k='waspada';kode='Tidak tampil';why='0 impression sementara gig lain tampil.';aksi='Cek masalah teknis: gig muncul atau tidak, halaman error, indexing. Lalu cek posisi dengan cek-gig-incognito. [MD]';cmd='inc'}
+    else if(ip&&i7<ip*0.7){k='waspada';kode='Impression turun';why=`${fmt(i7)} impression 7 hari terakhir, ${fmt(ip)} sebelumnya.`;aksi='Masalah visibility: cek keyword, relevansi, kondisi market, dan volume pencarian. Cek posisi dulu, jangan langsung ganti keyword. Ganti 1–2 tag saja bila perlu. [MD]';cmd='inc'}
+    else if(i14>=100&&ctr!==null&&ctr<PATOKAN.ctr_min){k='waspada';kode='Klik rendah';why=`CTR ${dec(ctr,2)}% dari ${fmt(i14)} impression.`;aksi='Gig tampil tetapi kurang menarik: cek thumbnail, judul, positioning. Bandingkan dengan kompetitor. [MD]';cmd='kom'}
+    else{k='info';kode='Belum cukup data';why=`${fmt(i14)} impression, ${fmt(c14)} klik.`;aksi='View sedikit dan belum ada order masih aman. Pantau. [MF]'}
+    if(cn>0){k=worst([k==='tunggu'?'baik':k,'waspada'])===k?k:'waspada';why+=` ${cn}${String(g.cancellations).includes('%')?'%':''} pembatalan.`}
+    const pos='';
+    const gpf=(D.f05?.gigs||[]).find(x=>sameGig(x.gig,g.title)),obf=(D.f06?.gigs||[]).find(x=>sameGig(x.gig,g.title));const perf=[gpf&&num(gpf.ctr_pct)!==null?`CTR ${dec(num(gpf.ctr_pct),2)}%${num(gpf.ctr_beat_pct)!==null?` (di atas ${gpf.ctr_beat_pct}% seller)`:''}`:'',gpf&&num(gpf.conversion_pct)!==null?`Conversion ${dec(num(gpf.conversion_pct),2)}%${num(gpf.conv_beat_pct)!==null?` (di atas ${gpf.conv_beat_pct}% seller)`:''}`:'',obf?`Order organic ${fmt(num(obf.organic))} · Ads ${fmt(num(obf.fiverr_ads))}`:''].filter(Boolean).join(' · ');
+    rows.push({title:g.title,perf,i14,c14,o14,i7,ip,ctr,k,kode,why,aksi,cmd,pos,ed:ed?`${ed.tanggal} · ${ed.jenis}`:''})}
+   const jeb=rows.filter(r=>r.kode==='Gig jebakan').length,turun=rows.filter(r=>r.kode==='Impression turun').length;
+   st=worst(rows.map(r=>r.k==='tunggu'||r.k==='info'?'baik':r.k));val=`${rows.length} gig · ${jeb} jebakan · ${turun} impression turun`;
+   n.push('Diagnosa memakai Active gigs 14 hari, dibandingkan dengan 7 hari terakhir. Gig yang punya order tidak disarankan diubah.');
+   if(jeb)n.push('Gig jebakan adalah kondisi paling berbahaya: orang tertarik tetapi tidak membeli, sehingga Fiverr menurunkan gig. [MF]');
+   const ga=r14.length||r7.length;if(ga<P.kpi_gig)n.push(`${ga} gig aktif. KPI: 10 gig aktif. [MF]`)}
+  A.gig={t:'Diagnosa per gig',st,val,n,rows}}
+ // 9 iklan
+ {const n=[],rows=[];let st='kosong',val='–';const f=D.f07;
+  if(f){const imp=num(f.impressions),c=num(f.clicks),o=num(f.orders),sp=num(f.spend),sl=num(f.sales);const ctr=imp?c/imp*100:null,cpc=c?sp/c:null,roas=sp?sl/sp:null,cv=c?o/c*100:null;
+   val=`ROAS ${dec(roas,1)} · CTR ${dec(ctr,2)}% · ${fmt(o)} order`;const sd=toDate(M.iklan_mulai);const days=sd?Math.round((T0-sd)/DAY)+1:null;const ss=[];
+   if(days!==null&&days<30){st='tunggu';n.push(`Iklan baru berjalan ${days} hari. Evaluasi ideal setelah sekitar 30 hari (${tgl(new Date(sd.getTime()+29*DAY))}), dibandingkan dengan periode sebelumnya. Performa Ads wajar naik turun. [MD]`)}
+   else{if(roas!==null)ss.push(roas>=PATOKAN.roas_min?'baik':roas>=1?'waspada':'bahaya');st=worst(ss.length?ss:['info']);if(days===null)n.push('Isi tanggal mulai iklan di Aktivitas minggu ini supaya masa evaluasi 30 hari bisa dihitung.')}
+   n.push(`Spend $${dec(sp,2)}, sales $${dec(sl,2)}, CPC $${dec(cpc,2)}, conversion klik ke order ${dec(cv,1)}%. Patokan ROAS sementara ${PATOKAN.roas_min}.`);
+   n.push('Organic dan Ads dinilai berbeda; jangan dicampur. Jangan langsung menaikkan budget setiap kali order turun. Cari dulu di tahap mana angkanya bocor. [MD]');
+   const ob=Array.isArray(D.f06?.gigs)?D.f06.gigs:[];if(ob.length){const og=ob.reduce((a,g)=>a+(num(g.organic)||0),0),ad=ob.reduce((a,g)=>a+(num(g.fiverr_ads)||0),0);n.push(`Orders breakdown: ${og} order organic, ${ad} order dari Fiverr Ads.`)}
+   for(const r of (f.rows||[])){const ri=num(r.impressions),rc=num(r.clicks),ro=num(r.orders)||0;const rct=ri?rc/ri*100:null;let a='',w='';
+    if(ri!==null&&ri<100){a='Cek kompetisi dan budget';w='Impression Ads rendah.'}else if(rct!==null&&rct<PATOKAN.ctr_min){a='Cek thumbnail dan title';w=`CTR ${dec(rct,2)}%.`}else if(rc>=PATOKAN.klik_jebakan&&!ro){a='Cek paket, harga, portfolio';w=`${rc} klik tanpa order.`}else if(ro){a='Pertahankan';w=`${ro} order.`}else{a='Pantau';w='Data belum cukup.'}
+    rows.push({...r,a,w})}
+   n.push('Prasyarat Ads: thumbnail profesional, portfolio kuat, deskripsi jelas, FAQ membantu buyer, rating dan review sehat. [MD]')}
+  A.iklan={t:'Fiverr Ads',st,val,n,rows}}
+ // 10 KPI admin
+ {const n=[],rows=[];const P2=PATOKAN;const ga=(r14.length||r7.length)||null;
+  const it=[['Impresi 7 hari',imp7,P2.kpi_imp7,''],['Klik 7 hari',clk7,P2.kpi_klik7,''],['Projek per minggu',num(M.order_baru)??ord7,P2.kpi_order7,''],['Rating',num(D.f01?.rating),P2.kpi_rating,''],['Success score',num(D.f01?.success_score),P2.kpi_success,''],['Response rate',num(D.f01?.response_rate_pct),P2.kpi_response,'%'],['Gig aktif',ga,P2.kpi_gig,'']];
+  for(const [l,v,t,u] of it)rows.push({l,v,t,u,ok:v===null?null:v>=t});
+  const filled=rows.filter(r=>r.ok!==null),bad=filled.filter(r=>!r.ok);
+  const st=!filled.length?'kosong':bad.length>=2?'waspada':'baik';
+  A.kpi={t:'KPI admin marketing',st,val:filled.length?`${filled.length-bad.length} dari ${filled.length} tercapai`:'–',n:['Indikator dari Job Description & KPI Admin Marketing Fiverr. [MF]'],rows}}
+ const prioOld=['level','order','cs','gig','konversi','ctr','traffic','iklan','kpi'];
+ const prioNew=['gig','traffic','ctr','cs','konversi','order','level','iklan','kpi'];
+ const prio=newAcc?prioNew:prioOld;
+ const core=['level','order','cs','traffic','gig','konversi'].map(k=>A[k].st).filter(s=>RANK[s]>0);
+ const missing=SLOTS.filter(s=>REQ.includes(s.id)&&!D[s.id]).map(s=>s.t);
+ const overall=(!core.length||missing.length>2)?'kosong':worst(core);
+ const finds=[...prio.filter(k=>A[k]&&A[k].st==='bahaya'),...prio.filter(k=>A[k]&&A[k].st==='waspada')];
+ return {A,prio,finds,overall,missing,newAcc,bugLike,imp7,clk7,ord7,ctr7,impPrev,at:new Date().toISOString(),week:isoWeek(T0)}}
+
+// ===== Komponen visual =====
+const C={ok:'var(--ok)',bad:'var(--bad)',warn:'#D97706',acc:'var(--hero)',teal:'var(--teal)',mute:'var(--mute2)'};
+const stc=st=>({bahaya:C.bad,waspada:C.warn,baik:C.ok,tunggu:C.acc}[st]||C.mute);
+function hbars(items,title,opt={}){items=items.filter(i=>i&&i.v!==null&&i.v!==undefined&&!isNaN(i.v));if(!items.length)return '';const mx=opt.max||Math.max(...items.map(i=>Math.max(i.v,i.v2||0,i.t||0)))||1;
+ return `<figure class="viz"><figcaption>${title}</figcaption>${items.map(i=>`<div class="hb3"><span class="hl" title="${esc(i.l)}">${esc(i.l)}</span><div class="ht">${i.v2!=null?`<i class="h2" style="width:${Math.max(1,i.v2/mx*100)}%"></i>`:''}<i style="width:${Math.max(1.5,i.v/mx*100)}%;background:${i.c||C.acc}"></i>${i.t!=null?`<em style="left:${Math.min(100,i.t/mx*100)}%" title="Target ${esc(i.tt||i.t)}"></em>`:''}</div><b>${esc(i.txt)}</b></div>`).join('')}${opt.legend?`<p class="lgd">${opt.legend}</p>`:''}</figure>`}
+function funnel(st,title){st=st.filter(s=>s.v!==null&&s.v!==undefined);if(st.length<2)return '';
+ const steps=st.map((s,i)=>{let link='';if(i){const p=st[i-1];const r=p.v?s.v/p.v*100:null;link=`<div class="fl"><span class="fa">→</span><b>${r===null?'–':dec(r,r<10?2:1)+'%'}</b><small>${esc(s.how)}</small></div>`}
+  return `${link}<div class="fs" style="border-top-color:${s.c||C.acc}"><span>${esc(s.l)}</span><b>${fmt(s.v)}</b>${s.d!=null?`<small class="${s.d>=0?'up':'down'}">${s.d>=0?'▲':'▼'} ${dec(Math.abs(s.d),0)}% vs minggu lalu</small>`:'<small>&nbsp;</small>'}</div>`}).join('');
+ return `<figure class="viz"><figcaption>${title}</figcaption><div class="flow">${steps}</div></figure>`}
+function prog(l,v,t,u='',d=0,hi=true){if(v===null||v===undefined)return `<div class="pr"><span>${esc(l)}</span><div class="pt"></div><b class="mute">belum diisi</b></div>`;const ok=hi?v>=t:v<=t;const mx=Math.max(v,t)*1.15||1;
+ return `<div class="pr"><span>${esc(l)}</span><div class="pt"><i style="width:${Math.min(100,v/mx*100)}%;background:${ok?C.ok:C.warn}"></i><em style="left:${t/mx*100}%"></em></div><b>${dec(v,d)}${u} <small>/ ${dec(t,d)}${u}</small></b></div>`}
+function stat(l,v,sub,tone){return `<div class="kf"><span>${esc(l)}</span><b${tone?` class="${tone}"`:''}>${v}</b>${sub?`<small>${sub}</small>`:''}</div>`}
+function lineChart(pts,title,fm){pts=(pts||[]).map(p=>({x:String(p.x??''),y:num(p.y)})).filter(p=>p.y!==null);if(pts.length<3)return '';
+ const W=600,H=170,pl=46,pr=14,pt=14,pb=26;const ys=pts.map(p=>p.y);let mn=Math.min(...ys),mx=Math.max(...ys);const lo=mn,hi=mx;if(mn===mx){mn-=1;mx+=1}const pad=(mx-mn)*0.08;mn-=pad;mx+=pad;if(lo>=0&&mn<0)mn=0;
+ const X=i=>pl+i*(W-pl-pr)/(pts.length-1),Y=v=>pt+(mx-v)*(H-pt-pb)/(mx-mn);const d=pts.map((p,i)=>`${i?'L':'M'}${X(i).toFixed(1)},${Y(p.y).toFixed(1)}`).join(' ');
+ const area=`${d} L${X(pts.length-1).toFixed(1)},${H-pb} L${X(0).toFixed(1)},${H-pb} Z`;const avg=ys.reduce((s,v)=>s+v,0)/ys.length;const iMax=ys.indexOf(hi),iMin=ys.indexOf(lo);
+ const grid=[mx-pad,(mx+mn)/2,mn+pad].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" class="gl"/><text x="${pl-8}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end" class="yl">${esc(fm(v))}</text>`).join('');
+ const mid=Math.floor((pts.length-1)/2);const xl=[0,mid,pts.length-1].map((i,j)=>`<text x="${X(i).toFixed(1)}" y="${H-7}" text-anchor="${['start','middle','end'][j]}" class="xl">${esc(pts[i].x)}</text>`).join('');
+ const dots=pts.map((p,i)=>`<circle cx="${X(i).toFixed(1)}" cy="${Y(p.y).toFixed(1)}" r="${i===iMax||i===iMin?4.5:2.5}" class="${i===iMax?'dmax':i===iMin?'dmin':'dp'}"/>`).join('');
+ const data=esc(JSON.stringify(pts.map((p,i)=>[p.x,fm(p.y),+X(i).toFixed(1),+Y(p.y).toFixed(1)])));
+ return `<figure class="viz chart ich" data-p="${data}" data-w="${W}" data-h="${H}"><figcaption>${title}</figcaption><div class="ichw"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}" style="width:100%;height:auto;display:block">${grid}<path d="${area}" class="ar0"/><line x1="${pl}" x2="${W-pr}" y1="${Y(avg).toFixed(1)}" y2="${Y(avg).toFixed(1)}" class="avg"/><path d="${d}" class="ln"/>${dots}<line class="guide" x1="0" x2="0" y1="${pt}" y2="${H-pb}" visibility="hidden"/><circle class="hd" r="6" cx="0" cy="0" visibility="hidden"/>${xl}</svg><div class="tip" hidden></div></div><div class="ichs"><span><i class="k avgk"></i>Rata-rata <b>${esc(fm(avg))}</b></span><span><i class="k maxk"></i>Tertinggi <b>${esc(fm(hi))}</b> (${esc(pts[iMax].x)})</span></div></figure>`}
+const SHOTMAP={level:['f01'],order:['f08'],cs:['f01'],traffic:['f03','f04'],ctr:['f03','f05'],konversi:['f02','f03'],gig:['f04','f03','f05','f06'],iklan:['f07','f06'],kpi:['f01','f03']};
+function shots(ids){const out=[];for(const id of ids){const s=SLOTS.find(x=>x.id===id);(thumbs[id]||[]).forEach((u,i)=>out.push(`<button type="button" class="shot" data-zoom="${id}:${i}" aria-label="Perbesar screenshot ${esc(s.t)}"><img src="${u}" alt=""><span>${s.no} ${esc(s.t)}</span></button>`))}return out.length?`<aside class="shotside"><p class="evh">Screenshot</p><div class="shots">${out.join('')}</div></aside>`:''}
+const SHORT={'Gig jebakan':'Ubah deskripsi baris atas','Tidak tampil':'Cek teknis dan posisi','Impression turun':'Cek posisi, lalu 1–2 tag','Klik rendah':'Perbaiki thumbnail','Ada order':'Jangan diubah','Masa uji':'Tunggu masa uji','Data diragukan':'Tunggu data','Belum cukup data':'Pantau','Sehat':'Jangan diubah'};
+function viz(k,R){const D=S.data,M=S.manual,A=R.A,P=PATOKAN;
+ if(k==='level'){const f=D.f01;if(!f)return '';const lv=levelNo(f.current_level);const nx=LEVELS[Math.min(3,lv+1)];return `<figure class="viz"><figcaption>Menuju ${nx.n} (garis = syarat)</figcaption>${prog('Success score',num(f.success_score),nx.ss)}${prog('Rating',num(f.rating),nx.r,'',1)}${prog('Response rate',num(f.response_rate_pct),nx.rr,'%')}${prog('Orders',num(f.orders_completed),nx.o)}${prog('Unique clients',num(f.unique_clients),nx.u)}${prog('Earnings $',num(f.earnings_usd),nx.e)}</figure>`}
+ if(k==='order'){const rows=A.order.rows||[];if(!rows.length)return '';const C0=D.f08?.counts||{};const g=(re)=>rows.filter(r=>re.test(String(r.status||'').toLowerCase())).length;
+  const seg=[['In progress',num(C0.in_progress)??g(/progress|revis/),C.acc],['Late',num(C0.late)??g(/late/),C.bad],['Menunggu requirements',num(C0.incomplete)??g(/req|incomplete/),C.warn],['Delivered',num(C0.delivered)??g(/deliver/),C.ok]].filter(x=>x[1]);const tot=seg.reduce((a,x)=>a+x[1],0)||1;
+  const ip=rows.filter(r=>/progress|revis|late/i.test(r.status||''));const hrs=r=>{const m=String(r.sisa).match(/(\d+) hari/),h=String(r.sisa).match(/(\d+) jam/);return (m?+m[1]*24:0)+(h?+h[1]:0)};
+  return `<figure class="viz"><figcaption>Komposisi order</figcaption><div class="seg">${seg.map(([l,v,c])=>`<i style="width:${v/tot*100}%;background:${c}" title="${l}: ${v}"></i>`).join('')}</div><p class="lgd">${seg.map(([l,v,c])=>`<span><i style="background:${c}"></i>${l} <b>${v}</b></span>`).join('')}</p></figure>`+hbars(ip.map(r=>({l:`#${r.no} · $${dec(r.price,0)}`,v:/telat/.test(r.sisa)?0.01:hrs(r),c:stc(r.k),txt:r.sisa})),'Sisa waktu order yang dikerjakan',{max:Math.max(14*24,...ip.map(hrs))})}
+ if(k==='cs'){const rr=num(D.f01?.response_rate_pct),ch=num(M.chat),ob=num(M.order_baru);return `<figure class="viz"><figcaption>Respons dan closing</figcaption>${prog('Response rate',rr,P.kpi_response,'%')}</figure>`+hbars([{l:'New chat 7 hari',v:ch,c:C.teal,txt:fmt(ch)},{l:'New order 7 hari',v:ob,c:ob?C.ok:C.bad,txt:fmt(ob)}],'Chat dibanding order')}
+ if(k==='traffic'){const r7=D.f03?.rows||[],r14=D.f04?.rows||[];if(!r7.length)return '';return hbars(r7.map(r=>{const p=r14.find(x=>sameGig(x.title,r.title));const pv=p?Math.max(0,num(p.impressions)-num(r.impressions)):null;const c=pv&&num(r.impressions)<pv*0.7?C.bad:C.acc;return {l:String(r.title||'').replace(/^I will /i,''),v:num(r.impressions)||0,v2:pv,c,txt:`${fmt(num(r.impressions))}${pv!=null?` / ${fmt(pv)}`:''}`}}),'Impression per gig: 7 hari terakhir dibanding 7 hari sebelumnya',{legend:'<span><i style="background:var(--hero)"></i>7 hari terakhir</span><span><i class="h2l"></i>7 hari sebelumnya</span>'})}
+ if(k==='ctr'){const r14=D.f04?.rows||D.f03?.rows||[];const gp=D.f05?.gigs||[];return hbars(r14.filter(r=>num(r.impressions)>0).map(r=>{const c=num(r.clicks)/num(r.impressions)*100;return {l:String(r.title||'').replace(/^I will /i,''),v:c,t:P.ctr_min,tt:P.ctr_min+'%',c:c>=P.ctr_min?C.ok:C.warn,txt:dec(c,2)+'%'}}),`CTR per gig (garis = patokan sementara ${P.ctr_min}%)`)+hbars(gp.filter(g=>num(g.ctr_beat_pct)!==null).map(g=>({l:String(g.gig||'').replace(/^I will /i,''),v:num(g.ctr_beat_pct),c:C.teal,txt:`di atas ${g.ctr_beat_pct}% seller`})),'CTR dibanding seller subkategori (Gig performance)',{max:100})}
+ if(k==='konversi'){const daily=Array.isArray(D.f02?.daily)?D.f02.daily:[];return `<figure class="viz"><figcaption>Target minggu ini</figcaption>${prog('Order 7 hari',R.ord7,P.kpi_order7)}${num(S.akun.target_minggu)?prog('Earning $',num(M.earning),num(S.akun.target_minggu)):''}</figure>`+lineChart(daily.map(x=>({x:String(x.date||'').slice(5),y:x.sales})),'Sales harian 30 hari (Analytics)',v=>'$'+dec(v,0))}
+ if(k==='iklan'){const f=D.f07;if(!f)return '';const rows=A.iklan.rows||[];return hbars([{l:'Spend',v:num(f.spend),c:C.warn,txt:'$'+dec(num(f.spend),0)},{l:'Sales',v:num(f.sales),c:C.ok,txt:'$'+dec(num(f.sales),0)}],'Spend dibanding sales')+hbars(rows.map(r=>{const i=num(r.impressions),c=num(r.clicks);const v=i?c/i*100:null;return {l:String(r.title||''),v,c:v!==null&&v>=P.ctr_min?C.ok:C.warn,t:P.ctr_min,txt:`${dec(v,2)}% · ${fmt(num(r.orders))} order`}}),'CTR iklan per gig')}
+ if(k==='kpi'){const rows=A.kpi.rows||[];return `<figure class="viz"><figcaption>KPI admin marketing (garis = target)</figcaption>${rows.map(r=>prog(r.l,r.v,r.t,r.u,r.l==='Rating'?1:0)).join('')}</figure>`}
+ return ''}
+function gigCards(a){const mx=Math.max(1,...a.rows.map(r=>r.i14));const cm=Math.max(1,...a.rows.map(r=>r.c14));
+ return `<div class="gcards">${a.rows.map(r=>{const d=r.ip?((r.i7-r.ip)/r.ip*100):null;return `<article class="gc g-${r.k}"><header><b>${esc(String(r.title||'').replace(/^I will /i,''))}</b>${pill(r.k)}</header><p class="gk2">${esc(r.kode)}</p>
+ <div class="mb"><span>Impr 14h</span><div><i style="width:${r.i14/mx*100}%"></i></div><b>${fmt(r.i14)}</b></div><div class="mb"><span>Klik</span><div><i style="width:${r.c14/cm*100}%;background:var(--teal)"></i></div><b>${fmt(r.c14)}</b></div>
+ <div class="chips2"><span>CTR ${r.ctr===null?'–':dec(r.ctr,2)+'%'}</span><span>${fmt(r.o14)} order</span>${d!==null?`<span class="${d>=0?'up':'down'}">${d>=0?'▲':'▼'} ${dec(Math.abs(d),0)}% minggu ini</span>`:''}</div>
+ ${r.perf?`<p class="gperf">${esc(r.perf)}</p>`:''}${r.ed?`<p class="gperf">Edit terakhir: ${esc(r.ed)}</p>`:''}
+ <div class="gact"><b>${esc(SHORT[r.kode]||'Pantau')}</b><details><summary>Kenapa dan caranya</summary><p>${r.why}</p><p>${esc(r.aksi)}</p></details>${r.cmd==='seo'?`<button type="button" class="lnk" data-seofix="${esc(r.title)}" data-why="${esc(r.kode+': '+r.why)}">Buat draft di tab SEO gig</button>${cmdBox(CMD.seo(r))}`:r.cmd?cmdBox(CMD[r.cmd](r)):''}</div></article>`}).join('')}</div>`}
+const CMD={seo:r=>`rnd gig ${S.akun.link?S.akun.link+' ':''}"${String(r.title||'')}" fokus deskripsi baris atas dan paket, tanpa ganti keyword`,inc:()=>`cek gig incognito ${S.akun.link||'[link akun]'}`,kom:r=>`riset kompetitor page 1 keyword [keyword utama gig "${String(r.title||'')}"] untuk ${S.akun.link||'[link akun]'}`};
+function cmdBox(t){return `<div class="cmd2"><span>Perintah untuk chat Claude</span><code>${esc(t)}</code><button type="button" class="cbb" data-copytext="${esc(t)}">Salin perintah</button></div>`}
+const clean=x=>String(x).replace(/\[(MD|MF|FV)\](\[(MD|MF|FV)\])?/g,m=>`<span class="src">${m}</span>`);
+function card(k,R){const A=R.A,a=A[k];const open=a.st==='bahaya'||a.st==='waspada';const v=k==='gig'?(a.rows.length?gigCards(a):''):viz(k,R);const sh=shots(SHOTMAP[k]||[]);
+ let extra='';
+ if(k==='order'&&a.rows.length)extra=`<details><summary>Tabel ${a.rows.length} order</summary><div class="scroll"><table class="mini"><thead><tr><th scope="col">No</th><th scope="col">Status</th><th scope="col">Sisa waktu</th><th scope="col">Price</th><th scope="col">Arahan</th></tr></thead><tbody>${a.rows.map(r=>`<tr><td>${r.no}</td><td>${pill(r.k)} ${esc(r.status||'')}</td><td>${esc(r.sisa)}</td><td>${r.price!=null?'$'+dec(r.price,0):'–'}</td><td>${esc(r.todo)}</td></tr>`).join('')}</tbody></table></div></details>`;
+ if(k==='iklan'&&a.rows.length)extra=`<details><summary>Yang dicek per gig iklan</summary><ul class="nl">${a.rows.map(r=>`<li><b>${esc(String(r.title||''))}:</b> ${esc(r.a)} (${esc(r.w)})</li>`).join('')}</ul></details>`;
+ const lead=a.n[0]?`<p class="lead">${clean(a.n[0])}</p>`:'';const rest=a.n.slice(1);
+ const note=rest.length?`<div class="notes"><p class="nh">Catatan dan langkah</p><ul>${rest.map(x=>`<li>${clean(x)}</li>`).join('')}</ul></div>`:'';
+ const body=k==='gig'?`${lead}${v}${note}${sh?`<div class="shotrow">${sh}</div>`:''}`:`${lead}<div class="vgrid${sh?' hs':''}"><div class="vcol">${v?`<div class="vmain">${v}</div>`:(a.st==='kosong'?'<p class="where">Data untuk area ini belum diunggah.</p>':'')}${note}</div>${sh}</div>`;
+ return `<details class="ar" id="ar-${k}" data-st="${a.st}"${open?' open':''}><summary><span class="arn">${a.t}</span>${pill(a.st)}<span class="arv">${a.val}</span><span class="chev" aria-hidden="true"></span></summary><div class="arb">${body}${extra}</div></details>`}
+function updateQueue(R){const A=R.A,T0=today();const rank={'Gig jebakan':1,'Tidak tampil':2,'Impression turun':3,'Klik rendah':4};
+ const q=(A.gig.rows||[]).filter(r=>rank[r.kode]).sort((a,b)=>rank[a.kode]-rank[b.kode]||(a.kode==='Gig jebakan'?b.c14-a.c14:a.kode==='Impression turun'?((a.i7-a.ip)/(a.ip||1))-((b.i7-b.ip)/(b.ip||1)):b.i14-a.i14));
+ return q.map((r,i)=>({r,d:new Date(T0.getTime()+i*DAY),ev:new Date(T0.getTime()+(i+15)*DAY)}))}
+let LAST=null;
+function renderReport(){
+ const el=document.getElementById('lap');
+ if(!S.report){el.innerHTML=`<section class="card" style="padding:28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start"><h2 style="font-size:22px">Laporan belum ada</h2><p class="where">Isi data di tab Review akun, lalu klik Mulai evaluasi.</p><button class="btn main" type="button" data-goto="p-upload">Ke Review akun</button></section>`;return}
+ const R=evaluate();LAST=R;const A=R.A,D=S.data,M=S.manual;
+ const head={baik:'Akun sehat',waspada:'Perlu perhatian',bahaya:'Ada masalah serius',kosong:'Data belum cukup',tunggu:'Tunggu data stabil'}[R.bugLike&&R.overall!=='bahaya'?'tunggu':R.overall];
+ const order=R.prio.filter(k=>A[k]);const cnt={bahaya:0,waspada:0,baik:0};order.forEach(k=>{if(A[k].st in cnt)cnt[A[k].st]++});
+ const dImp=R.impPrev?(R.imp7-R.impPrev)/R.impPrev*100:null;const clkPrev=D.f04&&D.f03?Math.max(0,(D.f04.rows||[]).reduce((a,r)=>a+(num(r.clicks)||0),0)-R.clk7):null;const dClk=clkPrev?(R.clk7-clkPrev)/clkPrev*100:null;
+ const f01=D.f01||{};const chg=x=>x===null?'':`<span class="${x>=0?'up':'down'}">${x>=0?'▲':'▼'} ${dec(Math.abs(x),0)}% vs minggu lalu</span>`;
+ const kf=`<div class="kfs">${stat('Impression 7 hari',fmt(R.imp7),chg(dImp))}${stat('Klik 7 hari',fmt(R.clk7),chg(dClk))}${stat('CTR',R.ctr7===null?'–':dec(R.ctr7,2)+'%',`patokan ${PATOKAN.ctr_min}%`,R.ctr7!==null&&R.ctr7<PATOKAN.ctr_min?'down':'')}${stat('Order 7 hari',fmt(R.ord7),`KPI ${PATOKAN.kpi_order7}`,R.ord7!==null&&R.ord7<PATOKAN.kpi_order7?'down':'')}${stat('Success score',dec(num(f01.success_score),0),esc(f01.current_level||''))}${stat('Response rate',num(f01.response_rate_pct)===null?'–':dec(num(f01.response_rate_pct),0)+'%',`KPI ${PATOKAN.kpi_response}%`)}</div>`;
+ const oNew=num(M.order_baru)??R.ord7,ch=num(M.chat);
+ const fun=funnel([{l:'Impression (gig dilihat)',v:R.imp7,d:dImp},{l:'Klik (gig dibuka)',v:R.clk7,c:'var(--teal)',d:dClk,how:'yang melihat lalu membuka gig (CTR)'},{l:'Chat baru',v:ch,c:'#8B5CF6',how:'pembuka gig yang mengirim chat'},{l:'Order baru',v:oNew,c:'var(--ok)',how:ch!==null?'order dibanding chat':'pembuka gig yang order'}],'Alur buyer 7 hari');
+ const leak=(()=>{if(R.imp7===null)return '';const c=R.ctr7;const cr=R.clk7&&ch!==null?ch/R.clk7*100:null;const oc=ch?oNew/ch*100:null;
+  if(c!==null&&c<PATOKAN.ctr_min)return `Kebocoran terbesar di tahap <b>impression ke klik</b>: CTR ${dec(c,2)}% di bawah patokan ${PATOKAN.ctr_min}%. Cek thumbnail dan judul.`;
+  if(ch!==null&&ch>=5&&!oNew)return `Kebocoran terbesar di tahap <b>chat ke order</b>: ${ch} chat tanpa order. Cek cara closing di chat dan kejelasan paket.`;
+  if(R.clk7>=PATOKAN.kpi_klik7&&cr!==null&&cr<5&&!oNew)return `Banyak yang membuka gig tetapi sedikit yang chat atau order. Cek deskripsi baris atas, paket, dan portfolio.`;
+  return `Dari ${fmt(R.imp7)} kali gig dilihat, ${fmt(R.clk7)} dibuka${ch!==null?`, ${fmt(ch)} chat masuk`:''}, dan ${fmt(oNew)} order masuk. Belum ada tahap yang bocor di bawah patokan.`})();
+ const todo=R.finds.slice(0,3).map((k,i)=>{const a=A[k];return `<li class="todo t-${a.st}"><span class="tno">${i+1}</span><div><div class="tth"><b>${a.t}</b>${pill(a.st)}</div><p class="tval">${a.val}</p><button type="button" class="lnk" data-area="${k}">Lihat detail</button></div></li>`}).join('');
+ // kalender
+ const T0=today();const cal=[];const Q=updateQueue(R);
+ (A.order.rows||[]).filter(r=>r.k==='bahaya'||(r.k==='waspada'&&/progress|revis/i.test(r.status||''))).forEach(r=>cal.push({d:T0,tag:'Order',t:`Order #${r.no} ($${dec(r.price,0)}, ${esc(r.status)}): ${esc(r.sisa)}. ${esc(r.todo)}`,st:r.k}));
+ Q.forEach(({r,d,ev},i)=>{cal.push({d,tag:`Update gig ${i+1}`,t:`<b>${esc(String(r.title).replace(/^I will /i,''))}</b>: ${esc(SHORT[r.kode])} (${esc(r.kode.toLowerCase())}). Catat di Log perubahan gig sebelum diubah.`,st:r.k});cal.push({d:ev,tag:'Evaluasi gig',t:`Bandingkan angka gig "${esc(String(r.title).replace(/^I will /i,''))}" dengan angka awal di Log, lalu pertahankan atau rollback.`,st:'info'})});
+ Object.values(STORE.log).filter(x=>x.status!=='selesai').forEach(x=>{const d=toDate(x.tanggal);if(!d)return;const w=x.skala==='besar'?60:15;cal.push({d:new Date(d.getTime()+w*DAY),tag:'Evaluasi gig',t:`Perubahan ${esc(x.jenis)} di gig "${esc(String(x.gig))}" (${x.skala==='besar'?'perubahan besar, 2–3 bulan':'15–30 hari'}). Pertahankan atau rollback.`,st:'info'})});
+ const sd=toDate(M.iklan_mulai);if(sd&&A.iklan.st==='tunggu')cal.push({d:new Date(sd.getTime()+29*DAY),tag:'Ads',t:'Evaluasi Fiverr Ads 30 hari: putuskan budget dinaikkan, diturunkan, atau dipertahankan.',st:'info'});
+ if(R.bugLike)cal.push({d:new Date(T0.getTime()+DAY),tag:'Data',t:'Cek ulang Analytics. Apabila angka 0 masih bertahan beberapa hari, hubungi Fiverr Support.',st:'tunggu'});
+ cal.push({d:new Date(T0.getTime()+7*DAY),tag:'Evaluasi',t:'Evaluasi mingguan berikutnya dengan screenshot baru.',st:'info'});cal.sort((a,b)=>a.d-b.d);
+ const calItems=cal.map((c,i)=>`<li><label class="cal"><input type="checkbox" data-cal="${i}"><span><span class="cd">${c.d.getTime()===T0.getTime()?'Hari ini':tgl(c.d)}</span><span class="ctag" style="background:${stc(c.st)}">${esc(c.tag)}</span> ${c.t}</span></label></li>`).join('');
+ const qBox=Q.length?`<section class="card rbox"><div class="head"><h2>Antrean update gig</h2><p class="where">Urut dari yang paling mendesak. Satu gig satu perubahan; gig yang punya order atau sedang masa uji tidak masuk antrean.</p></div><ol class="queue">${Q.map(({r,d},i)=>`<li class="qi g-${r.k}"><span class="tno" style="background:${stc(r.k)}">${i+1}</span><div><b>${esc(String(r.title).replace(/^I will /i,''))}</b><p><span class="ctag" style="background:${stc(r.k)}">${esc(r.kode)}</span> ${esc(SHORT[r.kode])} · ${d.getTime()===T0.getTime()?'hari ini':tgl(d)}</p></div></li>`).join('')}</ol></section>`:'';
+ el.innerHTML=`<section class="rhero r-${R.overall}"><div class="rh1"><p class="eyebrow">${esc(S.akun.nama||'Akun Fiverr')} · minggu ${R.week} · ${tgl(new Date(R.at))}</p><h1>${head}</h1><p>${R.newAcc?'Akun baru: gig, traffic, dan daya tarik diprioritaskan.':'Urutan: level, order, CS, lalu gig, konversi, traffic, iklan.'}</p></div><div class="rcount">${['bahaya','waspada','baik'].map(s=>`<button type="button" class="rc c-${s}" data-filter="${s}"><b>${cnt[s]}</b><span>${ST[s][0]}</span></button>`).join('')}</div></section>
+ ${R.missing.length?`<p class="res err" role="note">Data wajib yang belum ada: ${R.missing.map(esc).join(', ')}.</p>`:''}
+ <section class="card rbox">${kf}${fun}${leak?`<p class="leak">${leak}</p>`:''}<p class="lgd">Chat dan order diambil dari isian Aktivitas minggu ini. Order tidak selalu berasal dari chat, jadi persentase order dibanding chat bisa lebih dari 100%.</p></section>
+ <section class="rsec"><div class="head"><h2>Peta kesehatan akun</h2><p class="where">Klik area untuk melihat detail.</p></div><div class="tiles">${order.map(k=>{const a=A[k];return `<button type="button" class="tile t-${a.st}" data-area="${k}"><span class="tn">${a.t}</span>${pill(a.st)}<span class="tv">${a.val}</span></button>`}).join('')}</div>
+ <details class="legend"><summary>Arti status dan kode sumber</summary><ul><li>${pill('bahaya')} Perbaiki segera.</li><li>${pill('waspada')} Perbaiki atau pantau minggu ini.</li><li>${pill('baik')} Sesuai patokan.</li><li>${pill('tunggu')} Jangan diubah dulu.</li><li>${pill('kosong')} Data belum ada.</li><li><span class="src">[MD]</span> Modul Diagnosa · <span class="src">[MF]</span> Modul Fiverr Nifty · <span class="src">[FV]</span> Help Center Fiverr. Tanpa kode: patokan sementara.</li></ul></details></section>
+ <section class="rsec"><div class="head"><h2>Kerjakan lebih dulu</h2></div>${todo?`<ol class="todos">${todo}</ol>`:`<p class="card" style="padding:18px 20px;font-weight:600">${R.overall==='kosong'?'Lengkapi data wajib dulu.':'Tidak ada area berstatus waspada atau bahaya.'}</p>`}</section>
+ ${qBox}
+ <section class="rsec" id="detail"><div class="head"><h2>Detail per area</h2><div class="filt" role="group" aria-label="Saring area">${[['all','Semua'],['act','Perlu tindakan'],['baik','Baik'],['kosong','Belum ada data']].map(([v,l],i)=>`<button type="button" data-filter="${v}"${i===0?' class="on"':''}>${l}</button>`).join('')}</div></div><div class="ars">${order.map(k=>card(k,R)).join('')}</div><div class="arsbar"><button type="button" class="lnk" data-all="1">Buka semua</button><button type="button" class="lnk" data-all="0">Tutup semua</button></div></section>
+ <section class="card rbox"><h2>Kalender aksi</h2><p class="where">Gig yang perlu di-update berurutan satu per hari, diikuti tanggal evaluasinya. Centang yang sudah dikerjakan.</p><ul class="cals">${calItems}</ul></section>
+ <details class="card" data-pdf style="padding:20px 24px"><summary style="font-size:14px">Data mentah yang dipakai</summary><pre id="dump" style="margin:12px 0 0;max-height:420px;overflow:auto;font-size:12px;background:var(--surf);padding:12px;border-radius:12px;white-space:pre-wrap"></pre></details>`;
+ const ck='fv-cal-'+S.report;let done={};try{done=JSON.parse(localStorage.getItem(ck)||'{}')}catch(e){}
+ el.querySelectorAll('[data-cal]').forEach(c=>{c.checked=!!done[c.dataset.cal];c.addEventListener('change',()=>{done[c.dataset.cal]=c.checked;try{localStorage.setItem(ck,JSON.stringify(done))}catch(e){}})});
+ document.getElementById('dump').textContent=JSON.stringify({akun:S.akun,aktivitas:S.manual,screenshot:S.data},null,2)}
+
+function snapshot(R){const D=S.data,M=S.manual,A=R.A;return {minggu:R.week,tanggal:new Date().toISOString().slice(0,10),akun:S.akun.nama||'',level:D.f01?.current_level??null,success:num(D.f01?.success_score),rating:num(D.f01?.rating),response:num(D.f01?.response_rate_pct),imp7:R.imp7,klik7:R.clk7,ctr7:R.ctr7!==null?+R.ctr7.toFixed(2):null,order7:R.ord7,chat:num(M.chat),order_baru:num(M.order_baru),selesai:num(M.selesai),earning:num(M.earning),gig_aktif:(D.f04?.rows||D.f03?.rows||[]).length||null,jebakan:(A.gig.rows||[]).filter(r=>r.kode==='Gig jebakan').length,ads_spend:num(D.f07?.spend),ads_sales:num(D.f07?.sales),status:R.overall,temuan:R.finds.slice(0,3).map(k=>A[k].t).join('; ')}}
+
+// ===== Riwayat =====
+const HCOL=[['minggu','Minggu'],['level','Level'],['success','Success'],['rating','Rating'],['response','Response %'],['imp7','Impr 7h'],['klik7','Klik 7h'],['ctr7','CTR %'],['order7','Order 7h'],['chat','Chat'],['earning','Earning $'],['jebakan','Gig jebakan'],['ads_spend','Ads spend $'],['ads_sales','Ads sales $'],['status','Status'],['temuan','Temuan utama']];
+function renderHist(){const H=Object.values(STORE.hist).sort((a,b)=>String(a.minggu).localeCompare(String(b.minggu)));const ms=[...new Set(H.map(h=>String(h.tanggal).slice(0,7)))].sort().reverse();
+ const sel=document.getElementById('histMonth');const cur=sel.value||ms[0]||'';sel.innerHTML=`<option value="">Semua bulan</option>`+ms.map(m=>`<option value="${m}"${m===cur?' selected':''}>${new Date(m+'-01T00:00:00').toLocaleDateString('id-ID',{month:'long',year:'numeric'})}</option>`).join('');
+ const F=H.filter(h=>!sel.value||String(h.tanggal).startsWith(sel.value));
+ const body=document.getElementById('histBody');
+ if(!F.length){body.innerHTML='<p class="empty"><b>Belum ada riwayat</b>Klik Mulai evaluasi di tab Review akun untuk menyimpan minggu pertama.</p>';document.getElementById('rekapBox').innerHTML='';return}
+ const delta=(h,k)=>{const i=H.indexOf(h);if(i<1)return '';const p=num(H[i-1][k]),v=num(h[k]);if(p===null||v===null||p===v)return '';const up=v>p;return `<span class="dl ${up?'up':'down'}">${up?'▲':'▼'}</span>`};
+ body.innerHTML=`<div class="scroll"><table class="htab"><thead><tr>${HCOL.map(([k,l])=>`<th scope="col">${l}</th>`).join('')}<th></th></tr></thead><tbody>${F.map(h=>`<tr>${HCOL.map(([k])=>`<td>${k==='status'?pill(h[k]||'kosong'):k==='temuan'?`<span style="white-space:normal;display:block;min-width:220px">${esc(h[k]||'')}</span>`:esc(h[k]??'–')+(['imp7','klik7','order7','rating','success','ctr7'].includes(k)?delta(h,k):'')}</td>`).join('')}<td><button class="cbb" type="button" data-delweek="${esc(h.minggu)}">Hapus</button></td></tr>`).join('')}</tbody></table></div>`;
+ const s=k=>F.reduce((a,h)=>a+(num(h[k])||0),0),last=F[F.length-1];
+ document.getElementById('rekapBox').innerHTML=`<h2>Rekap ${sel.value?new Date(sel.value+'-01T00:00:00').toLocaleDateString('id-ID',{month:'long',year:'numeric'}):'semua minggu'}</h2><p class="where">${F.length} minggu tercatat. Jumlah impression, klik, dan order dihitung dari angka 7 hari tiap minggu, jadi akurat bila evaluasi dilakukan setiap Jumat tanpa terlewat.</p><div class="kpi"><div><span>Impressions</span><b>${fmt(s('imp7'))}</b></div><div><span>Klik</span><b>${fmt(s('klik7'))}</b></div><div><span>CTR rata-rata</span><b>${s('imp7')?dec(s('klik7')/s('imp7')*100,2)+'%':'–'}</b></div><div><span>Order</span><b>${fmt(s('order7'))}</b></div><div><span>Chat</span><b>${fmt(s('chat'))}</b></div><div><span>Earning</span><b>$${dec(s('earning'),0)}</b></div><div><span>Ads spend / sales</span><b>$${dec(s('ads_spend'),0)} / $${dec(s('ads_sales'),0)}</b></div><div><span>Level terakhir</span><b>${esc(last.level||'–')}</b></div><div><span>Rating · Success · Response</span><b>${esc(last.rating??'–')} · ${esc(last.success??'–')} · ${esc(last.response??'–')}%</b></div></div>`}
+document.getElementById('histMonth').addEventListener('change',renderHist);
+document.getElementById('csvBtn').addEventListener('click',async e=>{const H=Object.values(STORE.hist).sort((a,b)=>String(a.minggu).localeCompare(String(b.minggu)));const q=v=>`"${String(v??'').replace(/"/g,'""')}"`;const csv=[HCOL.map(c=>q(c[1])).join(','),...H.map(h=>HCOL.map(([k])=>q(h[k])).join(','))].join('\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv'});const dl=await (window.claude?.use?.('downloads')||null);const n=`Riwayat Evaluasi Fiverr ${S.akun.nama||''}.csv`.replace(/[^A-Za-z0-9 ._-]/g,'');if(dl){try{await dl.save({filename:n,data:blob});e.target.textContent='Tersimpan'}catch(err){e.target.textContent='Gagal'}}else e.target.textContent='Buka di Claude untuk unduh'});
+document.addEventListener('click',async e=>{const d=e.target.closest('[data-delweek]');if(d){await STORE.del('minggu',d.dataset.delweek);renderHist()}});
+
+// ===== Log perubahan gig =====
+const LOGF=[['gig','Gig','text','Judul gig (boleh potongan awal)'],['tanggal','Tanggal diubah','date',''],['jenis','Yang diubah (satu saja)','select',['Judul','Tag (1–2)','Thumbnail / preview','Deskripsi baris atas','Deskripsi','Harga & paket','FAQ','Fiverr Ads','Gig baru']],['skala','Skala','select',['kecil','besar']],['sebelum','Versi sebelumnya (untuk rollback)','textarea','Judul lama, tag lama, harga lama, link screenshot deskripsi lama'],['sesudah','Versi baru','textarea',''],['imp','Impression 14 hari sebelum diubah','number',''],['klik','Klik 14 hari sebelum diubah','number',''],['ord','Order 14 hari sebelum diubah','number','']];
+let LF={tanggal:new Date().toISOString().slice(0,10),skala:'kecil'};
+function renderLogForm(){document.getElementById('logForm').innerHTML=LOGF.map(f=>fieldHTML(LF,f)).join('')}
+document.getElementById('logForm').addEventListener('input',e=>{const f=e.target.dataset.f;if(f){LF[f]=e.target.value;if(f==='jenis')LF.skala=/Harga|Ads|baru/.test(e.target.value)?'besar':'kecil'}});
+document.getElementById('logForm').addEventListener('change',e=>{const f=e.target.dataset.f;if(f){LF[f]=e.target.value;if(f==='jenis'){LF.skala=/Harga|Ads|baru/.test(e.target.value)?'besar':'kecil';renderLogForm()}}});
+document.getElementById('logAdd').addEventListener('click',async()=>{const m=document.getElementById('logMsg');if(!LF.gig||!LF.tanggal){m.textContent='Isi nama gig dan tanggal dulu.';return}
+ const same=Object.values(STORE.log).find(x=>sameGig(x.gig,LF.gig)&&x.status!=='selesai'&&toDate(x.tanggal)&&(toDate(LF.tanggal)-toDate(x.tanggal))/DAY<15);
+ const id='c'+Date.now().toString(36);await STORE.put('log',id,{id,...LF,jenis:LF.jenis||'Judul',status:'berjalan',dicatat:new Date().toISOString()});
+ m.textContent=same?`Tersimpan. Peringatan: gig ini sudah diubah ${same.tanggal} (${same.jenis}). Dua perubahan dalam satu siklus membuat hasilnya tidak bisa dipelajari.`:'Tersimpan.';
+ LF={tanggal:new Date().toISOString().slice(0,10),skala:'kecil'};renderLogForm();renderLog()});
+function renderLog(){const L=Object.values(STORE.log).sort((a,b)=>String(b.tanggal).localeCompare(String(a.tanggal)));const el=document.getElementById('logList');
+ if(!L.length){el.innerHTML='<p class="where">Belum ada perubahan tercatat.</p>';return}const T0=today();
+ el.innerHTML=L.map(x=>{const d=toDate(x.tanggal);const age=d?Math.round((T0-d)/DAY):null;const w=x.skala==='besar'?60:15;const ph=x.status==='selesai'?'Selesai':age===null?'':age<7?'Hari 1–7: jangan apa-apa':age<14?'Hari 7–14: lihat ada order atau tidak':age<w?`Tunggu sampai ${tgl(new Date(d.getTime()+w*DAY))}`:'Siap dievaluasi';
+  return `<div class="logi"><div><b>${esc(x.gig)}</b> · ${esc(x.jenis)} (${esc(x.skala)})<div class="lm">${esc(x.tanggal)}${age!==null?` · ${age} hari lalu`:''} · ${esc(ph)}</div>${x.sebelum?`<div class="lm">Sebelum: ${esc(x.sebelum)}</div>`:''}${x.sesudah?`<div class="lm">Sesudah: ${esc(x.sesudah)}</div>`:''}<div class="lm">Angka awal: ${esc(x.imp||'–')} imp, ${esc(x.klik||'–')} klik, ${esc(x.ord||'–')} order</div>${x.hasil?`<div class="lm">Keputusan: ${esc(x.hasil)}</div>`:''}</div><div class="acts" style="align-items:flex-start">${x.status!=='selesai'?`<button class="cbb" type="button" data-logdone="${x.id}" data-r="Dipertahankan">Pertahankan</button><button class="cbb" type="button" data-logdone="${x.id}" data-r="Rollback">Rollback</button>`:''}<button class="cbb" type="button" data-logdel="${x.id}">Hapus</button></div></div>`}).join('')}
+document.addEventListener('click',async e=>{const d=e.target.closest('[data-logdone]');if(d){const x=STORE.log[d.dataset.logdone];if(x){await STORE.put('log',x.id,{...x,status:'selesai',hasil:d.dataset.r+' ('+new Date().toISOString().slice(0,10)+')'});renderLog()}return}
+ const r=e.target.closest('[data-logdel]');if(r){await STORE.del('log',r.dataset.logdel);renderLog()}});
+
+// ===== PDF =====
+function loadJS(u){return new Promise((res,rej)=>{if(document.querySelector(`script[src="${u}"]`)){res();return}const s=document.createElement('script');s.src=u;s.onload=res;s.onerror=()=>rej(new Error('Gagal memuat '+u));document.head.appendChild(s)})}
+async function makePDF(btn){const msg=document.getElementById('pdfMsg');const set=t=>{if(msg)msg.textContent=t};const lap=document.getElementById('lap');const root=document.documentElement;const theme=root.getAttribute('data-theme');const opened=[...lap.querySelectorAll('details')].map(d=>[d,d.open,d.hidden]);btn.disabled=true;set('Menyiapkan PDF…');
+ try{await loadJS('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');await loadJS('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
+  root.setAttribute('data-theme','light');lap.classList.add('pdfmode');lap.querySelectorAll('details').forEach(d=>{d.hidden=!!d.dataset.pdf;d.open=true});await new Promise(r=>setTimeout(r,250));
+  const blocks=[];for(const ch of lap.children){if(ch.offsetParent===null)continue;const ars=ch.querySelector('.ars');if(ars){const hd=ch.querySelector('.head');if(hd)blocks.push(hd);ars.querySelectorAll(':scope>.ar').forEach(a=>blocks.push(a))}else blocks.push(ch)}
+  const {jsPDF}=window.jspdf;const pdf=new jsPDF({unit:'mm',format:'a4'});const W=210,H=297,M=12,CW=W-2*M;let y=M+10;
+  const head=()=>{pdf.setFontSize(9);pdf.setTextColor(100,116,139);pdf.text(`Birru Creative Ecosystem  |  Evaluasi akun Fiverr ${S.akun.nama||''}`,M,M);pdf.text(new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}),W-M,M,{align:'right'})};head();
+  for(let i=0;i<blocks.length;i++){set(`Menyusun halaman… ${i+1}/${blocks.length}`);const c=await html2canvas(blocks[i],{scale:2,backgroundColor:'#ffffff',useCORS:true,logging:false});const pxPerMm=c.width/CW;let sy=0;
+   while(sy<c.height){const room=H-M-y;const needMm=(c.height-sy)/pxPerMm;const full=H-2*M-10;if(sy===0&&needMm>room&&needMm<=full&&y>M+10){pdf.addPage();head();y=M+10;continue}if(needMm>room&&room<40&&y>M+10){pdf.addPage();head();y=M+10;continue}
+    const takeMm=Math.min(needMm,H-M-y);const takePx=Math.round(takeMm*pxPerMm);const part=document.createElement('canvas');part.width=c.width;part.height=takePx;part.getContext('2d').drawImage(c,0,sy,c.width,takePx,0,0,c.width,takePx);pdf.addImage(part.toDataURL('image/jpeg',0.9),'JPEG',M,y,CW,takeMm);sy+=takePx;y+=takeMm+4;if(sy<c.height){pdf.addPage();head();y=M+10}}}
+  const n=pdf.getNumberOfPages();for(let i=1;i<=n;i++){pdf.setPage(i);pdf.setFontSize(9);pdf.setTextColor(100,116,139);pdf.text(`Halaman ${i} dari ${n}`,W/2,H-6,{align:'center'})}
+  const blob=pdf.output('blob');const fn=`Laporan Evaluasi Fiverr ${(S.akun.nama||'').replace(/[^A-Za-z0-9 ]/g,'')} ${new Date().toISOString().slice(0,10)}.pdf`.replace(/\s+/g,' ');
+  const dl=await (window.claude?.use?.('downloads')||null);if(dl){try{await dl.save({filename:fn,data:blob});set('PDF tersimpan.')}catch(err){set(err?.code==='declined'?'Unduhan dibatalkan.':'PDF belum bisa diunduh di tampilan ini.')}}else set('PDF belum bisa diunduh di tampilan ini. Buka halaman di claude.ai lewat browser atau komputer.')}
+ catch(err){set('Gagal membuat PDF: '+(err?.message||'coba lagi.'))}finally{if(theme)root.setAttribute('data-theme',theme);lap.classList.remove('pdfmode');opened.forEach(([d,o,hd])=>{d.open=o;d.hidden=hd});btn.disabled=false}}
+
+// ===== Navigasi dan aksi =====
+function setFilter(f){document.querySelectorAll('#lap .filt button').forEach(b=>b.classList.toggle('on',b.dataset.filter===f));document.querySelectorAll('#lap .ar').forEach(d=>{const s=d.dataset.st;const show=f==='all'||(f==='act'&&(s==='bahaya'||s==='waspada'))||s===f||(f==='kosong'&&s==='kosong');d.hidden=!show;if(show&&f!=='all'&&f!=='kosong')d.open=true})}
+const TITLES={'p-upload':['Review akun','Unggah screenshot Fiverr, cek angkanya, lalu mulai evaluasi.'],'p-lap':['Laporan evaluasi','Hasil evaluasi akun, urut sesuai prioritas perbaikan.'],'p-hist':['Riwayat mingguan','Pengganti laporan mingguan Jumat dan rekap akhir bulan.'],'p-log':['Log perubahan gig','Satu perubahan, satu siklus. Catat sebelum dan sesudah.'],'p-seo':['SEO gig','Draft judul, tag, deskripsi, paket, dan FAQ mengikuti panduan RND gig.'],'p-cs':['CSing','Balasan buyer dan Mira, mengikuti skill CS advance dan Mira headhunter.'],'p-think':['Metode evaluasi','Cara berpikir diagnosa, sumber aturan, dan patokan.']};
+function goTab(id){document.querySelectorAll('.tabs a[data-tab]').forEach(x=>{const on=x.dataset.tab===id;x.classList.toggle('on',on);on?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current');document.getElementById(x.dataset.tab).hidden=!on});
+ document.getElementById('topTitle').textContent=TITLES[id][0];document.getElementById('topSub').textContent=TITLES[id][1];
+ const pb=document.getElementById('pdfBtn');pb.hidden=!(id==='p-lap'&&S.report);if(pb.hidden)document.getElementById('pdfMsg').textContent='';
+ if(id==='p-lap')renderReport();if(id==='p-hist')renderHist();if(id==='p-log')renderLog();window.scrollTo(0,0)}
+document.querySelectorAll('.tabs a').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();goTab(a.dataset.tab)}));
+document.getElementById('go').addEventListener('click',async e=>{S.report=new Date().toISOString();save();const R=evaluate();e.target.disabled=true;e.target.textContent='Menyimpan…';await STORE.put('minggu',R.week,snapshot(R));e.target.disabled=false;e.target.textContent='Mulai evaluasi';goTab('p-lap')});
+document.addEventListener('click',async e=>{
+ const g=e.target.closest('[data-goto]');if(g){goTab(g.dataset.goto);return}
+ const ar=e.target.closest('[data-area]');if(ar){const d=document.getElementById('ar-'+ar.dataset.area);if(d){setFilter('all');d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}return}
+ const fl=e.target.closest('#lap [data-filter]');if(fl){setFilter(fl.classList.contains('rc')?fl.dataset.filter:fl.dataset.filter);if(fl.classList.contains('rc'))document.getElementById('detail').scrollIntoView({behavior:'smooth'});return}
+ const al=e.target.closest('[data-all]');if(al){document.querySelectorAll('#lap .ar').forEach(d=>{if(!d.hidden)d.open=al.dataset.all==='1'});return}
+ const pb=e.target.closest('#pdfBtn');if(pb){makePDF(pb);return}
+ const f=e.target.closest('[data-seofix]');if(f){const set=(k,v)=>{const ta=document.querySelector(`[data-in="${k}"]`);if(ta){ta.value=v;ta.dispatchEvent(new Event('input'))}};set('seo_gig',`Judul: ${f.dataset.seofix}`);set('seo_issue',f.dataset.why+' Urutan aman: deskripsi baris atas dulu, lalu harga dan paket. Jangan ganti keyword.');document.querySelectorAll('[data-sk]').forEach(c=>c.checked=['desk','paket'].includes(c.dataset.sk));goTab('p-seo');return}
+ const ct=e.target.closest('[data-copytext]');if(ct){try{await navigator.clipboard.writeText(ct.dataset.copytext);ct.textContent='Tersalin';setTimeout(()=>ct.textContent='Salin',1500)}catch(err){ct.textContent='Gagal'}}});
+
+// ===== Mulai =====
+renderForms();render();renderLogForm();
+STORE.init().then(()=>{if(!document.getElementById('p-lap').hidden)renderReport();if(!document.getElementById('p-hist').hidden)renderHist();if(!document.getElementById('p-log').hidden)renderLog()});
+loadShots().catch(()=>{});
+</script>
+
+<script type="application/json" id="skills">__SKILLS_JSON__</script>
+<script>
+(()=>{
+const SK=JSON.parse(document.getElementById('skills').textContent);
+const TK='fiverr-tools-v1';let TS={in:{},chat:{seo:[],cs:[]}};try{TS=Object.assign(TS,JSON.parse(localStorage.getItem(TK)||'{}'))}catch(e){}
+const tsave=()=>{try{localStorage.setItem(TK,JSON.stringify(TS))}catch(e){}};
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function inl(s){return s.replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g,'$1<i>$2</i>')}
+function md(src){const L=E(src).split('\n');let h='',i=0;
+ while(i<L.length){const l=L[i];
+  if(/^```/.test(l)){let c=[];i++;while(i<L.length&&!/^```/.test(L[i]))c.push(L[i++]);i++;h+=`<div class="cb"><pre><code>${c.join('\n')}</code></pre><button type="button" class="cbb" data-cbc>Salin</button></div>`;continue}
+  let m;if(m=l.match(/^(#{1,4})\s+(.*)/)){const lv=Math.min(4,m[1].length+1);h+=`<h${lv}>${inl(m[2])}</h${lv}>`;i++;continue}
+  if(/^\s*\|.*\|\s*$/.test(l)){let rows=[];while(i<L.length&&/^\s*\|.*\|\s*$/.test(L[i]))rows.push(L[i++]);rows=rows.filter(r=>!/^\s*\|[\s:|-]+\|\s*$/.test(r)).map(r=>r.trim().slice(1,-1).split('|').map(c=>inl(c.trim())));h+='<table>'+rows.map((r,k)=>'<tr>'+r.map(c=>k?`<td>${c}</td>`:`<th scope="col">${c}</th>`).join('')+'</tr>').join('')+'</table>';continue}
+  if(/^\s*[-*]\s+/.test(l)){let it=[];while(i<L.length&&/^\s*[-*]\s+/.test(L[i]))it.push(L[i++].replace(/^\s*[-*]\s+/,''));h+='<ul>'+it.map(x=>`<li>${inl(x)}</li>`).join('')+'</ul>';continue}
+  if(/^\s*\d+[.)]\s+/.test(l)){let it=[];while(i<L.length&&/^\s*\d+[.)]\s+/.test(L[i]))it.push(L[i++].replace(/^\s*\d+[.)]\s+/,''));h+='<ol>'+it.map(x=>`<li>${inl(x)}</li>`).join('')+'</ol>';continue}
+  if(/^&gt;\s?/.test(l)){let it=[];while(i<L.length&&/^&gt;\s?/.test(L[i]))it.push(L[i++].replace(/^&gt;\s?/,''));h+=`<blockquote>${it.map(inl).join('<br>')}</blockquote>`;continue}
+  if(/^\s*(---|\*\*\*)\s*$/.test(l)){i++;continue}
+  if(!l.trim()){i++;continue}
+  let p=[];while(i<L.length&&L[i].trim()&&!/^(```|#{1,4}\s|\s*\||\s*[-*]\s|\s*\d+[.)]\s|&gt;)/.test(L[i]))p.push(L[i++]);if(!p.length)p.push(L[i++]);h+=`<p>${p.map(inl).join('<br>')}</p>`}
+ return h.replace(/\[\[ISI:?([^\]]*)\]\]/g,(m,x)=>`<mark class="ph" title="Wajib diisi sebelum dikirim">[[ISI:${x}]]</mark>`).replace(/(\$___|__ days|\[link\])/g,'<mark class="ph">$1</mark>')}
+const PRE='Kamu adalah Claude yang sedang menjalankan skill dari ekosistem Birru Creative di halaman Evaluasi akun Fiverr. Ikuti instruksi skill di bawah persis seperti saat admin memakainya di chat Claude, termasuk aturan, gaya bahasa, dan larangannya. Kamu tidak bisa membuka browser atau konektor Fiverr di halaman ini, jadi kerjakan hanya dari data yang ditempel pengguna; langkah yang butuh browser atau konektor dilewati dan disebut singkat di akhir. Pakai alat cek_teks untuk menghitung karakter. Jangan bertanya balik kecuali benar-benar tidak bisa dikerjakan. Jawab dengan Markdown.';
+const tools=[{name:'cek_teks',description:'Menghitung jumlah karakter (termasuk spasi) dan kata tiap teks. Pakai untuk cek judul gig (maks 80 termasuk "I will"), tag (maks 20), deskripsi (maks 1200), isi paket (maks 100), pertanyaan FAQ (maks 70), jawaban FAQ (maks 300).',inputSchema:{type:'object',properties:{teks:{type:'array',items:{type:'string'}}},required:['teks']},execute:({teks})=>(teks||[]).slice(0,40).map(t=>({teks:String(t).slice(0,60),karakter:String(t).length,kata:String(t).trim()?String(t).trim().split(/\s+/).length:0}))}];
+const FMT={seo:'FORMAT TAMPILAN (wajib): heading level 2 persis berikut, hanya untuk yang diminta: "## Ringkasan" (2–4 kalimat: keyword utama, persona, asumsi, dan satu bagian yang disarankan diubah lebih dulu sesuai aturan satu perubahan satu siklus), "## Judul", "## Tag", "## Deskripsi", "## Paket", "## FAQ", lalu "## Cek dan catatan". Judul dalam satu blok kode. 5 tag dalam satu blok kode, dipisah koma. Deskripsi utuh dalam satu blok kode. Tiap paket: nama dan isi dalam blok kode tersendiri, harga di luar blok. Tiap FAQ: pertanyaan tebal, jawaban dalam blok kode. Jangan memakai garis pemisah.',
+ cs:'FORMAT TAMPILAN: ikuti format output skill di atas apa adanya. Setiap balasan siap kirim wajib ditulis di dalam blok kode agar ada tombol Salin. Jangan memakai garis pemisah.'};
+const v=n=>(TS.in[n]||'').trim();
+function firstMsg(k){
+ if(k==='seo'){const on=[...document.querySelectorAll('[data-sk]:checked')].map(x=>x.dataset.sk);if(!on.length)throw new Error('Pilih minimal satu bagian.');if(!v('seo_gig')&&!v('seo_bench'))throw new Error('Isi dulu gig saat ini atau keyword target.');
+  const names={judul:'judul',tag:'5 tag',desk:'deskripsi 8 bagian',paket:'3 paket dan harga',faq:'10 FAQ'};
+  return `${PRE}\n\n===== PANDUAN RND GIG (skill rnd-gig) =====\n${SK.rnd}\n\n===== ATURAN TAMBAHAN =====\n1. Hasil adalah draft; admin yang mengubah gig setelah disetujui Koordinator.\n2. Tidak boleh menyalin judul, deskripsi, FAQ, atau kalimat kompetitor. Kata pemanis umum boleh.\n3. Tidak boleh mengarang promo, angka pengalaman, jumlah order, atau fitur paket yang tidak disebut pengguna. Angka yang tidak ada ditulis [[ISI: ...]].\n4. Gig jebakan (klik banyak, order 0): jangan ganti keyword; utamakan deskripsi baris paling atas (lebih jelas, lebih spesifik, kurangi janji berlebihan), lalu paket dengan menaikkan value (apa yang didapat, proses kerja, yang tidak termasuk, siapa yang cocok), bukan menurunkan harga drastis.\n5. Impression turun: ganti 1–2 tag saja, jangan semua; tag yang masih mendatangkan traffic tidak dihapus.\n6. Satu perubahan satu siklus: di Ringkasan, sebut satu bagian yang dipasang lebih dulu.\n\n===== PERMINTAAN =====\nAkun: ${E(document.getElementById('footAkun').textContent)}. Buat ${on.map(s=>names[s]).join(', ')}.\n\nGig saat ini:\n${v('seo_gig')||'(gig baru)'}\n\nKeyword dan benchmark:\n${v('seo_bench')||'(tidak ada; pakai keyword dari judul saat ini)'}\n\nMasalah dari evaluasi:\n${v('seo_issue')||'(tidak disebut)'}\n\n${FMT.seo}`}
+ if(!v('cs_chat'))throw new Error('Tempel dulu pesannya.');
+ const mode=v('cs_mode')||'buyer',ni=v('cs_niche')||'3d';
+ const sk=mode==='mira'?(ni==='3d'?`${SK.mira3d}\n\n----- references/panduan-mira-3d.md -----\n${SK.mira3dp}`:`${SK.miragfs}\n\n----- references/panduan-mira-gfs.md -----\n${SK.miragfsp}`):(ni==='3d'?`${SK.cs3d}\n\n----- references/contoh-balasan.md -----\n${SK.cs3dc}`:`${SK.csgfs}\n\n----- references/contoh-balasan.md -----\n${SK.csgfsc}\n\n----- references/format-breakdown.md -----\n${SK.csgfsb}`);
+ const ak=document.getElementById('footAkun').textContent;
+ return `${PRE}\n\n===== SKILL =====\n${sk}\n\n===== CATATAN AKUN =====\nHalaman ini dipakai akun "${ak}". Apabila skill menyebut persona atau nama akun lain (misalnya Airi atau akun Nifty), pakai gaya bahasanya tetapi tanda tangan dan sebutan diri mengikuti akun ini, kecuali akun ini memang akun tersebut.\n\n===== PESAN =====\n${v('cs_chat')}\n\n===== ARAHAN ADMIN =====\n${v('cs_info')||'(tidak ada)'}\n\n${FMT.cs}`}
+const EMPTY={seo:'<div class="empty"><b>Draft akan muncul di sini</b><p>Hasil dibagi per tab: Judul, Tag, Deskripsi, Paket, FAQ. Setiap bagian punya tombol Salin dan hitungan karakter sesuai batas Fiverr.</p></div>',cs:'<div class="empty"><b>Balasan akan muncul di sini</b><p>Untuk akun 3D: balasan dan terjemahan. Untuk Anime &amp; GFS: terjemahan, maksud buyer, dan tiga opsi balasan. Untuk Mira: balasan siap kirim yang memuat harga, durasi, dan link karya.</p></div>'};
+function secs(t){const parts=String(t).split(/^##\s+/m);const intro=parts.shift();return {intro,list:parts.map(s=>{const n=s.indexOf('\n');return {t:(n<0?s:s.slice(0,n)).replace(/\*\*/g,'').trim(),b:n<0?'':s.slice(n+1)}})}}
+const kindOf=t=>{t=t.toLowerCase();return /tag/.test(t)?'tag':/judul|title/.test(t)?'judul':/deskrip/.test(t)?'desk':/paket|package/.test(t)?'paket':/faq/.test(t)?'faq':/ringkas/.test(t)?'sum':'note'};
+function structured(k,txt){if(k!=='seo')return `<div class="msg a">${md(txt)}</div>`;const S0=secs(txt);if(S0.list.length<2)return `<div class="msg a">${md(txt)}</div>`;
+ const L=S0.list.map((s,j)=>({...s,kind:kindOf(s.t),id:`sx${Date.now()}${j}`}));const sum=L.filter(s=>s.kind==='sum'),tabs=L.filter(s=>s.kind!=='sum');
+ return `<div class="ans">${sum.map(s=>`<div class="sumbox">${md(s.b)}</div>`).join('')}<div class="stabs" role="tablist">${tabs.map((s,j)=>`<button type="button" role="tab" data-stab="${s.id}" aria-selected="${j===0}"${j===0?' class="on"':''}>${E(s.t)}</button>`).join('')}</div>${tabs.map((s,j)=>`<div class="spanel sec" data-kind="${s.kind}" id="${s.id}"${j?' hidden':''}>${md(s.b)}</div>`).join('')}</div>`}
+const LIM={judul:80,desk:1200,paket:100,faq:300};
+function enhance(root,k){root.querySelectorAll('.cb').forEach(cb=>{const t=cb.querySelector('code').textContent.trim();const kd=cb.closest('.sec')?.dataset.kind;
+ if(k==='cs'){cb.classList.add('bub');return}
+ if(kd==='tag'&&t.split(',').length>=3){const tags=t.split(',').map(x=>x.trim()).filter(Boolean);const w=document.createElement('div');w.className='chips';tags.forEach(x=>{const c=document.createElement('span');c.className='chip'+(x.length>20?' over':'');c.textContent=x;c.title=x.length+' karakter';w.appendChild(c)});const m=document.createElement('span');m.className='meta'+(tags.length!==5?' over':'');m.textContent=tags.length+' tag';cb.classList.add('tagcb');cb.insertBefore(w,cb.firstChild);cb.appendChild(m);return}
+ const lim=LIM[kd];if(lim){const m=document.createElement('span');m.className='meta'+(t.length>lim?' over':'');m.textContent=`${t.length}/${lim} karakter`;cb.appendChild(m)}})}
+function draw(k){const log=document.getElementById('log-'+k);const c=TS.chat[k];if(!c.length){log.innerHTML=EMPTY[k];document.getElementById('fol-'+k).hidden=true;return}
+ const lastA=c.map((m,i)=>m.role==='assistant'?i:-1).filter(i=>i>=0).pop();
+ log.innerHTML=c.map((m,i)=>{if(i===0)return '';if(m.role==='user')return `<div class="req"><span>Permintaan lanjutan</span>${E(m.content)}</div>`;
+  if(m.live)return `<div class="live"><div class="lvh"><span class="spin" aria-hidden="true"></span>Claude sedang menyusun…</div>${m.content?`<div class="msg a lvb">${md(m.content)}</div>`:''}</div>`;
+  const body=structured(k,m.content)+`<div class="acts"><button class="btn" type="button" data-copy="${k}:${i}">Salin semua</button></div>`;return i===lastA?`<div class="cur">${body}</div>`:`<details class="old"><summary>Jawaban sebelumnya</summary>${body}</details>`}).join('');
+ enhance(log,k);document.getElementById('fol-'+k).hidden=!(c.length&&!c.some(m=>m.live))}
+let busyT={};
+async function ask(k){if(busyT[k])return;const sample=window.claude?.use?await window.claude.use('sample'):null;const log=document.getElementById('log-'+k);
+ if(!sample){log.innerHTML='<div class="res err">Fitur ini butuh halaman dibuka di Claude.</div>';return}
+ busyT[k]=true;document.querySelectorAll(`[data-run="${k}"],[data-send="${k}"]`).forEach(b=>b.disabled=true);
+ const c=TS.chat[k];const msgs=c.map(m=>({role:m.role,content:m.content}));const a={role:'assistant',content:'',live:true};c.push(a);draw(k);let raf=0;
+ try{const r=await sample(msgs,{modelTier:'default',cache:false,tools,onText:({text})=>{a.content=text;if(!raf)raf=requestAnimationFrame(()=>{raf=0;const el=log.querySelector('.lvb');if(el)el.innerHTML=md(a.content);else draw(k)})}});a.content=r.text||a.content;if(r.truncated)a.content+='\n\n_(Jawaban terpotong. Ketik "lanjutkan".)_'}
+ catch(e){a.content=(e?.text?e.text+'\n\n':'')+'_'+(e?.code==='not_granted'?'Izin memakai Claude belum diberikan. Klik lagi lalu setujui.':e?.code==='rate_limited'?'Terlalu banyak permintaan. Tunggu sebentar.':(e?.message||'Gagal mendapat jawaban.'))+'_'}
+ delete a.live;busyT[k]=false;tsave();draw(k);document.querySelectorAll(`[data-run="${k}"],[data-send="${k}"]`).forEach(b=>b.disabled=false)}
+document.querySelectorAll('[data-in]').forEach(t=>{if(TS.in[t.dataset.in]!=null)t.value=TS.in[t.dataset.in];const h=()=>{TS.in[t.dataset.in]=t.value;tsave()};t.addEventListener('input',h);t.addEventListener('change',h)});
+['seo','cs'].forEach(draw);
+document.addEventListener('click',async e=>{
+ const r=e.target.closest('[data-run]');if(r){const k=r.dataset.run;try{TS.chat[k]=[{role:'user',content:firstMsg(k)}];ask(k)}catch(err){document.getElementById('log-'+k).innerHTML=`<div class="res err">${E(err.message)}</div>`}return}
+ const s=e.target.closest('[data-send]');if(s){const k=s.dataset.send;const ta=document.querySelector(`[data-fol="${k}"]`);const q=ta.value.trim();if(!q||!TS.chat[k].length)return;TS.chat[k].push({role:'user',content:q});ta.value='';ask(k);return}
+ const x=e.target.closest('[data-reset]');if(x){const k=x.dataset.reset;if(busyT[k])return;TS.chat[k]=[];tsave();draw(k);return}
+ const st=e.target.closest('[data-stab]');if(st){const ans=st.closest('.ans');ans.querySelectorAll('[data-stab]').forEach(b=>{const on=b===st;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});ans.querySelectorAll('.spanel').forEach(p=>p.hidden=p.id!==st.dataset.stab);return}
+ const cc=e.target.closest('[data-cbc]');if(cc){try{await navigator.clipboard.writeText(cc.closest('.cb').querySelector('code').textContent.trim());cc.textContent='Tersalin';setTimeout(()=>cc.textContent='Salin',1500)}catch(err){cc.textContent='Gagal'}return}
+ const cp=e.target.closest('[data-copy]');if(cp){const [k,i]=cp.dataset.copy.split(':');try{await navigator.clipboard.writeText(TS.chat[k][i].content);cp.textContent='Tersalin'}catch(err){cp.textContent='Gagal menyalin'}}});
+document.addEventListener('keydown',e=>{const t=e.target.closest('[data-fol]');if(t&&e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();document.querySelector(`[data-send="${t.dataset.fol}"]`).click()}});
+})();
+</script>
+<script>
+{const hide=f=>{const t=f.querySelector('.tip');if(t)t.hidden=true;f.querySelectorAll('.guide,.hd').forEach(x=>x.setAttribute('visibility','hidden'))};
+ const move=e=>{const f=e.target.closest&&e.target.closest('.ich');if(!f)return;const svg=f.querySelector('svg');let P;try{P=JSON.parse(f.dataset.p)}catch(err){return}
+  const r=svg.getBoundingClientRect();const W=+f.dataset.w;const vx=(e.clientX-r.left)/r.width*W;let i=0,best=1e9;P.forEach((p,j)=>{const dd=Math.abs(p[2]-vx);if(dd<best){best=dd;i=j}});
+  const p=P[i];const g=f.querySelector('.guide'),hd=f.querySelector('.hd');g.setAttribute('x1',p[2]);g.setAttribute('x2',p[2]);g.setAttribute('visibility','visible');hd.setAttribute('cx',p[2]);hd.setAttribute('cy',p[3]);hd.setAttribute('visibility','visible');
+  const t=f.querySelector('.tip');t.hidden=false;t.textContent='';const s=document.createElement('span');s.textContent=p[0];const b=document.createElement('b');b.textContent=p[1];t.append(s,b);
+  const px=p[2]/W*r.width;t.style.left=Math.min(Math.max(px,50),r.width-50)+'px';t.style.top=Math.max(0,p[3]/(+f.dataset.h)*r.height-52)+'px'};
+ document.addEventListener('pointermove',move);document.addEventListener('pointerdown',move);document.addEventListener('pointerout',e=>{const f=e.target.closest&&e.target.closest('.ich');if(f&&!f.contains(e.relatedTarget))hide(f)})}
+</script>
+<script>
+(function(){const root=document.documentElement;let s=null;try{s=localStorage.getItem('bce-theme')}catch(e){}root.setAttribute('data-theme',s==='dark'?'dark':'light');
+ document.getElementById('themeBtn').addEventListener('click',()=>{const n=root.getAttribute('data-theme')==='light'?'dark':'light';root.setAttribute('data-theme',n);try{localStorage.setItem('bce-theme',n)}catch(e){}})})();
+</script>
+
+</div>
+</body>
+</html>

@@ -1,8 +1,9 @@
 {
-  "name": "nifty-studio",
-  "description": "Skill operasional Nifty Studio: CS bahasa Inggris pemula dan advance (3D dan GFS), balas Mira Headhunter (3D dan GFS), cek posisi gig incognito, riset kompetitor halaman 1, dan RND gig.",
-  "version": "1.0.2",
+  "name": "birru-fiverr-seller-kit",
+  "version": "2.0.0",
+  "description": "Skill operasional seller Fiverr Birru Creative Ecosystem: CS bahasa Inggris pemula dan advance (3D dan GFS), balas Mira Headhunter (3D dan GFS), cek posisi gig incognito, riset kompetitor halaman 1, RND gig, dan halaman Evaluasi akun Fiverr Birru.",
   "author": {
-    "name": "Ika Aprilia"
-  }
+    "name": "Birru Creative Ecosystem"
+  },
+  "keywords": ["fiverr", "customer service", "mira", "seo gig", "riset kompetitor", "evaluasi akun", "diagnosa gig", "bahasa indonesia", "birru"]
 }

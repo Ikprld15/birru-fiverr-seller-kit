@@ -1,18 +1,19 @@
 {
-  "name": "nifty-skills",
+  "name": "birru-fiverr-seller-kit",
   "owner": {
-    "name": "Ika Aprilia"
+    "name": "Birru Creative Ecosystem"
   },
   "metadata": {
-    "description": "Marketplace skill internal Nifty Studio untuk tim Admin Marketing.",
-    "version": "1.0.2"
+    "description": "Plugin Claude untuk seller Fiverr layanan kreatif digital di lingkungan Birru Creative Ecosystem.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
-      "name": "nifty-studio",
+      "name": "birru-fiverr-seller-kit",
       "source": "./plugins/nifty-studio",
-      "description": "Skill operasional Nifty Studio: CS bahasa Inggris pemula dan advance (3D dan GFS), balas Mira Headhunter (3D dan GFS), cek posisi gig incognito, riset kompetitor halaman 1, dan RND gig.",
-      "version": "1.0.2"
+      "description": "Skill operasional seller Fiverr: CS bahasa Inggris pemula dan advance (3D dan GFS), balas Mira Headhunter (3D dan GFS), cek posisi gig incognito, riset kompetitor halaman 1, RND gig, dan halaman Evaluasi akun Fiverr.",
+      "version": "2.0.0",
+      "author": { "name": "Birru Creative Ecosystem" }
     }
   ]
 }

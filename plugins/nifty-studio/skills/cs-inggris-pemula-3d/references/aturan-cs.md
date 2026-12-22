@@ -1,4 +1,4 @@
-# Aturan CS Nifty Studio (berlaku untuk semua skill CS)
+# Aturan CS (berlaku untuk semua skill CS)
 
 ## 1. Aturan wajib Fiverr
 

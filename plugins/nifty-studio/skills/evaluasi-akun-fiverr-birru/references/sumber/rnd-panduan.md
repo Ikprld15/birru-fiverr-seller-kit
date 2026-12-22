@@ -1,6 +1,6 @@
-# Panduan RND Gig — Nifty Studio
+# Panduan RND Gig
 
-Ringkasan modul internal Nifty "Akun Yang Proper: How To Riset", ditambah batas karakter Fiverr. Panduan ini wajib diikuti saat menyusun draft gig.
+Ringkasan modul "Akun Yang Proper: How To Riset", ditambah batas karakter Fiverr. Panduan ini wajib diikuti saat menyusun draft gig.
 
 ## 1. Keyword/tag dan akun benchmark
 
@@ -51,7 +51,7 @@ Ringkasan modul internal Nifty "Akun Yang Proper: How To Riset", ditambah batas 
 3. Sisipkan keyword secara alami, tidak terlihat dipaksakan.
 4. Tulis keyword utama dengan **huruf tebal**. Di data artifact, tandai dengan `**keyword**`.
 5. Batas Fiverr: maksimal 1.200 karakter. 110 karakter pertama paling penting karena tampil sebagai pratinjau.
-6. Contoh struktur nyata ada di gig Twitch Emotes akun Airi Himari (BIG SALE, sapaan "Hwello I am Airi ^^", Here's What I Need from You, paket Basic/Standard/Premium, What You Get, penutup tentang sketsa 1–2 hari).
+6. Contoh struktur yang umum dipakai gig GFS: label promo (contoh BIG SALE), sapaan dengan nama persona, Here's What I Need from You, paket Basic/Standard/Premium, What You Get, penutup tentang sketsa 1–2 hari).
 
 ## 5. Harga dan paket
 

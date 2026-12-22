@@ -1,6 +1,6 @@
 # SOP Admin — Identifikasi Kebutuhan Project 3D
 
-> Sumber: SOP KEBUTUHAN 3D.pdf (Nifty Studio). Bagian 25 "Acuan Harga" sengaja tidak dimasukkan karena angkanya hanya contoh. Harga wajib berasal dari file harga akun.
+> Sumber: SOP Kebutuhan 3D. Bagian 25 "Acuan Harga" sengaja tidak dimasukkan karena angkanya hanya contoh. Harga wajib berasal dari file harga akun.
 
 ## 1. Tujuan
 

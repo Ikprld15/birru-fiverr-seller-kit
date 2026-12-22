@@ -1,10 +1,10 @@
 # Contoh Balasan CS Advance 3D
 
-> Sumber: percakapan acuan Nifty Studio (Desember 2026). Contoh ini menunjukkan pola yang benar: arahan admin diikuti persis, bahasa mengikuti klien, nada ramah dan manusiawi, disertai terjemahan.
+> Sumber: percakapan acuan (Desember 2026). Contoh ini menunjukkan pola yang benar: arahan admin diikuti persis, bahasa mengikuti klien, nada ramah dan manusiawi, disertai terjemahan.
 
 ## Contoh 1 — Sapaan + konfirmasi kemampuan + 1 pertanyaan
 
-**Pesan klien:** Hey Kaya Nifty 👋 Can you help me create a basic model of the attached character? It needs to be ready for Auto-Rig Pro and have separate body parts. I'll add my own textures later, so no texturing is needed.
+**Pesan klien:** Hey there 👋 Can you help me create a basic model of the attached character? It needs to be ready for Auto-Rig Pro and have separate body parts. I'll add my own textures later, so no texturing is needed.
 
 **Arahan:** Berikan balasan dan sambutan. Jelaskan aku bisa. Tanyakan file akhirnya apakah blend sudah cukup?
 

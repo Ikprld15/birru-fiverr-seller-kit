@@ -1,6 +1,6 @@
-# Panduan Membalas Mira Headhunter — GFS & Anime (Airi Himari)
+# Panduan Membalas Mira Headhunter — GFS & Anime
 
-> Disusun dari "Panduan Membalas Mira Headhunter — Kaya Nifty" (4 Desember 2026), dengan pola yang sama dan konteks disesuaikan untuk produk Airi Himari. Bagian bertanda [ADAPTASI] adalah penyesuaian dari versi 3D dan wajib dicek Koordinator.
+> Disusun dari "Panduan Membalas Mira Headhunter" niche 3D (4 Desember 2026), dengan pola yang sama dan konteks disesuaikan untuk produk GFS & Anime. Bagian bertanda [ADAPTASI] adalah penyesuaian dari versi 3D dan wajib dicek Koordinator.
 
 **Intinya:** Mira hanya meneruskan maksimal 3 freelancer ke klien, dan yang dipilih adalah yang cepat membalas, jelas bilang "Yes, I'm in", dan langsung memberi harga + durasi + contoh karya. Pertanyaan boleh, tetapi tidak boleh menjadi syarat sebelum berkomitmen.
 
@@ -131,7 +131,7 @@ Cukup satu balasan.
 6. Minta kontak di luar Fiverr (email, WhatsApp, akun Discord pribadi).
 7. Basa-basi atau emoji berlebihan. Informasi inti wajib ada di 2–3 baris pertama.
 
-## 9. Catatan untuk akun Airi Himari [ADAPTASI]
+## 9. Catatan untuk akun GFS & Anime [ADAPTASI]
 
 1. Siapkan bank link portfolio per kategori: chibi emotes static, animated emotes, anime emotes headshot, anime PFP, chibi character, VTuber model (sebaiknya video/GIF gerakan rig), PNG tuber, overlay, panels, furry.
 2. Siapkan daftar harga internal per produk dan add-on (animated, badge, rigging, background, karakter tambahan).

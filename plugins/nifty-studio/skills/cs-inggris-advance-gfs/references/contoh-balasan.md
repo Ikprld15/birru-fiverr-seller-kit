@@ -1,6 +1,6 @@
 # Contoh Balasan CS Advance GFS
 
-> Sumber: room "Terjemahan dan Balasan 3" (GFS Nifty), 9 Desember 2026.
+> Sumber: contoh percakapan acuan GFS, Desember 2026.
 
 ## Contoh 1 — Feedback sketsa emote
 

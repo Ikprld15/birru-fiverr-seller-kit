@@ -1,6 +1,6 @@
 # Panduan Membalas Mira Headhunter — 3D
 
-> Sumber: "Panduan Membalas Mira Headhunter — Kaya Nifty" (disusun 4 Desember 2026). Berlaku untuk akun 3D Kaya Nifty dan Ika Nifty.
+> Sumber: "Panduan Membalas Mira Headhunter" (disusun 4 Desember 2026). Berlaku untuk akun niche 3D.
 
 **Intinya:** Mira hanya meneruskan maksimal 3 freelancer ke klien, dan yang dipilih adalah yang cepat membalas, jelas bilang "Yes, I'm in", dan langsung memberi harga + durasi + contoh karya. Pertanyaan teknis boleh, tetapi tidak boleh menjadi syarat sebelum berkomitmen.
 

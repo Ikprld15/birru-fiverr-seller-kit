@@ -1,8 +1,8 @@
-# SOP Chat Admin Fiverr — GFS & Anime (Airi Himari)
+# SOP Chat Admin Fiverr — GFS & Anime
 
-> Disusun mengikuti urutan SOP Chat Admin 3D, disesuaikan dengan produk Airi Himari. Wajib dikoreksi Koordinator sebelum dipakai tim.
+> Disusun mengikuti urutan SOP Chat Admin 3D, disesuaikan dengan produk GFS & Anime. Wajib dikoreksi Koordinator sebelum dipakai tim.
 > Contoh memakai produk emotes karena paling sering diminta. Untuk produk lain, ganti pertanyaannya sesuai `sop-kebutuhan-gfs.md`.
-> Angka harga di contoh ditulis `$[HARGA]`. Harga yang dipakai wajib berasal dari `harga-airi-himari.md`.
+> Angka harga di contoh ditulis `$[HARGA]`. Harga yang dipakai wajib berasal dari `harga-akun.md`.
 
 ## 1. Tujuan
 

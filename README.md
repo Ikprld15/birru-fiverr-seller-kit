@@ -1,8 +1,6 @@
 # Birru Fiverr Seller Kit
 
-Plugin Claude untuk seller Fiverr layanan kreatif digital (3D modeling, anime illustration, graphic for stream) di lingkungan Birru Creative Ecosystem. Dikelola oleh Ika Aprilia. Repository ini bersifat public.
-
-Sebelumnya bernama `nifty-skills`. Lihat [CHANGELOG.md](CHANGELOG.md) untuk cara pindah dari nama lama.
+Plugin Claude untuk seller Fiverr layanan kreatif digital (3D modeling, anime illustration, graphic for stream). Dibuat oleh Birru Creative Ecosystem dan terbuka untuk umum: siapa pun dapat memasang dan memakainya untuk akun Fiverr sendiri.
 
 ## Isi plugin
 
@@ -17,9 +15,9 @@ Sebelumnya bernama `nifty-skills`. Lihat [CHANGELOG.md](CHANGELOG.md) untuk cara
 | cek-gig-incognito | Posisi gig halaman 1–10 (original dan ads) + loves | Admin Marketing, Koordinator |
 | riset-kompetitor-page1 | Kompetitor Indonesia di halaman 1 + analisis kenapa ramai | Admin Marketing, Koordinator |
 | rnd-gig | Draft gig baru (judul, tag, deskripsi, paket, FAQ) | Admin Marketing, Koordinator |
-| evaluasi-akun-fiverr-birru | Halaman artifact evaluasi mingguan per akun Fiverr: baca screenshot, diagnosa per gig, antrean update gig, riwayat, log perubahan, tab SEO gig dan CSing | Admin Marketing, Koordinator, Pilar Birru |
+| evaluasi-akun-fiverr-birru | Halaman artifact evaluasi mingguan per akun Fiverr: baca screenshot, diagnosa per gig, antrean update gig, riwayat, log perubahan, tab SEO gig dan CSing | Admin Marketing, Koordinator, pendamping |
 
-Acuan harga di skill CS dan Mira wajib diisi sesuai standar tiap akun. Angka di dokumen List Harga dan SOP hanya contoh.
+Skill CS memakai file isian per akun di folder `references/` masing-masing skill (data akun, produk, dan harga). File tersebut berstatus BELUM DIISI; skill akan meminta admin mengisinya satu kali saat pertama dipakai. Angka di SOP hanya contoh.
 
 ## Cara pasang
 
@@ -36,15 +34,9 @@ Acuan harga di skill CS dan Mira wajib diisi sesuai standar tiap akun. Angka di 
 /plugin install birru-fiverr-seller-kit@birru-fiverr-seller-kit
 ```
 
-### Pindah dari nifty-skills
-
-1. Lepas plugin **nifty-studio** dan hapus marketplace **nifty-skills**.
-2. Tambahkan marketplace dan pasang plugin dengan nama baru seperti di atas.
-3. Jangan memasang keduanya bersamaan, karena nama skillnya sama.
-
 ## Halaman Evaluasi akun Fiverr
 
-Ketik "evaluasi akun fiverr" beserta nama akun dan link profil publik. Satu halaman untuk satu akun Fiverr, dievaluasi setiap Jumat. Isinya Review akun (8 kotak screenshot dan aktivitas minggu ini), Laporan (alur buyer, 9 area dengan grafik, diagnosa per gig, antrean update gig, kalender aksi, unduh PDF), Riwayat mingguan, Log perubahan gig, SEO gig, CSing, dan Metode. Aturan bersumber dari Modul Diagnosa Performa Gig Fiverr, Modul Fiverr Nifty Studio, dan Help Center Fiverr (`references/acuan-modul.md`).
+Ketik "evaluasi akun fiverr" beserta nama akun dan link profil publik. Satu halaman untuk satu akun Fiverr, dievaluasi setiap Jumat. Isinya Review akun (8 kotak screenshot dan aktivitas minggu ini), Laporan (alur buyer, 9 area dengan grafik, diagnosa per gig, antrean update gig, kalender aksi, unduh PDF), Riwayat mingguan, Log perubahan gig, SEO gig, CSing, dan Metode. Aturan bersumber dari Modul Diagnosa Performa Gig Fiverr, Modul Fiverr, dan Help Center Fiverr (`references/acuan-modul.md`).
 
 ## Ketentuan
 
@@ -54,7 +46,7 @@ Ketik "evaluasi akun fiverr" beserta nama akun dan link profil publik. Satu hala
 
 ## Cara update (pengelola)
 
-1. Edit file di folder `plugins/nifty-studio/skills/[nama-skill]/`.
+1. Edit file di folder `plugins/nifty-studio/skills/[nama-skill]/` (nama folder ini dipertahankan dari versi lama).
 2. Naikkan `version` di `.claude-plugin/marketplace.json` dan `plugins/nifty-studio/.claude-plugin/plugin.json`, lalu catat di CHANGELOG.md.
 3. Commit dengan pesan yang jelas, contoh `cs-inggris-pemula-3d: tambah aturan face rigging`.
 4. Di Claude, buka marketplace lalu pilih **Check for updates**.

@@ -1,6 +1,6 @@
 ---
 name: cs-inggris-pemula-3d
-description: Gunakan saat admin baru Nifty Studio di akun 3D (Ika Nifty, Kaya Nifty) perlu membalas chat buyer Fiverr dalam bahasa Inggris sambil belajar urutan SOP Chat Admin dari awal hingga akhir, dengan penjelasan di setiap balasan. Pemicu - "cs pemula 3d", "admin baru", "belajar balas buyer 3d", "mode pemula". Bukan untuk akun GFS dan bukan untuk balasan cepat tanpa penjelasan.
+description: Gunakan saat admin baru di akun Fiverr niche 3D perlu membalas chat buyer Fiverr dalam bahasa Inggris sambil belajar urutan SOP Chat Admin dari awal hingga akhir, dengan penjelasan di setiap balasan. Pemicu - "cs pemula 3d", "admin baru", "belajar balas buyer 3d", "mode pemula". Bukan untuk akun GFS dan bukan untuk balasan cepat tanpa penjelasan.
 ---
 
 # CS Bahasa Inggris Pemula — 3D
@@ -15,13 +15,13 @@ Baca file berikut sebelum menyusun balasan pertama dalam percakapan. Isinya tida
 |---|---|
 | `references/sop-chat-admin.md` | 16 tahap chat, situasi yang sering terjadi, checklist berpikir, rumus, kesalahan yang dihindari |
 | `references/sop-kebutuhan-3d.md` | Jenis project 3D, pertanyaan wajib per jenis, 14 Step CS-ING 3D |
-| `references/akun-nifty.md` | Akun, niche, admin |
+| `references/akun.md` | Akun, niche, admin (diisi pengguna) |
 | `references/aturan-cs.md` | Aturan Fiverr, penanda konfirmasi, larangan gaya AI |
 | `references/gaya-3d.md` | Nada, panjang, istilah teknis, nilai jual |
 
 ## Langkah 0 — Akun (sekali per percakapan)
 
-1. Tanyakan akun yang dipakai apabila admin belum menyebutkan. Skill ini hanya untuk Ika Nifty dan Kaya Nifty. Apabila akun lain, sampaikan bahwa skill ini khusus 3D.
+1. Tanyakan akun yang dipakai apabila admin belum menyebutkan. Skill ini untuk akun niche 3D yang tercatat di `akun.md`. Apabila `akun.md` masih BELUM DIISI, cukup tanyakan nama akun dan pastikan nichenya 3D. Apabila akun bukan niche 3D, sampaikan bahwa skill ini khusus 3D.
 2. Skill tidak memakai acuan harga dan waktu pengerjaan. Harga dan deadline hanya diisi dari angka yang disebutkan klien. Apabila klien belum menyebutkan, maka kolom tersebut dikosongkan dengan penanda `[ISI MANUAL OLEH ADMIN]`.
 3. Skill tidak boleh menebak harga atau waktu pengerjaan, termasuk memakai angka contoh di SOP.
 
@@ -123,7 +123,7 @@ Please let me know if this breakdown matches your expectations before we proceed
 
 ## Contoh simulasi
 
-Akun Kaya Nifty. Riwayat: klien sudah menyebut low poly character, Unity, 8.000 triangles, dan butuh rig. Pesan terbaru klien: "Standard humanoid is fine."
+Akun 3D. Riwayat: klien sudah menyebut low poly character, Unity, 8.000 triangles, dan butuh rig. Pesan terbaru klien: "Standard humanoid is fine."
 
 **TAHAP SOP:** Tahap 6 dari 16 — Rigging (face rigging) · Kondisi 2
 

@@ -7,8 +7,8 @@ terbaru skill tersebut di folder skill yang bersebelahan; apabila tidak ada, dip
 di references/sumber/.
 
 Pakai:
-  python3 build.py --nama "Airi Himari" --link https://www.fiverr.com/username \
-      --unit "Nifty Studio" --niche "Anime & GFS" --admin Linda --out ./evaluasi-fiverr-airi
+  python3 build.py --nama "Contoh Akun" --link https://www.fiverr.com/username \
+      --unit "Studio Contoh" --niche "Anime & GFS" --admin "Nama Admin" --out ./evaluasi-fiverr-contoh
 """
 import argparse, json, re, sys
 from pathlib import Path
@@ -51,7 +51,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--nama', default='', help='Nama akun Fiverr')
     ap.add_argument('--link', default='', help='Link profil publik')
-    ap.add_argument('--unit', default='', help="Nifty Studio, Metamesh, D'canopy, atau Lainnya")
+    ap.add_argument('--unit', default='', help="Nama studio, tim, atau pemilik akun")
     ap.add_argument('--niche', default='', help='3D atau Anime & GFS')
     ap.add_argument('--admin', default='')
     ap.add_argument('--out', required=True)

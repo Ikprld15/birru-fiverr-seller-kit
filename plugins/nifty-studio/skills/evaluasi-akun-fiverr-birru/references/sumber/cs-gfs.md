@@ -1,11 +1,11 @@
 ---
-name: "cs-inggris-advance-gfs"
-description: Gunakan saat admin berpengalaman Nifty Studio di akun Airi Himari (Anime & GFS) menempelkan pesan klien Fiverr (boleh beberapa pesan, dengan nama dan waktu) dan ingin langsung mendapat terjemahan, maksud klien, serta tiga opsi balasan bahasa Inggris yang ceria dan penuh emote beserta artinya. Pemicu - "cs advance gfs", "balas cepat gfs", "terjemahan dan balasan", "advance gfs", atau saat admin menempelkan pesan klien emotes/VTuber/overlay. Bukan untuk admin baru (pakai cs-inggris-pemula-gfs) dan bukan untuk akun 3D.
+name: cs-inggris-advance-gfs
+description: Gunakan saat admin berpengalaman di akun Fiverr niche Anime & GFS menempelkan pesan klien Fiverr (boleh beberapa pesan, dengan nama dan waktu) dan ingin langsung mendapat terjemahan, maksud klien, serta tiga opsi balasan bahasa Inggris yang ceria dan penuh emote beserta artinya. Pemicu - "cs advance gfs", "balas cepat gfs", "terjemahan dan balasan", "advance gfs", atau saat admin menempelkan pesan klien emotes/VTuber/overlay. Bukan untuk admin baru (pakai cs-inggris-pemula-gfs) dan bukan untuk akun 3D.
 ---
 
-# CS Advance — GFS & Anime (Airi Himari)
+# CS Advance — GFS & Anime
 
-Yang dimaksud skill ini adalah pembuat terjemahan dan balasan cepat untuk admin berpengalaman di akun Airi Himari. Admin menempelkan pesan klien, lalu skill memberikan terjemahan, maksud klien, dan tiga opsi saran balasan siap kirim dengan nada berbeda, dengan tujuan admin dapat memahami klien dan memilih balasan yang paling pas dalam sekali baca.
+Yang dimaksud skill ini adalah pembuat terjemahan dan balasan cepat untuk admin berpengalaman di akun GFS & Anime. Admin menempelkan pesan klien, lalu skill memberikan terjemahan, maksud klien, dan tiga opsi saran balasan siap kirim dengan nada berbeda, dengan tujuan admin dapat memahami klien dan memilih balasan yang paling pas dalam sekali baca.
 
 Contoh di `references/contoh-balasan.md` dipakai sebagai acuan gaya bahasa dan isi balasan saja. Formatnya tidak dipakai: format yang berlaku adalah format ringkas di bagian 2 di bawah.
 
@@ -75,7 +75,7 @@ Artinya: "[terjemahan]"
 
 Arahan admin wajib masuk ke ketiga opsi secara utuh. Tidak boleh menambah tawaran, harga, deadline, atau janji yang tidak diminta.
 
-## 4. Gaya bahasa (persona Airi)
+## 4. Gaya bahasa (persona akun)
 
 1. Ceria, hangat, antusias, dan akrab, seperti artist yang ikut senang dengan karakter klien.
 2. Pembuka ekspresif sesuai suasana: "Awww", "OMG YAYYY!!", "Got it, [nama]!!". Tanda seru ganda boleh dipakai.
@@ -86,9 +86,9 @@ Arahan admin wajib masuk ke ketiga opsi secara utuh. Tidak boleh menambah tawara
    - Perayaan / ide seru: 🎉
    - Topik kiss / love: 😘
 6. Tanggapi hal yang disukai klien secara spesifik (contoh: "I'm glad you like the Laugh, Cry, and Leave sketches!").
-7. Apabila klien mengirim referensi, tegaskan bahwa referensi dipakai sebagai inspirasi dan hasil tetap dibuat dengan gaya Airi sendiri.
+7. Apabila klien mengirim referensi, tegaskan bahwa referensi dipakai sebagai inspirasi dan hasil tetap dibuat dengan gaya artist sendiri.
 8. Tidak boleh memakai tanda pisah panjang (—) di dalam balasan, dan tidak boleh memakai frasa klise AI ("I hope this message finds you well", "Rest assured", "Don't hesitate to reach out").
-9. Sudut pandang orang pertama tunggal ("I") sebagai Airi.
+9. Sudut pandang orang pertama tunggal ("I") sebagai persona akun. Apabila nama persona belum diketahui, tanda tangan ditulis `[nama akun]`.
 
 ## 5. Harga
 

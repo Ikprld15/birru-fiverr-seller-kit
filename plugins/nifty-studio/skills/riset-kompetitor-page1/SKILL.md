@@ -1,9 +1,9 @@
 ---
 name: "riset-kompetitor-page1"
-description: Gunakan saat Admin Marketing atau Koordinator Nifty Studio ingin meriset 3–5 kompetitor seller Indonesia dengan antrean order terbanyak di halaman 1 Fiverr untuk keyword tertentu, lengkap dengan orders in queue, loves, review seller, related tags, dan analisis kenapa ramai. Dapat dipakai sendiri (cukup link akun dan keyword) atau sebagai lanjutan cek-gig-incognito. Hasil berupa kartu di tab "Riset Kompetitor" pada artifact laporan akun. Pemicu - "riset kompetitor", "lanjut riset kompetitor", "kompetitor page 1", "cek kompetitor", "siapa yang ramai order", "riset kompetitor keyword ...".
+description: Gunakan saat Admin Marketing atau Koordinator ingin meriset 3–5 kompetitor seller Indonesia dengan antrean order terbanyak di halaman 1 Fiverr untuk keyword tertentu, lengkap dengan orders in queue, loves, review seller, related tags, dan analisis kenapa ramai. Dapat dipakai sendiri (cukup link akun dan keyword) atau sebagai lanjutan cek-gig-incognito. Hasil berupa kartu di tab "Riset Kompetitor" pada artifact laporan akun. Pemicu - "riset kompetitor", "lanjut riset kompetitor", "kompetitor page 1", "cek kompetitor", "siapa yang ramai order", "riset kompetitor keyword ...".
 ---
 
-# Riset Kompetitor Halaman 1 — Nifty Studio
+# Riset Kompetitor Halaman 1
 
 Yang dimaksud riset kompetitor halaman 1 adalah lanjutan dari cek-gig-incognito. Skill ini membaca halaman 1 hasil pencarian dengan filter seller Indonesia, memilih kandidat kompetitor yang paling aktif, lalu menampilkan **3–5 kompetitor dengan antrean order terbanyak** per keyword, dengan tujuan mengetahui siapa yang paling ramai order dan alasannya, tanpa membuka semua gig di halaman 1.
 

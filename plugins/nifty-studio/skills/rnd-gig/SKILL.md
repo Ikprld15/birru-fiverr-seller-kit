@@ -1,13 +1,13 @@
 ---
 name: "rnd-gig"
-description: Gunakan saat Admin Marketing atau Koordinator Nifty Studio ingin melakukan RND (riset dan perbaikan) satu gig Fiverr berdasarkan akun benchmark yang setara level, lalu mendapat draft gig lengkap siap tempel - judul, 5 tag, deskripsi 8 bagian, 3 paket dan harga, serta 10 FAQ. Dapat dipakai sendiri (cukup link gig) atau setelah cek-gig-incognito dan riset-kompetitor-page1. Hasil berupa tab "RND Gig" pada artifact laporan akun. Pemicu - "rnd gig", "rnd", "riset dan perbaiki gig", "optimasi gig", "buat ulang judul dan deskripsi gig".
+description: Gunakan saat Admin Marketing atau Koordinator ingin melakukan RND (riset dan perbaikan) satu gig Fiverr berdasarkan akun benchmark yang setara level, lalu mendapat draft gig lengkap siap tempel - judul, 5 tag, deskripsi 8 bagian, 3 paket dan harga, serta 10 FAQ. Dapat dipakai sendiri (cukup link gig) atau setelah cek-gig-incognito dan riset-kompetitor-page1. Hasil berupa tab "RND Gig" pada artifact laporan akun. Pemicu - "rnd gig", "rnd", "riset dan perbaiki gig", "optimasi gig", "buat ulang judul dan deskripsi gig".
 ---
 
-# RND Gig — Nifty Studio
+# RND Gig
 
 Yang dimaksud RND gig adalah riset akun benchmark yang setara level dengan akun kita, lalu menyusun ulang judul, tag, deskripsi, paket, dan FAQ satu gig berdasarkan hasil riset tersebut, dengan tujuan gig lebih mudah ditemukan algoritma Fiverr dan lebih meyakinkan pembeli.
 
-Aturan isi gig ada di `references/panduan-rnd.md` (ringkasan modul Nifty "How To Riset"). Format data ada di `references/format-hasil.md`. Template ada di `assets/template-laporan.html`. Baca ketiganya sebelum menyusun hasil.
+Aturan isi gig ada di `references/panduan-rnd.md` (ringkasan modul "How To Riset"). Format data ada di `references/format-hasil.md`. Template ada di `assets/template-laporan.html`. Baca ketiganya sebelum menyusun hasil.
 
 ## 1. Input
 
@@ -137,7 +137,7 @@ const tags = h ? [...h.parentElement.querySelectorAll('a,li')].map(e => e.innerT
 ### Langkah 6 — Susun draft gig
 Ikuti `references/panduan-rnd.md`:
 1. **Judul**: keyword utama di depan, kata pemanis di awal dan akhir, maksimal 80 karakter termasuk "I will".
-2. **Deskripsi**: 8 bagian berurutan dalam bahasa Inggris, maksimal 1.200 karakter, keyword utama 3–6 kali dan ditebalkan. Gaya bahasa mengikuti persona akun di deskripsi saat ini (contoh Airi Himari: ramah, "Hwello", emotikon "^^").
+2. **Deskripsi**: 8 bagian berurutan dalam bahasa Inggris, maksimal 1.200 karakter, keyword utama 3–6 kali dan ditebalkan. Gaya bahasa mengikuti persona akun di deskripsi saat ini (contoh akun GFS: ramah, sapaan khas, emotikon "^^").
 3. **Paket**: nama dan isi paket memuat keyword utama secara alami, isi maksimal 100 karakter. Harga mengacu median benchmark, lalu dibandingkan dengan harga saat ini. Apabila usulan berbeda dari harga saat ini, jelaskan alasannya di `acuanHarga`.
 4. **FAQ**: 10 buah, 3–4 khusus gig dan sisanya dari template umum. Jawaban mengikuti kebijakan akun (revisi, file, komersial) sesuai deskripsi saat ini.
 5. **Catatan**: tulis hal yang wajib dicek admin, contoh promo, kapasitas illustrator, atau angka yang belum pasti.
@@ -165,5 +165,5 @@ Apabila muncul verifikasi manusia (CAPTCHA, "press and hold", "It needs a human 
 5. Skill hanya membaca halaman publik. Tidak boleh login, mengklik iklan, atau menghubungi seller.
 6. Maksimal 8 halaman gig benchmark dibuka per RND, ditambah halaman pencarian dan halaman gig kita.
 7. **Benchmark wajib sesuai produk.** Hasil pencarian dapat memuat gig yang tidak sesuai produk karena kata keyword ikut cocok (contoh: keyword "funko pop" memunculkan music producer dan WPAP pop art). Sebelum memilih benchmark, saring gig dengan judul atau slug yang memuat produk target. Gig produk sejenis dengan media berbeda (contoh: gambar 2D untuk gig 3D) dapat dipakai sebagai acuan judul dan tag saja, tidak untuk harga, dan wajib ditandai di `catatan` benchmark.
-8. **Akun Nifty Studio dan akun ekosistem Birru diperlakukan sama seperti akun lain.** Akun tersebut dapat dipakai sebagai benchmark selama memenuhi aturan dan parameter RND (level, lokasi, kesesuaian produk, batas review). Persaingan antar akun dalam ekosistem Nifty Studio atau Birru tidak dianalisis, tidak ditulis di `catatan`, dan tidak menjadi pertimbangan dalam rekomendasi. Akun yang sedang di-RND sendiri tetap tidak dipakai sebagai benchmark.
+8. **Akun milik sendiri atau satu grup dengan akun yang di-RND diperlakukan sama seperti akun lain.** Akun tersebut dapat dipakai sebagai benchmark selama memenuhi aturan dan parameter RND (level, lokasi, kesesuaian produk, batas review). Persaingan antar akun dalam satu grup tidak dianalisis, tidak ditulis di `catatan`, dan tidak menjadi pertimbangan dalam rekomendasi. Akun yang sedang di-RND sendiri tetap tidak dipakai sebagai benchmark.
 9. Judul benchmark yang tidak terbaca utuh ditulis dari slug link gig, dan hal tersebut dicatat di `metode`.

@@ -2,8 +2,8 @@
 
 Dokumen ini adalah sumber aturan untuk halaman Evaluasi akun Fiverr Birru dan untuk Claude saat menjelaskan hasil evaluasi di chat. Isinya dirangkum dari tiga sumber:
 
-- **[MD]** Modul "Diagnosa Performa Gig Fiverr" (Kompetensi Inti Admin Marketing Fiverr), Nifty Studio.
-- **[MF]** Modul "Modul Fiverr" Nifty Studio (Canva): Akun Yang Proper, CS-Ing, Membangun Kesadaran Administratif, Membaca Statistik, New Algorithm, Job Description & KPI.
+- **[MD]** Modul "Diagnosa Performa Gig Fiverr" (Kompetensi Inti Admin Marketing Fiverr).
+- **[MF]** Modul "Modul Fiverr" (Canva): Akun Yang Proper, CS-Ing, Membangun Kesadaran Administratif, Membaca Statistik, New Algorithm, Job Description & KPI.
 - **[FV]** Help Center Fiverr "Achieving levels" (diakses Desember 2026).
 
 Setiap aturan diberi kode sumber. Angka tanpa kode sumber adalah **patokan sementara** buatan Claude dan wajib dikonfirmasi Koordinator sebelum dipakai sebagai standar.
@@ -121,7 +121,7 @@ Hindari: mengganti semua tag sekaligus, menghapus tag yang masih mendatangkan tr
 | 7 | Riset dan upload gig baru | Terdapat 10 gig aktif |
 | 8 | Pinterest | 12 portfolio siap upload dan terposting per minggu |
 
-Contoh target 3 bulan (Airi Himari, Januari–Maret): earning minimal $500 ($125/minggu) dan naik Level 1; $750 ($190/minggu) dan minimal 10 gig proper; $1.000 ($250/minggu) dan konsisten minimal 10 order per minggu. Setiap akun menetapkan targetnya sendiri. [MF]
+Contoh target 3 bulan dari modul (satu akun GFS, Januari–Maret): earning minimal $500 ($125/minggu) dan naik Level 1; $750 ($190/minggu) dan minimal 10 gig proper; $1.000 ($250/minggu) dan konsisten minimal 10 order per minggu. Setiap akun menetapkan targetnya sendiri. [MF]
 
 ## 9. Maintenance akun harian [MF]
 

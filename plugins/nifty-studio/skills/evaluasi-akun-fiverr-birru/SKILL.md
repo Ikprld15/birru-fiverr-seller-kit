@@ -1,11 +1,11 @@
 ---
 name: evaluasi-akun-fiverr-birru
-description: Gunakan saat admin, koordinator, atau Pilar di ekosistem Birru Creative (Nifty Studio, Metamesh, D'canopy) ingin membuat, memperbarui, atau memakai halaman Evaluasi akun Fiverr (artifact) untuk evaluasi mingguan, diagnosa gig, rekap bulanan, atau menindaklanjuti temuan dengan skill cek gig incognito, riset kompetitor, dan RND gig. Pemicu - "evaluasi akun fiverr", "buat halaman evaluasi fiverr", "update halaman evaluasi fiverr", "rekap bulanan fiverr".
+description: Gunakan saat admin, koordinator, atau pendamping akun Fiverr ingin membuat, memperbarui, atau memakai halaman Evaluasi akun Fiverr (artifact) untuk evaluasi mingguan, diagnosa gig, rekap bulanan, atau menindaklanjuti temuan dengan skill cek gig incognito, riset kompetitor, dan RND gig. Pemicu - "evaluasi akun fiverr", "buat halaman evaluasi fiverr", "update halaman evaluasi fiverr", "rekap bulanan fiverr".
 ---
 
 # Evaluasi Akun Fiverr Birru
 
-Yang dimaksud skill ini adalah pembuat dan pendamping halaman **Evaluasi akun Fiverr Birru**, yaitu artifact Claude untuk satu akun Fiverr, dengan tujuan evaluasi mingguan setiap Jumat berjalan dengan cara yang sama di semua akun ekosistem Birru dan setiap rekomendasi punya dasar yang jelas.
+Yang dimaksud skill ini adalah pembuat dan pendamping halaman **Evaluasi akun Fiverr Birru**, yaitu artifact Claude untuk satu akun Fiverr, dengan tujuan evaluasi mingguan setiap Jumat berjalan dengan cara yang sama di semua akun dan setiap rekomendasi punya dasar yang jelas.
 
 Halaman ini menggantikan spreadsheet Laporan Mingguan Fiverr. Isinya:
 
@@ -17,12 +17,12 @@ Halaman ini menggantikan spreadsheet Laporan Mingguan Fiverr. Isinya:
 6. **CSing:** balasan buyer (cs-inggris-advance-3d / -gfs) dan Mira (cs-mira-headhunter-3d / -gfs).
 7. **Metode:** cara berpikir diagnosa dan sumber aturan.
 
-Sumber aturan ada di `references/acuan-modul.md` (Modul Diagnosa Performa Gig, Modul Fiverr Nifty, Help Center Fiverr). Baca file ini sebelum menjelaskan hasil evaluasi atau menjawab pertanyaan "kenapa statusnya begini".
+Sumber aturan ada di `references/acuan-modul.md` (Modul Diagnosa Performa Gig, Modul Fiverr, Help Center Fiverr). Baca file ini sebelum menjelaskan hasil evaluasi atau menjawab pertanyaan "kenapa statusnya begini".
 
 ## 1. Aturan umum
 
 1. **Satu halaman untuk satu akun Fiverr.** Data antarakun dan antarunit tidak boleh dicampur. Apabila pengguna memegang beberapa akun, buat halaman terpisah per akun.
-2. **Konteks peran wajib jelas.** Akun Nifty Studio adalah konteks Ikaa (Koordinator). Akun Metamesh dan D'canopy adalah konteks Aprilia (Pilar). Apabila unit akun tidak jelas, tanyakan.
+2. **Pemilik akun wajib jelas.** Apabila pengguna mengelola akun dari beberapa studio, tim, atau klien, tanyakan unit pemilik akun sebelum membuat halaman, dan jangan mencampur data antarunit.
 3. Bedakan fakta (angka dari screenshot), aturan modul (berkode [MD], [MF], [FV]), dan patokan sementara (tanpa kode). Patokan sementara wajib disebut sebagai patokan sementara.
 4. Claude tidak boleh mengubah gig, iklan, atau harga di Fiverr. Semua hasil adalah rekomendasi dan draft.
 5. Nama dan username buyer tidak boleh disimpan di halaman maupun di riwayat.
@@ -31,12 +31,12 @@ Sumber aturan ada di `references/acuan-modul.md` (Modul Diagnosa Performa Gig, M
 ## 2. Membuat halaman baru
 
 ### Langkah 1 — Data akun
-Kumpulkan: nama akun, link profil publik (`https://www.fiverr.com/username`), unit (diisi bebas, contoh Nifty Studio, Metamesh, D'canopy), niche (3D atau Anime & GFS), dan admin pemegang akun. Ambil dari pesan pengguna atau memory; tanyakan hanya yang belum ada. Nama akun dan link wajib. Target earning per minggu diisi pengguna di halaman.
+Kumpulkan: nama akun, link profil publik (`https://www.fiverr.com/username`), unit (diisi bebas, contoh nama studio atau tim), niche (3D atau Anime & GFS), dan admin pemegang akun. Ambil dari pesan pengguna atau memory; tanyakan hanya yang belum ada. Nama akun dan link wajib. Target earning per minggu diisi pengguna di halaman.
 
 ### Langkah 2 — Rakit halaman
 ```bash
-python3 <folder skill ini>/scripts/build.py --nama "Airi Himari" --link https://www.fiverr.com/username \
-  --unit "Nifty Studio" --niche "Anime & GFS" --admin "Linda" --out <folder kerja>/evaluasi-fiverr-<slug>
+python3 <folder skill ini>/scripts/build.py --nama "Contoh Akun" --link https://www.fiverr.com/username \
+  --unit "Studio Contoh" --niche "Anime & GFS" --admin "Nama Admin" --out <folder kerja>/evaluasi-fiverr-<slug>
 ```
 Script mengambil versi terbaru skill rnd-gig, cs-inggris-advance-3d, cs-inggris-advance-gfs, cs-mira-headhunter-3d, dan cs-mira-headhunter-gfs dari folder skill pengguna. Apabila skill tersebut tidak terpasang (misalnya di akun unit lain), dipakai salinan di `references/sumber/`. Laporkan ke pengguna bila ada yang memakai salinan.
 
@@ -44,7 +44,7 @@ Jangan mengubah `index.html` hasil build dengan tangan. Perubahan tampilan atau 
 
 ### Langkah 3 — Terbitkan
 1. Baca `guide` topik pages dari alat Artifact sebelum publish pertama di sesi.
-2. Terbitkan `index.html` dengan `publish_files`, judul sesuai output script (contoh "Evaluasi Fiverr Birru - Airi Himari"), ikon `chart`, dan `capabilities: {"db": {}, "downloads": {}}`.
+2. Terbitkan `index.html` dengan `publish_files`, judul sesuai output script (contoh "Evaluasi Fiverr Birru - Contoh Akun"), ikon `chart`, dan `capabilities: {"db": {}, "downloads": {}}`.
 3. Setelah terbit, panggil `read_declaration` lalu `declare_capabilities` dengan `{"db": {}, "downloads": {}, "sample": {"images": true}}`. Tanpa `sample`, pembacaan screenshot, SEO gig, dan CSing tidak berjalan. Tanpa `db`, riwayat dan log hanya tersimpan di satu browser.
 4. Apabila alat Artifact tidak tersedia, kirim `index.html` sebagai file dan jelaskan bahwa fitur Claude dan penyimpanan hanya berjalan bila dibuka sebagai artifact.
 
@@ -87,4 +87,4 @@ Ringkasan; detail dan sumber di `references/acuan-modul.md`.
 
 1. Patokan angka ada di blok `PATOKAN` di `assets/template.html`. Apabila Koordinator menetapkan angka resmi, ubah di sana dan di bagian 12 `references/acuan-modul.md`, lalu terbitkan ulang halaman setiap akun.
 2. Apabila skill rnd-gig, CS advance, atau Mira diperbarui, jalankan ulang build dan terbitkan ulang supaya tab SEO gig dan CSing ikut memakai versi terbaru. Perbarui juga salinan di `references/sumber/`.
-3. Satu halaman Modul Fiverr Nifty (Canva halaman 5) belum terbaca saat skill disusun.
+3. Satu halaman Modul Fiverr (Canva halaman 5) belum terbaca saat skill disusun.

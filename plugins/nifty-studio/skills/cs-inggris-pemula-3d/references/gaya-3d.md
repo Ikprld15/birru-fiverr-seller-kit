@@ -1,4 +1,4 @@
-# Panduan Gaya CS — Niche 3D (Ika Nifty, Kaya Nifty)
+# Panduan Gaya CS — Niche 3D
 
 > Bagian bertanda [DEFAULT – SESUAIKAN] adalah ketentuan awal. Koordinator dapat mengubahnya kapan saja di file ini.
 > Apabila ada perbedaan dengan contoh di `sop-chat-admin.md`, maka contoh SOP yang berlaku.

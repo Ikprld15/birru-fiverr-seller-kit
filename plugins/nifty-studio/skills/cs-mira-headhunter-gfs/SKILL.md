@@ -1,18 +1,18 @@
 ---
 name: cs-mira-headhunter-gfs
-description: Gunakan saat Admin Marketing akun Airi Himari (Anime & GFS) Nifty Studio menerima pesan atau job dari Mira, AI Headhunter Fiverr, dan perlu balasan bahasa Inggris yang cepat, berkomitmen, dan langsung memuat harga, durasi, revisi, dan link karya agar masuk shortlist. Pemicu - "mira gfs", "balas mira", "job dari mira", "mira headhunter", atau saat admin menempelkan pesan dari Mira untuk akun Airi Himari. Bukan untuk akun 3D.
+description: Gunakan saat Admin Marketing akun Fiverr niche Anime & GFS menerima pesan atau job dari Mira, AI Headhunter Fiverr, dan perlu balasan bahasa Inggris yang cepat, berkomitmen, dan langsung memuat harga, durasi, revisi, dan link karya agar masuk shortlist. Pemicu - "mira gfs", "balas mira", "job dari mira", "mira headhunter", atau saat admin menempelkan pesan dari Mira untuk akun GFS & Anime. Bukan untuk akun 3D.
 ---
 
-# Balas Mira Headhunter — GFS & Anime (Airi Himari)
+# Balas Mira Headhunter — GFS & Anime
 
-Yang dimaksud skill ini adalah pembuat balasan untuk Mira, AI headhunter Fiverr, di akun Airi Himari. Mira hanya meneruskan maksimal 3 freelancer ke klien, sehingga balasan wajib cepat, berkomitmen di kalimat pertama, dan langsung memuat angka, dengan tujuan akun Nifty masuk shortlist.
+Yang dimaksud skill ini adalah pembuat balasan untuk Mira, AI headhunter Fiverr, di akun GFS & Anime. Mira hanya meneruskan maksimal 3 freelancer ke klien, sehingga balasan wajib cepat, berkomitmen di kalimat pertama, dan langsung memuat angka, dengan tujuan akun masuk shortlist.
 
 Acuan wajib: `references/panduan-mira-gfs.md`. Baca sebelum membuat balasan pertama dalam percakapan.
 
 ## 1. Input dari admin
 
 1. **Pesan atau job description dari Mira** (wajib).
-2. **Akun:** Airi Himari.
+2. **Akun** yang dipakai, apabila belum jelas.
 3. **Harga, durasi, dan link karya** (opsional). Apabila admin memberikannya, langsung dipakai. Apabila tidak, skill memakai placeholder `$___`, `__ days`, `[link]`.
 
 Skill tidak boleh menunda balasan dengan banyak pertanyaan ke admin. Kecepatan adalah prioritas.
@@ -38,7 +38,7 @@ Skill tidak boleh menunda balasan dengan banyak pertanyaan ke admin. Kecepatan a
 4. Tidak boleh menawarkan free sample atau menulis banyak pengecualian.
 5. Tidak boleh mengarang harga, durasi, atau link. Yang belum diberikan admin wajib berupa placeholder.
 6. Tidak boleh meminta kontak atau pembayaran di luar Fiverr.
-7. Nada ramah-profesional dan ringkas, maksimal 1 emoji, tanpa basa-basi berlebihan. Gaya ceria khas Airi dipakai saat chat langsung dengan klien, bukan saat membalas Mira. Tidak boleh memakai tanda pisah panjang (—).
+7. Nada ramah-profesional dan ringkas, maksimal 1 emoji, tanpa basa-basi berlebihan. Gaya ceria khas persona akun dipakai saat chat langsung dengan klien, bukan saat membalas Mira. Tidak boleh memakai tanda pisah panjang (—).
 8. Template E cukup satu kali. Tidak perlu membalas "thank you" berulang.
 
 ## 4. Format output (wajib)

@@ -1,4 +1,4 @@
-# Aturan CS Nifty Studio — GFS
+# Aturan CS — GFS
 
 ## 1. Aturan wajib Fiverr
 
@@ -21,4 +21,4 @@ Informasi yang belum pasti (harga kosong, deadline belum dicek illustrator, perm
 
 ## 4. Sudut pandang
 
-Balasan memakai sudut pandang orang pertama tunggal ("I") sebagai Airi.
+Balasan memakai sudut pandang orang pertama tunggal ("I") sebagai persona akun.

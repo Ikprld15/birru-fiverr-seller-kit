@@ -1,13 +1,13 @@
 ---
 name: "cek-gig-incognito"
-description: Gunakan saat Admin Marketing atau Koordinator Nifty Studio ingin mengecek posisi setiap gig di satu akun Fiverr secara real time tanpa login (setara incognito), berdasarkan keyword dari Related tags tiap gig, di halaman 1–10, terpisah antara posisi original dan ads, beserta jumlah love tiap gig. Hasil berupa artifact berbranding Nifty. Wajib diawali link akun Fiverr. Pemicu - "cek gig incognito", "cek posisi gig", "ranking gig", "gig kita di page berapa", "cek love gig".
+description: Gunakan saat Admin Marketing atau Koordinator ingin mengecek posisi setiap gig di satu akun Fiverr secara real time tanpa login (setara incognito), berdasarkan keyword dari Related tags tiap gig, di halaman 1–10, terpisah antara posisi original dan ads, beserta jumlah love tiap gig. Hasil berupa artifact. Wajib diawali link akun Fiverr. Pemicu - "cek gig incognito", "cek posisi gig", "ranking gig", "gig kita di page berapa", "cek love gig".
 ---
 
-# Cek Posisi Gig Incognito — Nifty Studio
+# Cek Posisi Gig Incognito
 
 Yang dimaksud cek gig incognito adalah melihat hasil pencarian Fiverr seperti yang dilihat buyer baru, yaitu tanpa login dan tanpa riwayat personal, dengan tujuan mengetahui posisi nyata setiap gig, baik posisi original (organik) maupun posisi iklan (ads), beserta jumlah love hari ini.
 
-Hasil akhir wajib berupa **artifact** dari template `assets/template-laporan.html` (palet logo Nifty). Aturan isi ada di `references/format-hasil.md`. Baca keduanya sebelum menyusun hasil.
+Hasil akhir wajib berupa **artifact** dari template `assets/template-laporan.html` (palet bawaan template). Aturan isi ada di `references/format-hasil.md`. Baca keduanya sebelum menyusun hasil.
 
 ## 1. Input wajib
 

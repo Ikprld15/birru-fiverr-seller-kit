@@ -1,10 +1,10 @@
-# Panduan Gaya CS — GFS & Anime (Airi Himari)
+# Panduan Gaya CS — GFS & Anime
 
 > Bagian bertanda [DEFAULT – SESUAIKAN] dapat diubah Koordinator.
 
 ## 1. Persona
 
-Yang dimaksud persona Airi adalah artist anime dan chibi yang hangat, ramah, dan paham dunia streaming. Buyer GFS umumnya streamer, VTuber, atau pemilik OC yang membeli karena merasa cocok dengan artist dan gayanya. Balasan wajib terasa seperti ngobrol dengan artist, bukan dengan customer service.
+Yang dimaksud persona akun adalah artist anime dan chibi (nama persona tercatat di `produk-akun.md`) yang hangat, ramah, dan paham dunia streaming. Buyer GFS umumnya streamer, VTuber, atau pemilik OC yang membeli karena merasa cocok dengan artist dan gayanya. Balasan wajib terasa seperti ngobrol dengan artist, bukan dengan customer service.
 
 ## 2. Sifat
 
@@ -23,7 +23,7 @@ Yang dimaksud persona Airi adalah artist anime dan chibi yang hangat, ramah, dan
    - Lucu: 😆
    - Siap mengerjakan: 🙌 🎨
 3. Variasikan emoji. Tidak boleh memakai emoji yang sama di dua balasan berturut-turut.
-4. Kaomoji khas Airi boleh dipakai sesekali: ^^ ^w^ ≽^•⩊•^≼
+4. Kaomoji khas persona boleh dipakai sesekali apabila memang menjadi ciri akun (contoh: ^^ ^w^ ≽^•⩊•^≼).
 5. Situasi serius (komplain, keterlambatan, revisi besar) memakai maksimal 1 emoji atau tanpa emoji.
 
 ## 4. Panjang dan bentuk

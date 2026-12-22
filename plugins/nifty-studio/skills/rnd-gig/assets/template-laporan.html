@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cek Posisi Gig Airi Himari</title>
+<title>Cek Posisi Gig</title>
 <meta name="claude:search" content="Laporan cek posisi gig Fiverr tanpa login untuk satu akun: peta halaman 1 sampai 10 berisi nama keyword per gig, tabel posisi original dan iklan untuk setiap keyword, jumlah love, dan keyword yang memunculkan gig lain dari akun yang sama. Tampilan gelap ungu dengan aksen pink dan biru muda, seperti papan peringkat pencarian.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -11,7 +11,7 @@
 /* VOICE: laporan kerja tim marketing, lugas, angka dulu baru penjelasan.
    IDEA: papan peringkat pencarian Fiverr, halaman 1 sampai 10 dibaca dari kiri.
    PICTURE: peta halaman, satu baris per gig, kotak berisi nama keyword di halaman tempat gig muncul, kolom gig tetap di kiri.
-   COLOUR and TYPE: palet Nifty, ungu gelap #0B0420, ungu #20065E, pink #FF7AE0, biru muda #7DD3FC; Bebas Neue + Montserrat.
+   COLOUR and TYPE: palet laporan, ungu gelap #0B0420, ungu #20065E, pink #FF7AE0, biru muda #7DD3FC; Bebas Neue + Montserrat.
    LAYOUT: judul dan temuan, peta halaman, tabel per gig dua kolom, tabel lintas gig, catatan metode. */
 :root{color-scheme:dark;--bg:#0B0420;--deep:#20065E;--violet:#5B2CFF;--pink:#FF7AE0;--sky:#7DD3FC;--ink:#F4F0FF;--soft:#E9DFFF;--mute:rgba(233,223,255,.62);--line:rgba(233,223,255,.18)}
 *{box-sizing:border-box;min-width:0}
@@ -38,7 +38,7 @@ h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:
 .finds p{margin:0;font-size:15px;color:var(--soft)}
 </style>
 <header class="top"><div class="band">
-  <div class="brand">Nifty Studio</div>
+  <div class="brand">Laporan Fiverr</div>
   <h1 id="title"></h1>
   <div class="meta" id="meta"></div>
   <div class="finds" id="finds"></div>
@@ -222,8 +222,8 @@ td.pg.p1{color:var(--pink)}td.ad{color:var(--sky)}td.none{color:var(--mute);font
 <script>
 {
 /* ===== DATA LAPORAN: satu-satunya bagian yang diganti setiap cek ===== */
-const DATA = {
-  akun: {nama: "Airi Himari", link: "https://www.fiverr.com/airihimari"},
+const DATA = { // CONTOH DATA REKAAN, diganti setiap cek
+  akun: {nama: "Contoh Akun", link: "https://www.fiverr.com/contohakun"},
   waktu: "9 Desember 2026, 16.20–16.47 WIB",
   status: "Tidak login (setara incognito)",
   pembanding: null,
@@ -233,27 +233,27 @@ const DATA = {
     {judul: "Analisis", isi: "Ada gig yang saling makan keyword. Twitch panels, Stream package, dan Twitch banner memunculkan gig Twitch Overlay. Chibi Emotes dan Twitch Emotes memakai 5 tag yang persis sama."}
   ],
   gigs: [
-    {nama:"Anime PFP", loves:117, link:"https://www.fiverr.com/airihimari/draw-cute-chibi-character-chibi-anime-art-for-profile-and-vtuber-bb8a",
+    {nama:"Anime PFP", loves:70, link:"https://www.fiverr.com/contohakun/draw-cute-chibi-character-chibi-anime-art-for-profile-and-vtuber-bb8a",
      kw:[["Anime pfp",1,[]],["Anime art",7,[]],["Anime illustration",null,[]],["Original character",null,[]],["Pfp",null,[]]]},
-    {nama:"VTuber Model", loves:21, link:"https://www.fiverr.com/airihimari/do-a-professional-vtuber-model-with-live2d-vtuber-rigging-in-anime-art-style",
+    {nama:"VTuber Model", loves:12, link:"https://www.fiverr.com/contohakun/do-a-professional-vtuber-model-with-live2d-vtuber-rigging-in-anime-art-style",
      kw:[["Vtuber model",null,[]],["Vtuber",null,[]],["Chibi vtuber",null,[]],["Vtuber rigging",null,[]],["Live2d model",null,[]]],
      catatan:"Tidak ditemukan sampai halaman 10 untuk kelima keyword."},
-    {nama:"Chibi Emotes", loves:719, link:"https://www.fiverr.com/airihimari/do-chibi-emotes-animated-emotes-badges-for-vtuber-character-twitch-discord",
+    {nama:"Chibi Emotes", loves:431, link:"https://www.fiverr.com/contohakun/do-chibi-emotes-animated-emotes-badges-for-vtuber-character-twitch-discord",
      kw:[["Twitch emotes",1,[]],["Vtuber emotes",1,[]],["Chibi emotes",1,[]],["Animated emotes",1,[]],["Emotes",null,[]]]},
-    {nama:"Chibi Character", loves:72, link:"https://www.fiverr.com/airihimari/draw-cute-anime-chibi-character-art-for-pfp-vtuber-stream-and-sticker",
+    {nama:"Chibi Character", loves:43, link:"https://www.fiverr.com/contohakun/draw-cute-anime-chibi-character-art-for-pfp-vtuber-stream-and-sticker",
      kw:[["Chibi illustration",3,[]],["Chibi art",5,[]],["Anime chibi",5,[]],["Chibi character",null,[]],["Cute chibi",null,[]]]},
-    {nama:"Twitch Emotes", loves:31, link:"https://www.fiverr.com/airihimari/do-custom-twitch-emotes-chibi-emotes-animated-emotes-vtuber-emotes-for-stream",
+    {nama:"Twitch Emotes", loves:18, link:"https://www.fiverr.com/contohakun/do-custom-twitch-emotes-chibi-emotes-animated-emotes-vtuber-emotes-for-stream",
      kw:[["Twitch emotes",null,[]],["Vtuber emotes",1,[]],["Chibi emotes",1,[]],["Animated emotes",1,[]],["Emotes",2,[]]],
      catatan:"Memakai 5 tag yang sama dengan Chibi Emotes."},
-    {nama:"Twitch Overlay", loves:3, link:"https://www.fiverr.com/airihimari/draw-twitch-banner-twitch-overlays-animated-overlays-anime-banner-for-you",
+    {nama:"Twitch Overlay", loves:1, link:"https://www.fiverr.com/contohakun/draw-twitch-banner-twitch-overlays-animated-overlays-anime-banner-for-you",
      kw:[["Animated overlay",3,[5,8,9]],["Twitch overlay",2,[5]],["Vtuber overlay",2,[]],["Stream overlay",2,[]],["Overlay",null,[2,10]]]},
-    {nama:"Twitch Panels", loves:2, link:"https://www.fiverr.com/airihimari/make-custom-twitch-panel-twitch-emotes-for-stream",
+    {nama:"Twitch Panels", loves:1, link:"https://www.fiverr.com/contohakun/make-custom-twitch-panel-twitch-emotes-for-stream",
      kw:[["Twitch overlay",null,[]],["Twitch banner",null,[]],["Panels",6,[]],["Twitch panels",null,[]],["Stream package",null,[]]]},
-    {nama:"Furry Character", loves:5, link:"https://www.fiverr.com/airihimari/draw-furry-art-anthro-fursona-character-for-pfp-and-character-sheets",
+    {nama:"Furry Character", loves:3, link:"https://www.fiverr.com/contohakun/draw-furry-art-anthro-fursona-character-for-pfp-and-character-sheets",
      kw:[["Furry illustration",1,[2,10]],["Furry art",null,[]],["Furry character",1,[5]],["Furry",null,[]],["Fursona",1,[1,2,3,4,5,6,7,8,9,10]]]},
-    {nama:"Anime Emotes", loves:4, link:"https://www.fiverr.com/airihimari/draw-custom-burnt-peanut-style-twitch-emotes-and-animated-emotes-for-you",
+    {nama:"Anime Emotes", loves:2, link:"https://www.fiverr.com/contohakun/draw-custom-burnt-peanut-style-twitch-emotes-and-animated-emotes-for-you",
      kw:[["Twitch emotes",null,[]],["Anime art",null,[]],["Anime emotes",null,[1,2,3,4,5,6,7,8,9,10]],["Stickers",null,[]],["Emotes",7,[6]]]},
-    {nama:"Chibi PNG Tuber", loves:7, link:"https://www.fiverr.com/airihimari/create-chibi-png-tuber-chibi-vtuber-chibi-illustration-for-your-stream",
+    {nama:"Chibi PNG Tuber", loves:4, link:"https://www.fiverr.com/contohakun/create-chibi-png-tuber-chibi-vtuber-chibi-illustration-for-your-stream",
      kw:[["Chibi vtuber model",1,[1,2,3,4,5,6,7,8,9,10]],["Chibi illustration",1,[1,2,3,4,5,6,7,8,9,10]],["Chibi vtuber",1,[6]],["Chibi character",4,[7,9]]],
      catatan:"Halaman gig hanya memuat 4 related tags."}
   ],

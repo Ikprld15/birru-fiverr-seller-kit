@@ -1,18 +1,18 @@
 ---
 name: cs-mira-headhunter-3d
-description: Gunakan saat Admin Marketing akun 3D Nifty Studio (Kaya Nifty, Ika Nifty) menerima pesan atau job dari Mira, AI Headhunter Fiverr, dan perlu balasan bahasa Inggris yang cepat, berkomitmen, dan langsung memuat harga, durasi, revisi, dan link karya agar masuk shortlist. Pemicu - "mira 3d", "balas mira", "job dari mira", "mira headhunter", atau saat admin menempelkan pesan dari Mira untuk akun 3D. Bukan untuk akun GFS.
+description: Gunakan saat Admin Marketing akun Fiverr niche 3D menerima pesan atau job dari Mira, AI Headhunter Fiverr, dan perlu balasan bahasa Inggris yang cepat, berkomitmen, dan langsung memuat harga, durasi, revisi, dan link karya agar masuk shortlist. Pemicu - "mira 3d", "balas mira", "job dari mira", "mira headhunter", atau saat admin menempelkan pesan dari Mira untuk akun 3D. Bukan untuk akun GFS.
 ---
 
 # Balas Mira Headhunter — 3D
 
-Yang dimaksud skill ini adalah pembuat balasan untuk Mira, AI headhunter Fiverr, di akun 3D. Mira hanya meneruskan maksimal 3 freelancer ke klien, sehingga balasan wajib cepat, berkomitmen di kalimat pertama, dan langsung memuat angka, dengan tujuan akun Nifty masuk shortlist.
+Yang dimaksud skill ini adalah pembuat balasan untuk Mira, AI headhunter Fiverr, di akun 3D. Mira hanya meneruskan maksimal 3 freelancer ke klien, sehingga balasan wajib cepat, berkomitmen di kalimat pertama, dan langsung memuat angka, dengan tujuan akun masuk shortlist.
 
 Acuan wajib: `references/panduan-mira-3d.md`. Baca sebelum membuat balasan pertama dalam percakapan.
 
 ## 1. Input dari admin
 
 1. **Pesan atau job description dari Mira** (wajib).
-2. **Akun** (Kaya Nifty atau Ika Nifty), apabila belum jelas.
+2. **Akun** yang dipakai, apabila belum jelas.
 3. **Harga, durasi, dan link karya** (opsional). Apabila admin memberikannya, langsung dipakai. Apabila tidak, skill memakai placeholder `$___`, `__ days`, `[link]`.
 
 Skill tidak boleh menunda balasan dengan banyak pertanyaan ke admin. Kecepatan adalah prioritas.

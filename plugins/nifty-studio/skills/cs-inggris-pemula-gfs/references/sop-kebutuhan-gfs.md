@@ -1,6 +1,6 @@
-# SOP Admin — Identifikasi Kebutuhan Project GFS & Anime (Airi Himari)
+# SOP Admin — Identifikasi Kebutuhan Project GFS & Anime
 
-> Disusun dari pola SOP Kebutuhan 3D dan dari bagian "What I need from you" di gig Airi Himari. Wajib dikoreksi Koordinator sebelum dipakai tim.
+> Disusun dari pola SOP Kebutuhan 3D dan dari bagian "What I need from you" di gig GFS. Wajib dikoreksi Koordinator sebelum dipakai tim.
 
 ## 1. Prinsip utama
 

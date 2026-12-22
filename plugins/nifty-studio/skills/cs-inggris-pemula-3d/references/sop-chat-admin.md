@@ -1,6 +1,6 @@
 # SOP Chat Admin Fiverr — 3D
 
-> Sumber: SOP CHAT ADMIN.pdf (Nifty Studio). Ditambah ketentuan face rigging pada Tahap 6 oleh Koordinator.
+> Sumber: SOP Chat Admin. Ditambah ketentuan face rigging pada Tahap 6 oleh Koordinator.
 > Angka harga pada contoh chat hanya ilustrasi. Harga yang dipakai wajib berasal dari file harga akun.
 
 ## 1. Tujuan

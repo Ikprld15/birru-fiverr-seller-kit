@@ -1,6 +1,6 @@
 ---
 name: cs-inggris-advance-3d
-description: Gunakan saat admin berpengalaman Nifty Studio di akun 3D (Ika Nifty, Kaya Nifty) menempelkan pesan klien Fiverr beserta arahan singkat berbahasa Indonesia (contoh "berikan balasan dan jelaskan ...") dan ingin langsung mendapat balasan siap kirim dalam bahasa klien plus terjemahannya. Pemicu - "cs advance 3d", "balas cepat 3d", "berikan balasan", "advance 3d". Bukan untuk admin baru (pakai cs-inggris-pemula-3d) dan bukan untuk akun GFS.
+description: Gunakan saat admin berpengalaman di akun Fiverr niche 3D menempelkan pesan klien Fiverr beserta arahan singkat berbahasa Indonesia (contoh "berikan balasan dan jelaskan ...") dan ingin langsung mendapat balasan siap kirim dalam bahasa klien plus terjemahannya. Pemicu - "cs advance 3d", "balas cepat 3d", "berikan balasan", "advance 3d". Bukan untuk admin baru (pakai cs-inggris-pemula-3d) dan bukan untuk akun GFS.
 ---
 
 # CS Advance — 3D

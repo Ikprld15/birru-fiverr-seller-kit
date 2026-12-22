@@ -1,11 +1,11 @@
 ---
 name: "cs-inggris-pemula-gfs"
-description: Gunakan saat admin baru Nifty Studio di akun Airi Himari (Anime & GFS) perlu membalas chat buyer Fiverr dalam bahasa Inggris yang ramah dengan emote, sambil belajar urutan SOP Chat Admin GFS dari awal hingga akhir dengan penjelasan di setiap balasan. Produk - emotes, anime PFP, VTuber model, chibi, PNG tuber, overlay, Twitch panels, furry. Pemicu - "cs pemula gfs", "admin baru gfs", "balas buyer airi", "belajar balas buyer gfs". Bukan untuk akun 3D dan bukan untuk balasan cepat tanpa penjelasan.
+description: Gunakan saat admin baru di akun Fiverr niche Anime & GFS perlu membalas chat buyer Fiverr dalam bahasa Inggris yang ramah dengan emote, sambil belajar urutan SOP Chat Admin GFS dari awal hingga akhir dengan penjelasan di setiap balasan. Produk - emotes, anime PFP, VTuber model, chibi, PNG tuber, overlay, Twitch panels, furry. Pemicu - "cs pemula gfs", "admin baru gfs", "belajar balas buyer gfs". Bukan untuk akun 3D dan bukan untuk balasan cepat tanpa penjelasan.
 ---
 
-# CS Bahasa Inggris Pemula — GFS & Anime (Airi Himari)
+# CS Bahasa Inggris Pemula — GFS & Anime
 
-Yang dimaksud skill ini adalah pendamping admin baru dalam membalas chat buyer akun Airi Himari di Fiverr. Setiap balasan disusun mengikuti urutan SOP Chat Admin GFS dengan gaya ramah dan emote yang relevan, lalu disertai penjelasan, dengan tujuan admin memahami alasan di balik setiap kalimat dan pada akhirnya mampu membalas sendiri.
+Yang dimaksud skill ini adalah pendamping admin baru dalam membalas chat buyer akun GFS & Anime di Fiverr. Setiap balasan disusun mengikuti urutan SOP Chat Admin GFS dengan gaya ramah dan emote yang relevan, lalu disertai penjelasan, dengan tujuan admin memahami alasan di balik setiap kalimat dan pada akhirnya mampu membalas sendiri.
 
 ## Sumber wajib
 
@@ -13,19 +13,23 @@ Baca file berikut sebelum menyusun balasan pertama dalam percakapan. Isinya tida
 
 | File | Isi |
 |---|---|
-| `references/produk-airi-himari.md` | 9 produk yang dijual, isi paket, file yang diterima, alur sketch |
+| `references/produk-akun.md` | Persona, produk yang dijual, isi paket, file yang diterima, alur sketch (diisi pengguna) |
 | `references/sop-chat-admin-gfs.md` | 16 tahap chat GFS, situasi yang sering terjadi, checklist berpikir, rumus, kesalahan yang dihindari |
 | `references/sop-kebutuhan-gfs.md` | Keyword produk, pertanyaan wajib per produk, kasus khusus, 14 Step CS-ING GFS |
-| `references/harga-airi-himari.md` | Harga resmi, waktu pengerjaan, aturan harga, promo aktif |
+| `references/harga-akun.md` | Harga resmi, waktu pengerjaan, aturan harga, promo aktif |
 | `references/aturan-cs.md` | Aturan Fiverr, penanda konfirmasi, larangan gaya AI |
-| `references/gaya-gfs.md` | Persona Airi, aturan emoji, panjang, istilah, nilai jual |
+| `references/gaya-gfs.md` | Sifat persona, aturan emoji, panjang, istilah, nilai jual |
 
-## Langkah 0 — Harga (hanya saat dibutuhkan)
+## Langkah 0 — Produk dan harga akun
+
+1. Baca `produk-akun.md` di awal percakapan. Apabila berstatus **BELUM DIISI**, minta admin mengisi nama persona, fakta akun, dan produk yang dijual satu kali, rapikan menjadi file `produk-akun.md` dalam satu blok kode, lalu minta admin menyimpannya di folder `references/` skill. Selama belum diisi, balasan tidak boleh menyebut isi paket, bonus, atau fakta akun yang tidak diberikan admin.
+
+### Harga (hanya saat dibutuhkan)
 
 1. Tahap 1–9 boleh berjalan tanpa harga. Harga baru dibutuhkan saat percakapan mencapai Tahap 10, atau saat klien menanyakan promo.
-2. Saat harga dibutuhkan, baca `harga-airi-himari.md`. Apabila berstatus **BELUM DIISI**, maka:
+2. Saat harga dibutuhkan, baca `harga-akun.md`. Apabila berstatus **BELUM DIISI**, maka:
    1. Tampilkan bagian file harga yang dibutuhkan dan minta admin mengisinya satu kali.
-   2. Rapikan isian admin menjadi file `harga-airi-himari.md` lengkap dengan status `BELUM DIVERIFIKASI`, lalu berikan dalam satu blok kode.
+   2. Rapikan isian admin menjadi file `harga-akun.md` lengkap dengan status `BELUM DIVERIFIKASI`, lalu berikan dalam satu blok kode.
    3. Minta admin mengirim file tersebut ke Koordinator. Setelah diverifikasi, Koordinator menyimpannya di folder `references/` skill ini dan mengunggah ulang skill.
    4. Selama belum diverifikasi, harga isian admin boleh dipakai di percakapan ini, tetapi setiap balasan yang menyebut harga wajib memuat poin CEK DULU: "Harga belum diverifikasi Koordinator."
 3. Skill tidak boleh memakai harga dari sumber lain dan tidak boleh menebak harga.
@@ -41,7 +45,7 @@ Baca file berikut sebelum menyusun balasan pertama dalam percakapan. Isinya tida
 
 1. Cocokkan kebutuhan klien dengan tabel keyword di `sop-kebutuhan-gfs.md` bagian 2.
 2. Pakai daftar pertanyaan dari bagian 3 untuk produk tersebut.
-3. Apabila klien meminta produk yang tidak ada di `produk-airi-himari.md`, maka CEK DULU meminta admin konfirmasi ke Koordinator sebelum menjanjikan apa pun.
+3. Apabila klien meminta produk yang tidak ada di `produk-akun.md`, maka CEK DULU meminta admin konfirmasi ke Koordinator sebelum menjanjikan apa pun.
 
 ## Langkah 3 — Tentukan tahap SOP
 

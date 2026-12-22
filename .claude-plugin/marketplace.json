@@ -4,15 +4,15 @@
     "name": "Birru Creative Ecosystem"
   },
   "metadata": {
-    "description": "Plugin Claude untuk seller Fiverr layanan kreatif digital di lingkungan Birru Creative Ecosystem.",
-    "version": "2.0.0"
+    "description": "Plugin Claude untuk seller Fiverr layanan kreatif digital (3D, anime illustration, graphic for stream).",
+    "version": "2.1.0"
   },
   "plugins": [
     {
       "name": "birru-fiverr-seller-kit",
       "source": "./plugins/nifty-studio",
       "description": "Skill operasional seller Fiverr: CS bahasa Inggris pemula dan advance (3D dan GFS), balas Mira Headhunter (3D dan GFS), cek posisi gig incognito, riset kompetitor halaman 1, RND gig, dan halaman Evaluasi akun Fiverr.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "author": { "name": "Birru Creative Ecosystem" }
     }
   ]
